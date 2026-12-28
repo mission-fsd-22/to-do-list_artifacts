@@ -4,7 +4,7 @@
 
 Proyek ini meminta aplikasi to-do list responsif untuk penggunaan mobile. Pengguna perlu mencatat agenda, melihat pekerjaan berdasarkan waktu dan status, menyelesaikannya, serta menghapus tugas. Kebutuhan awal juga meminta aplikasi mengenali pengguna, menampilkan nama dan jabatan, serta memperlihatkan hari dan tanggal.
 
-Pengalaman Daily memperluas alur tersebut menjadi ruang kerja pribadi dengan akun, tanggal mulai dan tenggat tugas, pencarian, pengurutan, dan penanda tugas terlambat. Pengguna dapat mengikuti pekerjaan yang masih perlu dikerjakan, yang sudah selesai, dan yang telah melewati tenggat.
+Pengalaman Daily memperluas alur tersebut menjadi ruang kerja pribadi dengan akun, tanggal mulai dan tenggat tugas, pencarian, pengurutan, dan penanda tugas terlambat. Pengguna dapat mengikuti pekerjaan yang masih perlu dikerjakan, yang sudah selesai, dan yang telah melewati tenggat. Akun, profil, dan tugas pengguna harus tersedia kembali saat pengguna masuk dari perangkat lain.
 
 ## Stakeholders and Governance
 
@@ -14,13 +14,13 @@ Daftar dan tindakan terhadap tugas dibatasi pada tugas milik pengguna yang sedan
 
 ## Visi Produk
 
-Daily adalah ruang kerja tugas pribadi yang dapat digunakan pada perangkat mobile. Pengguna membuat akun atau masuk, lalu melihat profil dan tanggal saat ini di ruang kerjanya. Pengguna membuat tugas dengan judul, prioritas, dan tanggal kerja; dapat menambahkan rincian, meninjau tugas menurut tanggal, prioritas, atau status, kemudian menandainya selesai. Tugas selesai tampak tercoret dan tersedia dalam daftar pekerjaan selesai. Tugas belum selesai yang tenggatnya lewat dapat ditemukan sebagai Overdue. Pengguna dapat mengubah atau menghapus tugasnya, menghapus seluruh tugasnya, mengatur profil, dan keluar.
+Daily adalah ruang kerja tugas pribadi yang dapat digunakan pada perangkat mobile dan perangkat lain melalui akun yang sama. Pengguna membuat akun atau masuk, lalu melihat profil dan tanggal saat ini di ruang kerjanya. Pengguna membuat tugas dengan judul, prioritas, dan tanggal kerja; dapat menambahkan rincian, meninjau tugas menurut tanggal, prioritas, atau status, kemudian menandainya selesai. Tugas selesai tampak tercoret dan tersedia pada kolom Done. Tugas belum selesai yang tenggatnya lewat dapat ditemukan sebagai Overdue. Pengguna dapat mengubah atau menghapus tugasnya, menghapus seluruh tugasnya, mengatur profil, dan keluar. Setelah masuk di perangkat lain, pengguna menemukan kembali profil dan tugas miliknya.
 
 ## Definisi Domain
 
 ### Akun dan profil pengguna
 
-Satu akun mewakili satu pengguna ruang kerja. Akun memuat email untuk masuk, nama, jabatan, dan kredensial akun. Nama dan jabatan tampil pada profil. Satu pengguna memiliki kumpulan tugasnya sendiri.
+Satu akun mewakili satu pengguna ruang kerja lintas perangkat. Akun memuat email untuk masuk, nama, jabatan, dan kredensial akun. Nama dan jabatan tampil pada profil. Satu pengguna memiliki kumpulan tugasnya sendiri yang dapat diakses melalui akun yang sama dari perangkat lain.
 
 ### Tugas
 
@@ -30,16 +30,16 @@ Satu tugas mewakili satu pekerjaan milik pengguna. Informasi utamanya adalah jud
 
 ### Alur Utama
 
-1. Pengguna baru mendaftarkan akun, lalu masuk; pengguna yang sudah memiliki akun langsung masuk.
+1. Pengguna baru mendaftarkan akun, lalu masuk; pengguna yang sudah memiliki akun langsung masuk. Akun yang sama membuka profil dan tugas pengguna dari perangkat lain.
 2. Ruang kerja menampilkan nama, jabatan, serta hari dan tanggal saat ini.
 3. Pengguna membuat tugas dengan judul dan prioritas. Tanggal mulai awal mengikuti tanggal saat pembuatan; pengguna dapat mengatur tanggal mulai dan tenggat, serta mengisi rincian tugas.
 4. Pengguna meninjau tugasnya melalui daftar, pencarian, dan filter waktu, prioritas, atau status. Tugas yang melewati tenggat tersedia pada Overdue.
-5. Pengguna menyelesaikan tugas dengan checkbox atau pengaturan status. Tugas selesai tercoret dan dapat dilihat pada daftar pekerjaan selesai.
+5. Pengguna menyelesaikan tugas dengan checkbox atau pengaturan status. Tugas selesai tercoret dan dapat dilihat pada kolom Done.
 6. Pengguna dapat mengubah tugas, menghapus satu tugas, atau menghapus seluruh tugasnya. Pengguna juga dapat mengatur profil dan keluar.
 
 ### Mengakses ruang kerja
 
-Alur dimulai dari halaman sambutan. Pengguna dapat memilih daftar atau masuk. Pendaftaran meminta nama, email, jabatan, kata sandi, dan konfirmasinya; email yang telah dipakai tidak dapat didaftarkan lagi. Setelah pendaftaran, pengguna masuk dengan email dan kata sandi. Masuk berhasil membuka ruang kerja miliknya; keluar menutup akses ke ruang kerja tersebut pada sesi yang sedang digunakan.
+Alur dimulai dari halaman sambutan. Pengguna dapat memilih daftar atau masuk. Pendaftaran meminta nama, email, jabatan, kata sandi, dan konfirmasinya; email yang telah dipakai tidak dapat didaftarkan lagi. Setelah pendaftaran, pengguna masuk dengan email dan kata sandi. Masuk berhasil membuka ruang kerja miliknya, termasuk saat masuk melalui perangkat lain; keluar menutup akses ke ruang kerja tersebut pada sesi yang sedang digunakan.
 
 ```mermaid
 flowchart LR
@@ -48,7 +48,7 @@ flowchart LR
   C --> D[Masuk]
   B -->|Sudah| D
   D --> E{Kredensial cocok?}
-  E -->|Ya| F[Ruang kerja pengguna]
+  E -->|Ya| F[Profil dan tugas pengguna di perangkat ini]
   E -->|Tidak| G[Pesan kesalahan]
 ```
 
@@ -67,7 +67,7 @@ flowchart LR
 
 ### Meninjau pekerjaan
 
-Daftar hanya memuat Tugas pengguna yang sedang masuk. Pengguna dapat membuka tampilan Today, Upcoming, To Do, Completed, dan Overdue. Today memuat tugas To Do dengan tanggal mulai atau tenggat hari ini. Upcoming memuat tugas To Do dengan tanggal mulai atau tenggat mendatang. Overdue memuat tugas To Do yang memiliki tenggat sebelum hari ini; tugas tanpa tenggat tidak masuk daftar ini.
+Daftar hanya memuat Tugas pengguna yang sedang masuk. Pengguna dapat membuka tampilan Today, Upcoming, To Do, dan Overdue, serta kolom Done. Today memuat tugas To Do dengan tanggal mulai atau tenggat hari ini. Upcoming memuat tugas To Do dengan tanggal mulai atau tenggat mendatang. Overdue memuat tugas To Do yang memiliki tenggat sebelum hari ini; tugas tanpa tenggat tidak masuk daftar ini.
 
 Pengguna juga dapat mencari berdasarkan judul, membatasi daftar dengan prioritas dan rentang salah satu tanggal tugas, lalu mengurutkan hasil. Dengan demikian, pekerjaan untuk hari tertentu dapat ditemukan lewat filter tanggal, sementara status pekerjaan tetap terlihat.
 
@@ -82,13 +82,13 @@ flowchart LR
 
 ### Menyelesaikan tugas
 
-Pengguna mencentang Tugas pada daftar atau mengubah statusnya menjadi Done. Tugas tersebut tercoret dan tersedia pada tampilan Completed sebagai pekerjaan selesai. Pengguna dapat mengembalikannya menjadi To Do; dalam hal itu tugas kembali menjadi pekerjaan yang belum selesai.
+Pengguna mencentang Tugas pada daftar atau mengubah statusnya menjadi Done. Tugas tersebut tercoret dan tampil pada kolom Done sebagai pekerjaan selesai. Pengguna dapat mengembalikannya menjadi To Do; dalam hal itu tugas kembali menjadi pekerjaan yang belum selesai.
 
 ```mermaid
 flowchart LR
   A[Tugas To Do] --> B[Centang atau ubah status]
   B --> C[Tugas Done dan tercoret]
-  C --> D[Tampilan Completed]
+  C --> D[Kolom Done]
   D --> E{Dibuka kembali?}
   E -->|Ya| A
 ```
@@ -97,7 +97,7 @@ flowchart LR
 
 Delete menghapus satu Tugas yang dipilih setelah konfirmasi. Delete All pada Settings menghapus seluruh tugas milik pengguna yang sedang masuk, termasuk yang berstatus To Do dan Done, setelah konfirmasi. Tugas pengguna lain tidak ikut terhapus.
 
-Pengguna dapat mengubah nama dan jabatan profil di Settings. Halaman yang sama menyediakan pilihan tampilan terang atau gelap, ekspor data pengguna dalam JSON, serta tindakan keluar.
+Pengguna dapat mengubah nama dan jabatan profil di Settings. Halaman yang sama menyediakan pilihan tampilan terang atau gelap serta tindakan keluar.
 
 ```mermaid
 flowchart LR
@@ -114,11 +114,11 @@ flowchart LR
 
 | Kelompok | Tujuan menu | Pekerjaan dan objek | Pengguna utama | Cakupan |
 | --- | --- | --- | --- | --- |
-| Ruang kerja | My Tasks | Membuat, meninjau, menyelesaikan, mengubah, dan menghapus Tugas | Pengguna yang masuk | Pengalaman Daily |
-| Pengaturan | Settings | Mengubah profil, tampilan, ekspor data, Delete All, dan keluar | Pengguna yang masuk | Pengalaman Daily |
+| Ruang kerja | My Tasks | Membuat, meninjau, menyelesaikan, mengubah, dan menghapus Tugas; melihat kolom Done | Pengguna yang masuk | Pengalaman Daily |
+| Pengaturan | Settings | Mengubah profil dan tampilan, Delete All, dan keluar | Pengguna yang masuk | Pengalaman Daily |
 
 ## Success and Acceptance
 
-Hasil serah proyek adalah aplikasi Daily yang responsif pada perangkat mobile, dengan alur akun dan profil, pengelolaan tugas pribadi, prioritas, tanggal mulai dan tenggat, tampilan status dan waktu termasuk Overdue, serta tindakan menghapus satu atau seluruh tugas pengguna.
+Hasil serah proyek adalah aplikasi Daily yang responsif pada perangkat mobile, dengan akun, profil, dan tugas yang dapat diakses dari perangkat lain setelah masuk. Aplikasi memuat pengelolaan tugas pribadi, prioritas, tanggal mulai dan tenggat, kolom Done, tampilan waktu termasuk Overdue, serta tindakan menghapus satu atau seluruh tugas pengguna.
 
-Hasil dapat diperiksa dengan membuat dua akun, memastikan masing-masing hanya melihat tugasnya, membuat dan mengubah tugas dengan tanggal serta prioritas, melihat tugas melalui filter hari dan status, menyelesaikan serta membuka kembali tugas, dan menguji penghapusan satu tugas maupun seluruh tugas pada akun aktif. Pemeriksaan juga mencakup tampilan dan penggunaan alur utama pada layar mobile.
+Hasil dapat diperiksa dengan membuat dua akun dan memastikan masing-masing hanya melihat tugasnya. Dengan akun yang sama, pengguna masuk dari perangkat lain dan melihat kembali profil serta tugas yang dibuat sebelumnya. Pemeriksaan dilanjutkan dengan membuat dan mengubah tugas bertanggal dan berprioritas, melihat tugas melalui filter hari dan status, menyelesaikan tugas hingga tampil tercoret pada kolom Done, membuka kembali tugas, dan menguji penghapusan satu tugas maupun seluruh tugas pada akun aktif. Alur utama juga diperiksa pada layar mobile.
