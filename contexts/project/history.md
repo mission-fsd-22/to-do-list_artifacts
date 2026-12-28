@@ -1,0 +1,6 @@
+# Project Context revision history
+
+| Revision | Request | Supporting record | Reason |
+| --- | --- | --- | --- |
+| v1 | [Project Context](project-v1.md) | [Review record](supporting-project-v1.md) | Initial request based on `requirements.md`. |
+| v2 | [Project Context](project-v2.md) | [Review record](supporting-project-v2.md) | Added user-supplied UI context that expands account, task, and workflow scope. |
