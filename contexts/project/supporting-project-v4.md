@@ -31,7 +31,10 @@ Request: [project-v4.md](project-v4.md)
 | Responsive sizing | user-intent | User clarification: UI should adapt to the screen size in use. This does not establish a specific supported mobile browser for file access. |
 | Done means task status, not a separate column | user-intent | User's latest question clarifies the earlier “pake done aja” answer: Done is the task status. The existing UI's Completed filter can display these tasks; the requirements' “kolom DONE” was not a demand for a separate physical column. |
 | Per-user directory named by unique ID | historical user proposal, deferred | User annotation 2 on the earlier response proposed this layout. The latest instruction moves storage design to Stack Context; retain it as a candidate, not a project-level commitment. |
-| JSON export behavior | observed UI | UI line 44 downloads `daily-workspace.json` containing the active user's profile and tasks, excluding password hash and salt. No import or cross-device retrieval is implemented by this control. User annotation 1 asks what it is; this option is kept out of the request until its delivery scope is confirmed. |
+| JSON export behavior | observed UI | UI line 44 downloads `daily-workspace.json` containing the active user's profile and tasks, excluding password hash and salt. No import or cross-device retrieval is implemented by this control. The user later confirmed that download is not required for delivery. |
+| Rich task details, search/filter/sort, and light/dark theme are required | user-intent | User annotation 1 on the latest review answer confirms these authored-UI capabilities as delivery scope. |
+| JSON download is not required | user-intent | User annotation 2 on the latest review answer excludes export from mandatory acceptance; the prototype may still contain it. |
+| Account separation is in-app | user-intent | User annotation 3 on the latest review answer confirms that each user needs to see only their tasks inside the application; protection of stored files from people with direct storage access is not a project requirement. |
 | Delivery-review exit and exception authority | unknown | Neither source establishes who may accept/defer a deficiency or when review closes. |
 
 ## Trace map
@@ -51,9 +54,9 @@ IDs retained from v1 keep their meanings. New records start after the existing I
 | REQ-04 | Checkbox sets task status Done and crosses out its title; completed tasks remain discoverable | documented requirements plus user's latest clarification | DEL-01 |
 | REQ-05 | Delete one task and Delete All | documented; requirements and UI | DEL-01 |
 | REQ-06 | Register, sign in/out and isolate users' tasks | documented UI; lines 36–44, 55–63 | DEL-01 |
-| REQ-07 | Start/due dates, title/details, edit, and validation | documented UI; lines 36, 40–44 | DEL-01 |
-| REQ-08 | Today, Upcoming, Completed view of Done tasks, Overdue, search, filters, sort | documented UI plus user's latest clarification | DEL-01 |
-| REQ-09 | Profile settings and theme | documented UI; line 44 | DEL-01 |
+| REQ-07 | Start/due dates, title/rich details/checklist, edit, and validation | documented UI; lines 36, 40–44; user annotation 1 confirms rich details | DEL-01 |
+| REQ-08 | Today, Upcoming, Completed view of Done tasks, Overdue, search, filters, sort | documented UI; user annotation 1 confirms search/filter/sort | DEL-01 |
+| REQ-09 | Profile settings and light/dark theme | documented UI; line 44; user annotation 1 confirms theme | DEL-01 |
 | REQ-10 | Access the same account, profile, and tasks from another device | retired in v3 when a storage option was promoted; storage-independent outcome now represented by REQ-12 | Retired; prior v2 link DEL-01 |
 | REQ-11 | Store user and task data as JSON in a per-user-ID directory within an existing shared local folder; preserve separate users' simultaneous edits | superseded by latest instruction; persistence and concurrent-user outcome continue in REQ-12 | Retired; prior v3 link DEL-01 |
 | REQ-12 | Persist account, profile, and task data for retrieval across sessions and devices while preserving different users' changes | user-intent; latest instruction and earlier cross-device/concurrency clarifications | DEL-01 |
@@ -66,17 +69,20 @@ IDs retained from v1 keep their meanings. New records start after the existing I
 | SC-07 | Same user's profile and tasks are available after sign-in from another device | retired in v3 when a storage option was promoted; storage-independent check now represented by SC-09 | Retired; prior v2 link OUT-04, REQ-10 |
 | SC-08 | A second device opening the same shared folder reads the saved users and tasks from per-user-ID directories | superseded by latest instruction; storage-independent outcome continues in SC-09 | Retired; prior v3 link OUT-04, REQ-11 |
 | SC-09 | User signs in again, including from another device, and retrieves previously saved profile and tasks | user-intent; latest instruction and earlier cross-device clarification | OUT-04; REQ-12 |
+| SC-10 | Formatted task details and checklist remain available after save and reopen | user-intent; user annotation 1 | OUT-01; REQ-07 |
+| SC-11 | Search, filters, and sorting organize the user's task list as selected | user-intent; user annotation 1 | OUT-02; REQ-08 |
+| SC-12 | Theme selection changes the workspace between light and dark presentation | user-intent; user annotation 1 | OUT-02; REQ-09 |
 
 ## Probing and coverage
 
 | Heading | Assessment | Evidence and remaining gap |
 | --- | --- | --- |
-| Context | partial | Persistent user data, no external database service, and responsive sizing are explicit. The exact storage mechanism is intentionally deferred to Stack Context. The existing operating problem and whether separate JSON export remains in scope are not established. |
-| Stakeholders and Governance | partial | A personal account path and user ownership are evident. No project review/exception authority is established. |
-| Visi Produk | to-confirm | Data retrieval and Done status are confirmed. User has not confirmed whether all other UI features are intended delivery scope. |
-| Definisi Domain | satisfied for candidate | Account/Profile and Task are defined with their supported relationships, unique user ID, and dates. |
-| Business Workflows | partial | Main lifecycle, persistent account data, overdue, deletion, and navigation are described. The UI already has Done task status and a Completed filter, but its localStorage persistence does not establish the requested cross-device outcome. Storage feasibility belongs to Stack Context. |
-| Success and Acceptance | partial | Observable user scenarios are available; delivery-review closure is not agreed. |
+| Context | satisfied | Requested operational change, required persistent user data, no external database service, and responsive sizing are clear. Storage mechanism is deliberately assigned to Stack Context. No current-system baseline is claimed. |
+| Stakeholders and Governance | satisfied | User ownership and in-app account separation are established. Review exception authority is not yet established and is tracked with the delivery-review decision. |
+| Visi Produk | to-confirm | Main journey and additional UI scope are now supported; user still needs to confirm the candidate vision as a whole. |
+| Definisi Domain | satisfied | Account/Profile and Task are defined with supported relationships, unique user ID, and dates. |
+| Business Workflows | satisfied | Main lifecycle, persistent account result, rich task details, search/filter/sort, theme, overdue, deletion, and navigation are described. Storage feasibility belongs to Stack Context. |
+| Success and Acceptance | partial | Observable scenarios cover the accepted scope; delivery-review closure and exception handling remain unconfirmed. |
 
 Probe: Inspect the UI's registration, login, task-filter and delete handlers (lines 37, 44, 55–63). Finding: the prototype answers the earlier identity, date/overdue, and Delete All questions at behavior level. Proposal: use those as candidate project direction, subject to confirmation that they are intended delivery scope.
 
@@ -94,18 +100,17 @@ Probe for Stack Context: The earlier per-user-ID directory proposal could reduce
 
 ## Pending confirmations
 
-1. **Vision and scope:** Is the UI's rich task detail, search/filter/sort, theme, and separate JSON export intended as delivery scope, or are some elements only prototype examples? JSON export has been explained but not explicitly confirmed. This affects outcomes, deliverable and acceptance.
-2. **Account access boundary:** Must a user's stored tasks remain confidential from another person outside the application interface, or is account separation in the interface sufficient? This affects the intended product result; Stack Context can then assess mechanisms.
-3. **Delivery-review exit:** Which evidence closes review, and who can accept or defer an in-scope deficiency? How should new feature requests be handled? This is required for `ready` status.
+1. **Vision confirmation:** Confirm or correct the end-to-end candidate below, including self-registration, personal tasks, required UI features, Done/Overdue states, deletion, persistence across sessions/devices, and in-app account separation. This is required before `ready` status.
+2. **Delivery-review exit:** Confirm whether the project reviewer checks the accepted scenarios, requires in-scope failures to be corrected or explicitly deferred, and treats new feature requests as separate scope decisions. Identify who can accept or defer an exception. This is required before `ready` status.
 
 ## Review proposal
 
-Candidate vision: a user opens Daily, registers or signs in, manages their tasks with dates and priority, sees overdue work and Done task status through a completed view, edits or deletes tasks, changes their profile, and signs out. Their profile and tasks remain available after the session ends and when they access the application from another device. Different users can work on their own accounts at the same time; each account has one editor at a time. The UI additionally offers rich details, theme and JSON export. Confirm which of these are commitments and correct any missing handoff or exception.
+Candidate vision: a user opens Daily, registers or signs in, manages personal tasks with rich details, checklist, dates and priority, finds tasks with search/filter/sort, sees overdue work and Done task status through a completed view, edits or deletes tasks, changes their profile and theme, and signs out. Their profile and tasks remain available after the session ends and when they access the application from another device. Different users can work on their own accounts at the same time; each account has one editor at a time. Account separation applies in the app. JSON download is not required. Confirm or correct any missing handoff or exception.
 
-Candidate delivery exit: check the current SC-01–SC-06 and SC-09 across several screen sizes, with two users editing their respective accounts concurrently, and with a returning user accessing saved data from another device; record each failed agreed condition with evidence; close when all agreed conditions pass or remaining in-scope deficiencies are explicitly accepted/deferred by the agreed decision maker. New capabilities require a separate scope decision. This remains unapproved.
+Candidate delivery exit: check the current SC-01–SC-06 and SC-09–SC-12 across several screen sizes, with two users editing their respective accounts concurrently, and with a returning user accessing saved data from another device; record each failed agreed condition with evidence; close when all agreed conditions pass or remaining in-scope deficiencies are explicitly accepted/deferred by the agreed decision maker. New capabilities require a separate scope decision. This remains unapproved.
 
 ## Handoff to Stack Context
 
 Probe storage mechanisms that preserve accounts, profiles, and tasks across sessions and devices without an external database service. Treat the user's earlier JSON files, shared local folder, and per-user-ID directories as candidates, not predetermined design. Assess browser/device access, simultaneous edits by different users, account confidentiality, and migration from the UI's current localStorage behavior. Do not infer that JSON export alone supplies persistence.
 
-Drift triggers: user decision on remaining UI scope, account confidentiality, or delivery-review exit. The untracked UI file should be rehashed if edited before later context work.
+Drift triggers: correction to the candidate vision or delivery-review exit. The untracked UI file should be rehashed if edited before later context work.
