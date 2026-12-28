@@ -6,13 +6,13 @@ Proyek ini meminta aplikasi to-do list dengan antarmuka yang menyesuaikan ukuran
 
 Pengalaman Daily memperluas alur tersebut menjadi ruang kerja pribadi dengan akun, tanggal mulai dan tenggat tugas, pencarian, pengurutan, dan penanda tugas terlambat. Pengguna dapat mengikuti pekerjaan yang masih perlu dikerjakan, yang sudah selesai, dan yang telah melewati tenggat.
 
-Aplikasi menggunakan HTML, CSS, dan JavaScript tanpa layanan database eksternal. Data pengguna dan tugas disimpan dalam berkas JSON di folder lokal bersama yang sudah dapat diakses oleh perangkat yang digunakan. Perangkat lain memperoleh data yang sama dengan membuka folder tersebut. Penggunaan bersama dibatasi pada satu penyunting dalam satu waktu.
+Aplikasi menggunakan HTML, CSS, dan JavaScript tanpa layanan database eksternal. Data pengguna dan tugas disimpan dalam berkas JSON di folder lokal bersama yang sudah dapat diakses oleh perangkat yang digunakan. Perangkat lain memperoleh data yang sama dengan membuka folder tersebut. Beberapa pengguna dapat memakai aplikasi dan mengubah tugas pada akun masing-masing secara bersamaan; penyuntingan dalam satu akun dilakukan oleh satu pengguna pada satu waktu.
 
 ## Stakeholders and Governance
 
 Pengguna mendaftarkan akun sendiri dengan nama, email, jabatan, dan kata sandi, lalu masuk untuk mengelola tugasnya. Setelah masuk, pengguna dapat memperbarui nama dan jabatan profil, membuat dan mengubah tugas, menandai penyelesaian, melihat daftar, menghapus tugas, serta keluar dari akun.
 
-Daftar dan tindakan terhadap tugas dibatasi pada tugas milik pengguna yang sedang masuk. Profil dan data tugas pengguna lain tidak menjadi bagian dari ruang kerja yang sedang dibuka.
+Daftar dan tindakan terhadap tugas dibatasi pada tugas milik pengguna yang sedang masuk. Profil dan data tugas pengguna lain tidak menjadi bagian dari ruang kerja yang sedang dibuka. Aktivitas satu pengguna tidak menghalangi pengguna lain bekerja pada akun mereka masing-masing.
 
 ## Visi Produk
 
@@ -124,4 +124,4 @@ flowchart LR
 
 Hasil serah proyek adalah aplikasi Daily berbasis HTML, CSS, dan JavaScript dengan antarmuka responsif dan penyimpanan data pengguna serta tugas sebagai berkas JSON pada folder lokal bersama. Aplikasi memuat pengelolaan tugas pribadi, prioritas, tanggal mulai dan tenggat, kolom Done, tampilan waktu termasuk Overdue, serta tindakan menghapus satu atau seluruh tugas pengguna.
 
-Hasil dapat diperiksa dengan membuat dua akun dan memastikan masing-masing hanya melihat tugasnya. Setelah data tersimpan pada folder bersama, perangkat lain yang membuka folder tersebut dapat melihat kembali profil serta tugas yang telah dibuat. Pemeriksaan dilanjutkan dengan membuat dan mengubah tugas bertanggal dan berprioritas, melihat tugas melalui filter hari dan status, menyelesaikan tugas hingga tampil tercoret pada kolom Done, membuka kembali tugas, dan menguji penghapusan satu tugas maupun seluruh tugas pada akun aktif. Pemeriksaan dilakukan dengan satu penyunting pada satu waktu dan pada beberapa ukuran layar.
+Hasil dapat diperiksa dengan membuat dua akun dan memastikan masing-masing hanya melihat tugasnya. Kedua pengguna dapat mengubah tugas pada akun masing-masing secara bersamaan tanpa kehilangan perubahan pengguna lain. Setelah data tersimpan pada folder bersama, perangkat lain yang membuka folder tersebut dapat melihat kembali profil serta tugas yang telah dibuat. Pemeriksaan dilanjutkan dengan membuat dan mengubah tugas bertanggal dan berprioritas, melihat tugas melalui filter hari dan status, menyelesaikan tugas hingga tampil tercoret pada kolom Done, membuka kembali tugas, dan menguji penghapusan satu tugas maupun seluruh tugas pada akun aktif. Antarmuka diperiksa pada beberapa ukuran layar.
