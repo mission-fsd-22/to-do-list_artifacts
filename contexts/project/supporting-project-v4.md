@@ -3,7 +3,7 @@
 Request: [project-v4.md](project-v4.md)
 
 - Format: `create-project-context@v3`
-- Readiness: `needs-review`
+- Readiness: `ready`
 - Source code repository: `https://github.com/mission-fsd-22/to-do-list`
 - Source code commit: `0a9e0bbfc7ec5658c2d7345b6533db9172d1a5d7`
 - Tracked requirement: `C:/Workspace/to-do-list/requirements/requirements.md`, Slides 3–5.
@@ -35,7 +35,7 @@ Request: [project-v4.md](project-v4.md)
 | Rich task details, search/filter/sort, and light/dark theme are required | user-intent | User annotation 1 on the latest review answer confirms these authored-UI capabilities as delivery scope. |
 | JSON download is not required | user-intent | User annotation 2 on the latest review answer excludes export from mandatory acceptance; the prototype may still contain it. |
 | Account separation is in-app | user-intent | User annotation 3 on the latest review answer confirms that each user needs to see only their tasks inside the application; protection of stored files from people with direct storage access is not a project requirement. |
-| Delivery-review exit and exception authority | unknown | Neither source establishes who may accept/defer a deficiency or when review closes. |
+| Vision and delivery-review exit confirmed | user-intent | User's latest reply “sudah sesuai dan setuju” confirms the presented end-to-end vision and the proposed closure basis. The project requester is the decision maker for accepting or deferring evidenced in-scope deficiencies; new features require a separate scope decision. |
 
 ## Trace map
 
@@ -78,13 +78,13 @@ IDs retained from v1 keep their meanings. New records start after the existing I
 | Heading | Assessment | Evidence and remaining gap |
 | --- | --- | --- |
 | Context | satisfied | Requested operational change, required persistent user data, no external database service, and responsive sizing are clear. Storage mechanism is deliberately assigned to Stack Context. No current-system baseline is claimed. |
-| Stakeholders and Governance | satisfied | User ownership and in-app account separation are established. Review exception authority is not yet established and is tracked with the delivery-review decision. |
-| Visi Produk | to-confirm | Main journey and additional UI scope are now supported; user still needs to confirm the candidate vision as a whole. |
+| Stakeholders and Governance | satisfied | User ownership, in-app account separation, and requester authority for delivery-review exceptions are established. |
+| Visi Produk | satisfied | The user confirmed the complete candidate journey and scope in the latest reply. |
 | Definisi Domain | satisfied | Account/Profile and Task are defined with supported relationships, unique user ID, and dates. |
 | Business Workflows | satisfied | Main lifecycle, persistent account result, rich task details, search/filter/sort, theme, overdue, deletion, and navigation are described. Storage feasibility belongs to Stack Context. |
-| Success and Acceptance | partial | Observable scenarios cover the accepted scope; delivery-review closure and exception handling remain unconfirmed. |
+| Success and Acceptance | satisfied | Observable scenarios cover the accepted scope. The user confirmed the evidence-based closure rule, requester exception decision, and separate treatment of new features. |
 
-Probe: Inspect the UI's registration, login, task-filter and delete handlers (lines 37, 44, 55–63). Finding: the prototype answers the earlier identity, date/overdue, and Delete All questions at behavior level. Proposal: use those as candidate project direction, subject to confirmation that they are intended delivery scope.
+Probe: Inspect the UI's registration, login, task-filter and delete handlers (lines 37, 44, 55–63). Finding: the prototype answers the earlier identity, date/overdue, and Delete All questions at behavior level. The user subsequently confirmed the complete project vision and required UI scope.
 
 Probe: Compare the requirements' Done column with the UI's Completed filter (Slide 4 versus UI line 37). Finding: both expose completed work. The user's latest clarification resolves “Done” as the task status, not a separate layout column. The UI's Completed filter can serve as the view of Done tasks.
 
@@ -100,17 +100,16 @@ Probe for Stack Context: The earlier per-user-ID directory proposal could reduce
 
 ## Pending confirmations
 
-1. **Vision confirmation:** Confirm or correct the end-to-end candidate below, including self-registration, personal tasks, required UI features, Done/Overdue states, deletion, persistence across sessions/devices, and in-app account separation. This is required before `ready` status.
-2. **Delivery-review exit:** Confirm whether the project reviewer checks the accepted scenarios, requires in-scope failures to be corrected or explicitly deferred, and treats new feature requests as separate scope decisions. Identify who can accept or defer an exception. This is required before `ready` status.
+No project-level confirmation remains. Storage-mechanism feasibility and implementation choices belong to Stack Context.
 
-## Review proposal
+## Confirmed review basis
 
-Candidate vision: a user opens Daily, registers or signs in, manages personal tasks with rich details, checklist, dates and priority, finds tasks with search/filter/sort, sees overdue work and Done task status through a completed view, edits or deletes tasks, changes their profile and theme, and signs out. Their profile and tasks remain available after the session ends and when they access the application from another device. Different users can work on their own accounts at the same time; each account has one editor at a time. Account separation applies in the app. JSON download is not required. Confirm or correct any missing handoff or exception.
+Confirmed vision: a user opens Daily, registers or signs in, manages personal tasks with rich details, checklist, dates and priority, finds tasks with search/filter/sort, sees overdue work and Done task status through a completed view, edits or deletes tasks, changes their profile and theme, and signs out. Their profile and tasks remain available after the session ends and when they access the application from another device. Different users can work on their own accounts at the same time; each account has one editor at a time. Account separation applies in the app. JSON download is not required. Source: user's latest reply confirming the presented vision.
 
-Candidate delivery exit: check the current SC-01–SC-06 and SC-09–SC-12 across several screen sizes, with two users editing their respective accounts concurrently, and with a returning user accessing saved data from another device; record each failed agreed condition with evidence; close when all agreed conditions pass or remaining in-scope deficiencies are explicitly accepted/deferred by the agreed decision maker. New capabilities require a separate scope decision. This remains unapproved.
+Confirmed delivery exit: check the current SC-01–SC-06 and SC-09–SC-12 across several screen sizes, with two users editing their respective accounts concurrently, and with a returning user accessing saved data from another device. Record each failed agreed condition with evidence. Close when all agreed conditions pass or remaining in-scope deficiencies are explicitly accepted or deferred by the project requester. New capabilities require a separate scope decision. Source: user's latest reply agreeing to the presented review rule.
 
 ## Handoff to Stack Context
 
 Probe storage mechanisms that preserve accounts, profiles, and tasks across sessions and devices without an external database service. Treat the user's earlier JSON files, shared local folder, and per-user-ID directories as candidates, not predetermined design. Assess browser/device access, simultaneous edits by different users, account confidentiality, and migration from the UI's current localStorage behavior. Do not infer that JSON export alone supplies persistence.
 
-Drift triggers: correction to the candidate vision or delivery-review exit. The untracked UI file should be rehashed if edited before later context work.
+Drift triggers: a later correction to the confirmed vision or delivery-review exit. The untracked UI file should be rehashed if edited before later context work.

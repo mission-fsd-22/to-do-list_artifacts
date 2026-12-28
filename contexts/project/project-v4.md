@@ -14,6 +14,8 @@ Pengguna mendaftarkan akun sendiri dengan nama, email, jabatan, dan kata sandi, 
 
 Daftar dan tindakan terhadap tugas dibatasi pada tugas milik pengguna yang sedang masuk. Profil dan data tugas pengguna lain tidak menjadi bagian dari ruang kerja yang sedang dibuka. Pemisahan tersebut berlaku pada pengalaman di dalam aplikasi. Aktivitas satu pengguna tidak menghalangi pengguna lain bekerja pada akun mereka masing-masing.
 
+Peminta proyek memutuskan penerimaan hasil dan dapat menerima atau menunda kekurangan yang masih berada dalam cakupan proyek setelah meninjau buktinya.
+
 ## Visi Produk
 
 Daily adalah ruang kerja tugas pribadi dengan antarmuka yang menyesuaikan ukuran layar. Pengguna membuat akun atau masuk, lalu melihat profil dan tanggal saat ini di ruang kerjanya. Pengguna membuat tugas dengan judul, prioritas, tanggal kerja, dan rincian berformat. Tugas dapat ditemukan lewat pencarian, filter, dan pengurutan, kemudian ditandai selesai. Tugas selesai berstatus Done, tampak tercoret, dan dapat ditemukan pada daftar pekerjaan selesai. Tugas belum selesai yang tenggatnya lewat dapat ditemukan sebagai Overdue. Pengguna dapat mengubah atau menghapus tugasnya, menghapus seluruh tugasnya, mengatur profil dan tema tampilan, lalu keluar. Saat kembali masuk, data pengguna dan tugas yang telah disimpan tersedia lagi, termasuk dari perangkat lain.
@@ -126,3 +128,5 @@ Hasil serah proyek adalah aplikasi Daily berbasis HTML, CSS, dan JavaScript deng
 Hasil dapat diperiksa dengan membuat dua akun dan memastikan masing-masing pengguna hanya melihat tugasnya di dalam aplikasi. Kedua pengguna dapat mengubah tugas pada akun masing-masing secara bersamaan tanpa kehilangan perubahan pengguna lain. Setelah sesi ditutup, pengguna masuk kembali dan melihat profil serta tugas yang telah disimpan; pemeriksaan yang sama dilakukan dari perangkat lain.
 
 Pemeriksaan tugas mencakup penyimpanan judul, rincian berformat dan checklist, tanggal, serta prioritas; pencarian, filter, dan pengurutan daftar; perubahan status menjadi Done hingga judul tercoret pada daftar pekerjaan selesai; pembukaan kembali tugas; dan penghapusan satu tugas maupun seluruh tugas pada akun aktif. Perubahan tema terang atau gelap harus terlihat pada antarmuka, dan alur utama diperiksa pada beberapa ukuran layar.
+
+Peninjauan hasil menggunakan bukti dari pemeriksaan tersebut. Kegagalan pada fungsi yang termasuk cakupan proyek dicatat bersama kondisi yang gagal dan buktinya, lalu diperbaiki atau secara eksplisit diterima atau ditunda oleh peminta proyek. Peninjauan ditutup ketika kondisi yang disepakati terpenuhi dan setiap kekurangan dalam cakupan yang masih tersisa telah diputuskan. Permintaan fitur baru ditangani sebagai keputusan cakupan terpisah.

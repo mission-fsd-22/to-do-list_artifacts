@@ -1,6 +1,6 @@
 # Project Context
 
-Current revision: v4 · Format: `create-project-context@v3` · Status: `needs-review`
+Current revision: v4 · Format: `create-project-context@v3` · Status: `ready`
 
 - [Project request](project-v4.md)
 - [Supporting review record](supporting-project-v4.md)
