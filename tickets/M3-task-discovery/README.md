@@ -1,6 +1,6 @@
 # DAILY-TS-M3 — penemuan tugas
 
-- Status set: ticket 01 `awaiting_review` setelah GO-001; ticket 02–04 tetap `planned` dan menunggu dependency/PASS. Revisi artefak `v1`; milestone `M3`, paket M3-P01–P04.
+- Status set: ticket 01 `approved` setelah CK-001 PASS; ticket 02–04 tetap `planned` dan menunggu dependency/PASS. Revisi artefak `v1`; milestone `M3`, paket M3-P01–P04.
 - Repository kode: `https://github.com/mission-fsd-22/to-do-list`; baseline kode `7e511fc6b3c062bcab434b1cd126508446bb634d`. Baseline prototipe `requirements/UI/daily-workspace-quill-v12.html`, SHA-256 `FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4`.
 - Otoritas: [Project v4](../../contexts/project/project-v4.md#meninjau-pekerjaan), [Stack v4](../../contexts/stack/stack-v4.md#cd-06-penemuan-tugas-menurut-waktu-dan-kriteria), [Implementation Context v4](../../contexts/implementation/index.md), [M3](../../contexts/implementation/milestones/M3-task-discovery.md), [D-01/02/06/07/10](../../contexts/implementation/decisions.md), [verifikasi](../../contexts/implementation/verification.md), dan `AGENTS.md` kode. Pengguna secara eksplisit menyetujui skema/ERD M3 tanpa perubahan struktur dan memilih tanggal lokal tiap perangkat dalam percakapan ticket set ini. Persetujuan harus diulang jika rancangan skema/query berubah material.
 - Predecessor: [M2 closeout](../../checkpoints/DAILY-M2/close-001.md) dan [M2.1 closeout](../../checkpoints/DAILY-M2-1/close-001.md) achieved. Handoff yang dipakai: sesi/owner M1, `tasks` dan daftar M2, `json-transport.js`, `task-rich-content.js`, dan token scrim M2.1. Tidak ada fixture produksi atau jalur `localStorage`.
@@ -9,7 +9,7 @@
 
 | ID | Outcome dan alasan batas | State | Dependensi langsung | Batch |
 | --- | --- | --- | --- | --- |
-| [DAILY-M3-01](DAILY-M3-01.md) | Kontrak kalender perangkat, view dan hasil query; keputusan lintas backend/UI yang perlu dinilai sebelum kode | awaiting_review | M2/M2.1 closeout, D-07 | 1 |
+| [DAILY-M3-01](DAILY-M3-01.md) | Kontrak kalender perangkat, view dan hasil query; keputusan lintas backend/UI yang perlu dinilai sebelum kode | approved | M2/M2.1 closeout, D-07 | 1 |
 | [DAILY-M3-02](DAILY-M3-02.md) | Satu API discovery owner-scoped dengan count/paging; batas query/otorisasi yang dapat diuji tanpa UI | planned | 01 | 2 |
 | [DAILY-M3-03](DAILY-M3-03.md) | Overview, toolbar dan pager My Tasks melalui API nyata; batas visual/interaksi | planned | 01, 02 | 3 |
 | [DAILY-M3-04](DAILY-M3-04.md) | Gate terintegrasi pada commit akhir, tanpa mengambil perbaikan milik owner | planned | 03 dan output 02 | 4 |

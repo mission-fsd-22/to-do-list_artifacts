@@ -1,6 +1,6 @@
 # DAILY-M3-01 — kontrak penemuan tugas menurut hari perangkat
 
-- State: `awaiting_review`; batch 1; milestone M3-P01; trace OUT-02/04, SC-02/06/11. Code baseline `7e511fc6b3c062bcab434b1cd126508446bb634d` di `https://github.com/mission-fsd-22/to-do-list`. Hasil GO: [checkpoint](../../checkpoints/DAILY-M3-01/go-001.md) dan [matriks H-M3-01](../../evidence/DAILY-M3-01-contract.md); belum ada putusan CK.
+- State: `approved`; batch 1; milestone M3-P01; trace OUT-02/04, SC-02/06/11. Code baseline `7e511fc6b3c062bcab434b1cd126508446bb634d` di `https://github.com/mission-fsd-22/to-do-list`. Hasil GO: [checkpoint](../../checkpoints/DAILY-M3-01/go-001.md) dan [matriks H-M3-01](../../evidence/DAILY-M3-01-contract.md); CK-001: [PASS](../../feedback/DAILY-M3-01-ck-001.md).
 - Authority: [M3](../../contexts/implementation/milestones/M3-task-discovery.md), [D-07](../../contexts/implementation/decisions.md#d-07), [Project view](../../contexts/project/project-v4.md#meninjau-pekerjaan), [set](README.md), dan pilihan eksplisit pengguna atas tanggal lokal perangkat serta skema/ERD M3 tanpa perubahan struktur.
 - Dependencies: M2/M2.1 closeout. Successors: 02 memakai H-M3-01 pada route/query; 03 memakai H-M3-01 untuk label, kriteria dan state. Activation: `not-applicable` (kontrak perencanaan, tanpa kode runtime). Reuse: RD-M3-01/04. Legacy: `forbidden`. SQL change: `not-applicable`; tidak menulis query/migrasi. Empty state: kontrak ES-M3-01 di bawah.
 
