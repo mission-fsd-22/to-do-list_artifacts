@@ -29,4 +29,3 @@ SR-01 implement-now (D-01, OWASP ASVS API/session, NIST SC/SI): preserve same-or
 ## UI, evidence and stop
 
 UI is behavior-preservation only: signed-out welcome/login and signed-in My Tasks empty/error/filled, desktop/mobile when affected by requests. Existing UI owner daily.js and task-client remain; no new page/visual token. Bind source signed-in shell and #tasks to AC-02 and a fresh Chromium observation; stable source comparison may cite M2 evidence. GO records actual caller→helper→UI path. Stop if the shared helper must own account/task policy or changes the server contract; route that to planning.
-
