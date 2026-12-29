@@ -13,10 +13,10 @@
 | [DAILY-M1-01](DAILY-M1-01.md) | Runtime, schema akun/sesi, quality commands | planned | none | 1, parallel with 02 |
 | [DAILY-M1-02](DAILY-M1-02.md) | UI akses akun dan empty shell statis | approved | none | 1, parallel with 01 |
 | [DAILY-M1-03](DAILY-M1-03.md) | Backend akun, sesi, profil | planned | 01 | 2 |
-| [DAILY-M1-04](DAILY-M1-04.md) | Browser UI wired to real session | planned | 02, 03 | 3 |
+| [DAILY-M1-04](DAILY-M1-04.md) | Browser UI wired to real session | awaiting_review | 02, 03 | 3 |
 | [DAILY-M1-05](DAILY-M1-05.md) | M1 evidence and gate decision | planned | 04 | 4 |
 
-Next eligible: 01 and 02. A ticket is eligible for GO only after its direct dependency output is accepted and its required MySQL/browser harness is available. Dependencies are interface gates; no ticket silently approves a predecessor.
+Current handoff: 04 awaits CK on GO checkpoint `go-001` at code commit `9d0f0481ef729a787264a20d3cc5867b5fc4b04a`; 05 requires 04 approval. A ticket is eligible for GO only after its direct dependency output is accepted and its required MySQL/browser harness is available. Dependencies are interface gates; no ticket silently approves a predecessor.
 
 ## Entrypoint, endpoint, handoff and activation graph
 

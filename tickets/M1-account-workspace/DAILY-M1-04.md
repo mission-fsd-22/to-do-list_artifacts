@@ -1,6 +1,7 @@
 # DAILY-M1-04 — integrated account UI and empty My Tasks
 
-- State: `planned`; batch 3; trace: M1-P04, REQ-01/06/12.
+- State: `awaiting_review`; batch 3; trace: M1-P04, REQ-01/06/12.
+- Workflow handoff: [GO checkpoint `go-001`](../../checkpoints/DAILY-M1-04/go-001.md) reviews code commit `9d0f0481ef729a787264a20d3cc5867b5fc4b04a`; status updated for CK without changing the frozen acceptance contract.
 - Code repository/commit used for planning: `https://github.com/mission-fsd-22/to-do-list` at `e768fb8a670628b377555edbdf3bf6f739e4fa03`.
 - Authority: [M1 P04](../../contexts/implementation/milestones/M1-account-workspace.md), [D-01/D-02/D-03](../../contexts/implementation/decisions.md), [verification](../../contexts/implementation/verification.md), `AGENTS.md`, source HTML SHA-256 in set index.
 - Dependencies: 02 `H-03` UI, 03 `H-04` real API/session, 01 `H-02` checks. Successor: 05 via `H-05`. Activation: `active-in-this-ticket`. Legacy: `forbidden`; SQL: `ephemeral-test-setup` only for browser test accounts.
