@@ -1,6 +1,6 @@
 # DAILY-M2-1-02 — one browser rich-content owner
 
-- State: planned; batch 2; milestone M2.1-P02/C-02. Code baseline: https://github.com/mission-fsd-22/to-do-list at 1ce6543e850039f25a804cb5d5e99bf90859b2ad.
+- State: approved; batch 2; milestone M2.1-P02/C-02. Code baseline: https://github.com/mission-fsd-22/to-do-list at 1ce6543e850039f25a804cb5d5e99bf90859b2ad.
 - Authority: [M2.1](../../contexts/implementation/milestones/M2.1-code-centralization.md), [audit C-02/C-06](../../evidence/DAILY-M2-1-audit/audit-report.md), [D-02/06/09/10](../../contexts/implementation/decisions.md), [set](README.md). Dependency: M2 closeout. Successor: 05; H-02 to editor/list.
 - Activation: active-in-this-ticket. Reuse: RD-02 extract-shared; RD-06 keep-local server authority. Legacy: forbidden. SQL: not-applicable. Empty state: new task uses the existing empty Delta and no tasks shows existing empty list.
 
