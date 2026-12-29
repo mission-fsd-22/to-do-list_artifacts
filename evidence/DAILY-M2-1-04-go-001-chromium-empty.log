@@ -1,0 +1,10 @@
+
+Running 3 tests using 1 worker
+
+(node:5892) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (3.0s)
+  ok 2 [chromium] › tests\ui.spec.js:359:5 › desktop › empty shell and responsive navigation (1.3s)
+  ok 3 [chromium] › tests\ui.spec.js:359:5 › mobile › empty shell and responsive navigation (1.9s)
+
+  3 passed (11.3s)
