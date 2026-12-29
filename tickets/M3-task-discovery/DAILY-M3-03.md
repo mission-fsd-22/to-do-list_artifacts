@@ -1,0 +1,44 @@
+# DAILY-M3-03 — overview, toolbar dan pager My Tasks pada data nyata
+
+- State: `planned`; batch 3; milestone M3-P03; trace OUT-02, SC-02/06/11. Code baseline `7e511fc6b3c062bcab434b1cd126508446bb634d` di `https://github.com/mission-fsd-22/to-do-list`.
+- Authority: [M3](../../contexts/implementation/milestones/M3-task-discovery.md), [D-01/02/07/10](../../contexts/implementation/decisions.md), [01/H-M3-01](DAILY-M3-01.md), [02/H-M3-02](DAILY-M3-02.md), [set UI binding](README.md#ui-sumber--pemilik--kriteria--bukti-yang-direncanakan), `AGENTS.md` kode, prototipe SHA di set.
+- Dependencies: 01, 02 accepted outputs; M1 shell, M2 list/editor, M2.1 transport/rich-content/scrim. Successor: 04 gate. Activation: `active-in-this-ticket`. Reuse: RD-M3-02/03/04/05/06. Legacy: `forbidden` untuk filter/paging hasil penuh di browser atau `localStorage`; hanya jalur API H-M3-02. SQL: `ephemeral-test-setup` pada fixture browser/DB; tidak mengubah skema/query. Empty: ES-M3-03 di bawah.
+
+## Outcome, scope, pemilik dan dependency UI
+
+Di My Tasks, tambahkan overview lima kartu, search, popup filter dan sort, active-filter labels, serta pager dari bagian sumber yang relevan. Pemilik overview/toolbar/pager adalah modul area My Tasks M3; `src/ui/task-client.js` tetap pemilik request, session loss, reload, generation dan mutasi; `src/ui/task-list.js`/CSS M2 tetap pemilik row, preview Delta, checkbox, edit dan delete. `src/ui/daily.js`/CSS M1 tetap pemilik shell/header/nav, tipe, token warna dan mobile drawer. Area M3 memakai token itu dan kontrak overlay/scrim M2.1 bila popup perlu backdrop. Tidak menambah halaman atau nav baru, Settings, tema gelap, atau mengganti editor.
+
+Shared region: header/sidebar My Tasks dan Settings kelak memakai owner shell M1; varian My Tasks memiliki New task dan area discovery, Settings M4 kelak tidak. Row list digunakan pada hasil All/semua view tanpa salinan markup. Popup filter/sort adalah varian toolbar My Tasks dan berbagi pola posisi/tutup/fokus, bukan copy shell atau editor modal. Pekerjaan visual harus menjaga 1050px kartu 3 kolom, 700px shell mobile/overview collapse, 520px kartu 2 kolom, tabel scroll horizontal, serta pager bawah sesuai sumber. Tema terang M1 menjadi baseline; dark M4 belum masuk scope.
+
+## Entrypoint, endpoint, handoff dan use path
+
+Entrypoint `createTaskWorkspace(root,{onSessionLost})` dari komposisi signed-in M1, dengan root DOM shell dan profil terverifikasi server; user event view/search/filter/sort/page, tanggal lokal browser, dan respons H-M3-02. Input UI tetap tak tepercaya; owner akun tidak berasal dari DOM. Saat login/akun berubah, state query kembali ke All, search kosong, filter kosong, default modified desc, page 1, size 10. Saat status/edit/delete/checklist sukses, reload query aktif dari backend; generation guard mengabaikan respons sesi lama. Error 401 mengembalikan ke sign-in, 400/503 menampilkan error tanpa mengklaim hasil baru sebagai sukses.
+
+`UP-M3-03`: shell signed-in → `createTaskWorkspace` → overview/toolbar/pager event → `task-client`/`requestJson` → GET H-M3-02 → `createTaskList` rows dan labels/count/pager → pengguna. Browser mengirim `localDay` dari jam perangkat untuk setiap query dan UTC day bounds untuk timestamp date filter dari midnight lokal hingga midnight lokal setelah tanggal To; pada pergantian zona/jam, query berikutnya memakai acuan baru. Endpoint adalah My Tasks yang menampilkan hasil, count, active state, empty/error, pager, dan tindakan M2 yang tetap berfungsi. H-M3-03 menyerahkan UI terintegrasi dan bukti interaksi desktop/mobile ke 04. Aktivasi dibuktikan melalui browser signed-in dengan DB nyata. Tidak ada fixture produksi; tes membuat akun/tugas disposable.
+
+## Source-faithful state dan perilaku
+
+UI-M3-01: `#stats`, `.filter-card`, `quickFilters`, `matches`, `#overviewToggle` → lima kartu Today/Upcoming/To Do/Completed/Overdue dengan icon, count dari API, aktif `aria-pressed`, klik lagi kembali All, collapse/expand di mobile. Zero count tetap tampil; state kosong tidak menyembunyikan overview. Nilai count tidak dihitung ulang dari page saat ini.
+
+UI-M3-02: `#search`, `#filterToggle/#filterPopup`, `#sortToggle/#sortPopup`, `#activeFilters`, `syncFilterDraft`, `#filterDot` → search judul, priority, dateField start/due/created/modified/completed, From/To, reset, sort tujuh field dan asc/desc. Draft popup hanya menjadi applied saat Apply; From>To memberi `rangeError` tanpa menutup popup atau mengubah hasil. Close/click luar/Escape menutup popup, `aria-expanded` dan fokus kembali sesuai sumber. Label filter aktif menjelaskan view, priority dan range. Perubahan kriteria mereset page 1; stale response tidak menimpa state lebih baru.
+
+UI-M3-03: `#tasks`, `.task-table`, `renderTable`, `#pager`, `renderPager` → pesan sumber “No tasks match the current filters.” pada hasil kosong; count pager `0 tasks` atau Showing range/total; size 10/25/50, prev/next disabled di batas, page efektif dari server ditampilkan. Tabel scroll mobile, row Done, preview/details, checkbox/edit/delete M2 tetap dimiliki task-list. Jika mutation membuat page saat ini kosong, koreksi server dan UI tidak meninggalkan page kosong palsu. Pager menggunakan `total` setelah semua kriteria, bukan panjang page.
+
+`ES-M3-03`: akun baru → lima kartu 0, All tasks, pesan empty, pager 0 tasks dan 1/1; setelah task pertama tersimpan lewat editor M2, reload menampilkan row/count sesuai tanggal perangkat tanpa seed. Data contoh/sumber `localStorage` hanya pembanding visual, tidak diimpor ke produksi.
+
+## Security, metode, true path dan quality
+
+SR-M3-01 `implement-now` sebagai konsumsi: UI tidak menyisipkan accountId; 02 tetap penegak owner. SR-M3-03 `preserve-seam`: gunakan transport JSON bersama, penanganan sesi dan generation guard; tidak ada cache browser otoritatif. SR-M3-04 `preserve-seam`: rincian Delta tetap dirender owner M2 yang aman; popup tidak menambah HTML dinamis dari search/label tak tepercaya. D-04 LAN dan tema D-08 tetap luar scope. Lensa frontend: kontrak visual yang mapan adalah prototipe dan CSS M1/M2; informasi mengikuti urutan overview → toolbar → daftar → pager, state aktif dan fokus terlihat. Tidak membuat visual contract baru atau warna/tipografi alternatif. Metode browser: server owns list/count; UI menyimpan hanya query state, bukan salinan seluruh tugas sebagai truth.
+
+## Acceptance criteria dan Review Contract
+
+| AC / RC | Authority/type; PASS iff | Harness, observasi, evidence; forbidden substitute dan regresi |
+| --- | --- | --- |
+| AC-01 / RC-01 | M3/D-02, UI: UI-M3-01 lima kartu, count/aktif/collapse sesuai sumber pada kosong, terisi dan mobile; count berasal dari H-M3-02 dan berbeda dari page total saat perlu. | Playwright Chromium 1440px/390px dengan DB nyata, klik dan aria state, screenshot sumber/aplikasi data sepadan; screenshot statis saja gagal. |
+| AC-02 / RC-02 | M3/D-02, UI: UI-M3-02 search, filter priority/semua field tanggal, label/reset, sort dan popup tampil/interaktif seperti sumber desktop/mobile. | Chromium input/apply/change/Escape/close/outside/focus/aria, screenshot popup aktif; DOM-only unit test gagal. |
+| AC-03 / RC-03 | M3/01, NEGATIVE: From>To tidak diterapkan; error 400/503/401 dan respons sesi lama tidak menampilkan hasil palsu; popup state/fokus pulih. | Browser fault case dengan API/DB, matriks query before/after dan fokus; sekadar teks error tanpa hasil state gagal. |
+| AC-04 / RC-04 | M3/D-02, UI: UI-M3-03 pager 10/25/50, prev/next, page reset/correction, empty/filled/Done, desktop/mobile responsive dan tabel scroll sesuai sumber. | Playwright >50 tugas disposable, asersi jumlah/disabled/row dan capture 1440/390 pada state sepadan; mocked page data tanpa API nyata gagal. |
+| AC-05 / RC-05 | M2/M2.1/D-01, INTEGRATION: status, edit, delete, checklist, detail preview dan New task tetap bekerja pada hasil terfilter; transport/rich-content/shell satu owner; akun baru/pergantian akun tidak bocor state. | Browser dua akun dan mutasi/reload/login, code owner inventory, screenshot row/preview; satu unit komponen gagal. |
+| AC-06 / RC-06 | AGENTS/D-10, EVIDENCE: source binding UI-M3-01–03 dipetakan ke owner/AC/bukti, beda sengaja dicatat; lint, format, Chromium dan focused DB/API pada kode berubah lulus. | Log command terpisah dengan commit, viewport/data/browser/font, comparison images/notes; capture M2 lama tidak mengganti current implementation. |
+
+Evidence `evidence/DAILY-M3-03-<checkpoint>/` berisi matriks Playwright dan source/app capture baru. Baseline sumber committed yang tidak berubah boleh dirujuk dengan artifact commit/path/blob; capture aplikasi selalu baru. Tidak perlu bukti halaman sambutan/daftar/masuk/Settings yang tidak berubah, kecuali regresi sesi dan shell yang langsung dikonsumsi. Hard stop: jika UI memerlukan skema/query baru atau owner shell/list diganti, kembali ke keputusan dan gerbang terkait.
