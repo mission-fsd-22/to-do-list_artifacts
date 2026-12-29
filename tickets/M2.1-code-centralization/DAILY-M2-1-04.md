@@ -1,6 +1,6 @@
 # DAILY-M2-1-04 — one scrim style token
 
-- State: awaiting_review; batch 4; milestone M2.1-P04/C-04. Code baseline: https://github.com/mission-fsd-22/to-do-list at 1ce6543e850039f25a804cb5d5e99bf90859b2ad. GO-001 handoff code commit: 7e511fc6b3c062bcab434b1cd126508446bb634d.
+- State: approved; batch 4; milestone M2.1-P04/C-04. Code baseline: https://github.com/mission-fsd-22/to-do-list at 1ce6543e850039f25a804cb5d5e99bf90859b2ad. GO-001 handoff code commit: 7e511fc6b3c062bcab434b1cd126508446bb634d.
 - Authority: [M2.1](../../contexts/implementation/milestones/M2.1-code-centralization.md), [audit C-04/C-07](../../evidence/DAILY-M2-1-audit/audit-report.md), [D-02/10](../../contexts/implementation/decisions.md), [set](README.md), code AGENTS.md. Dependency: M2 closeout. Successor: 05; H-04 to three CSS consumers.
 - Activation: active-in-this-ticket. Reuse: RD-04 extract-shared; RD-07 reuse-existing shell. Legacy: forbidden. SQL/empty state: not-applicable; UI still checks zero-task drawer/editor states.
 
@@ -25,3 +25,4 @@ Source HTML mobile aside/drawer CSS at max-width 700px, dialog::backdrop, #modal
 | AC-03 / RC-03 | D-10: lint and format checks and focused Chromium cases pass at ticket commit. | Command logs with exit codes and changed-file scope; prior gate logs fail. |
 
 Stop if the change requires a theme policy or altered overlay hierarchy; those decisions belong to M4/planning.
+
