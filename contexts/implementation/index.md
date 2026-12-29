@@ -2,7 +2,7 @@
 
 - ID: `DAILY-IC`; revisi: `v3`; format: `implementation-context-creation@v1`; status: `ready` untuk peta implementasi lanjutan.
 - Klasifikasi sekarang: `hybrid` — akun/sesi, MySQL, shell M1 dan siklus tugas M2 adalah batas nyata localhost; discovery, Settings dan jaringan perangkat kedua belum selesai.
-- Kesiapan ticket: M2 `achieved`; M2.1 audit selesai dengan paket refactor kandidat, belum ticket/implementasi; M3–M5 tetap mengikuti keputusan dan dependency masing-masing. Lihat [readiness dan bukti](verification.md).
+- Kesiapan ticket: M2 dan M2.1 `achieved`; M2.1 closeout tercatat di [DAILY-M2-1 close-001](../../checkpoints/DAILY-M2-1/close-001.md). M3–M5 tetap mengikuti keputusan dan dependency masing-masing. Lihat [readiness dan bukti](verification.md).
 - Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit audit: `1ce6543e850039f25a804cb5d5e99bf90859b2ad` (worktree kode bersih). Dasar produk/stack: [Project v4](../project/project-v4.md), [rekam Project](../project/supporting-project-v4.md), [Stack v4](../stack/stack-v4.md), [rekam Stack](../stack/supporting-stack-v4.md). Baseline historis Implementation Context v2 terikat commit `3808dcbed881e5029e764fca60479b4723c9b9dd`; SHA-256 prototipe `FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4`.
 
 ## Read first
@@ -11,7 +11,7 @@ Untuk audit/refactor M2.1, baca [M2.1](milestones/M2.1-code-centralization.md), 
 
 ## Eksekusi saat ini
 
-M1 selesai untuk localhost; gate RC-05 lintas perangkat pada checkpoint M1 tetap `BLOCKED` dan ditunda oleh keputusan penutupan, bukan terbukti. M2 selesai pada [closeout](../../checkpoints/DAILY-M2/close-001.md). M2.1 [audit](../../evidence/DAILY-M2-1-audit/audit-report.md) selesai; kandidat refactor menunggu ticket set dan gate implementasi. M3-P01 menunggu D-07; M4 mengikuti kontrak tugas M2 dan dapat berjalan sejajar M3; M5-P01 menunggu D-04.
+M1 selesai untuk localhost; gate RC-05 lintas perangkat pada checkpoint M1 tetap `BLOCKED` dan ditunda oleh keputusan penutupan, bukan terbukti. M2 selesai pada [closeout](../../checkpoints/DAILY-M2/close-001.md), dan M2.1 selesai pada [closeout](../../checkpoints/DAILY-M2-1/close-001.md). M3-P01 menunggu D-07; M4 mengikuti kontrak tugas M2 dan dapat berjalan sejajar M3; M5-P01 menunggu D-04.
 
 ## Registry milestone
 
@@ -19,7 +19,7 @@ M1 selesai untuk localhost; gate RC-05 lintas perangkat pada checkpoint M1 tetap
 | --- | --- | --- | --- | --- |
 | M1 — akun dan shell | achieved (localhost); lintas perangkat deferred | [M1](milestones/M1-account-workspace.md) | Tidak ada | Preservasi sesi/shell untuk M2 dan M4; jaringan M5 |
 | M2 — siklus tugas | achieved | [M2](milestones/M2-task-lifecycle.md) | M1 | Kontrak tugas dan daftar dasar untuk M3/M4 |
-| M2.1 — sentralisasi terarah | audit-complete; implementation-planned | [M2.1](milestones/M2.1-code-centralization.md) | M2 closeout | Sebelum ticket refactor dan ketika seam bersama dikonsumsi downstream |
+| M2.1 — sentralisasi terarah | achieved | [M2.1](milestones/M2.1-code-centralization.md) · [closeout](../../checkpoints/DAILY-M2-1/close-001.md) | M2 closeout | Rekonsiliasi seam ketika dikonsumsi downstream |
 | M3 — penemuan tugas | planned; D-07 blocked | [M3](milestones/M3-task-discovery.md) | M2 | Setelah kontrak tugas dan hari tersedia |
 | M4 — Settings | planned | [M4](milestones/M4-settings.md) | M1, M2 | Setelah kontrak tugas; paralel dengan M3 |
 | M5 — penerimaan dan perangkat kedua | planned; D-04 blocked | [M5](milestones/M5-delivery.md) | M1, M2, M3, M4 | Operasi LAN dan gate produk akhir |

@@ -1,6 +1,6 @@
 # DAILY-TS-M2-1 — sentralisasi terarah M2.1
 
-- Status: ready for GO; revision v1; milestone DAILY-IC-M2.1; code repository https://github.com/mission-fsd-22/to-do-list at 1ce6543e850039f25a804cb5d5e99bf90859b2ad. Creating this set does not approve implementation.
+- Status: closed; M2.1 achieved; revision v1; milestone DAILY-IC-M2.1. Closeout: [DAILY-M2-1 close-001](../../checkpoints/DAILY-M2-1/close-001.md). Integrated code reviewed at `7e511fc6b3c062bcab434b1cd126508446bb634d`.
 - Authority: [Project v4](../../contexts/project/project-v4.md), [Stack v4](../../contexts/stack/stack-v4.md), [Implementation Context](../../contexts/implementation/index.md), [M2.1](../../contexts/implementation/milestones/M2.1-code-centralization.md), [M2 closeout](../../checkpoints/DAILY-M2/close-001.md), [decisions D-01/02/06/09/10](../../contexts/implementation/decisions.md), [audit C-01–07](../../evidence/DAILY-M2-1-audit/audit-report.md), and code-repository AGENTS.md. Parent M2 is achieved. No M3/M4 capability, new provider, schema migration or LAN opening is authorized.
 - Database gate: the user explicitly approved the existing schema/ERD and C-03 query design in this conversation before ticket finalization. The approval covers internal deduplication of the two status-update expressions, with no structural or semantic change. A material redesign requires renewed approval.
 - Quality authority: D-10, existing npm run lint, npm run format:check, npm test (Chromium), npm run test:db. No new formatter/linter setup or exception. Prototype and Atlas artifacts remain outside application formatting/linting.
@@ -9,13 +9,13 @@
 
 | Ticket | Owner outcome | State | Direct dependency | Batch |
 | --- | --- | --- | --- | --- |
-| [DAILY-M2-1-01](DAILY-M2-1-01.md) | Shared same-origin JSON transport | planned | M2 closeout | 1 |
-| [DAILY-M2-1-02](DAILY-M2-1-02.md) | Shared browser task-rich-content owner | planned | M2 closeout | 2 |
-| [DAILY-M2-1-03](DAILY-M2-1-03.md) | Single repository completed-at transition expression | approved | M2 closeout; database gate approved | 3 |
-| [DAILY-M2-1-04](DAILY-M2-1-04.md) | Shared scrim style token | awaiting_review | M2 closeout | 4 |
-| [DAILY-M2-1-05](DAILY-M2-1-05.md) | Current-commit integration and audit gate | planned | 01–04 accepted outputs | 5 |
+| [DAILY-M2-1-01](DAILY-M2-1-01.md) | Shared same-origin JSON transport | approved · [CK PASS](../../feedback/DAILY-M2-1-01-ck-001.md) | M2 closeout | 1 |
+| [DAILY-M2-1-02](DAILY-M2-1-02.md) | Shared browser task-rich-content owner | approved · [CK PASS](../../feedback/DAILY-M2-1-02-ck-001.md) | M2 closeout | 2 |
+| [DAILY-M2-1-03](DAILY-M2-1-03.md) | Single repository completed-at transition expression | approved · [CK PASS](../../feedback/DAILY-M2-1-03-ck-001.md) | M2 closeout; database gate approved | 3 |
+| [DAILY-M2-1-04](DAILY-M2-1-04.md) | Shared scrim style token | approved · [CK PASS](../../feedback/DAILY-M2-1-04-ck-002.md) | M2 closeout | 4 |
+| [DAILY-M2-1-05](DAILY-M2-1-05.md) | Current-commit integration and audit gate | approved · [CK PASS](../../feedback/DAILY-M2-1-05-ck-001.md) | 01–04 accepted outputs | 5 |
 
-P01–P04 have no semantic dependency on each other. Execute sequentially to reduce shared test/asset conflicts; independent branches may be parallel only with a clean merge and fresh owner evidence. P05 is a separate aggregate decision, not a repair ticket. Its extra cost is a fresh audit and aggregate lint/format/Chromium/DB/visual evidence at the combined commit. Next eligible GO: 01–04, after choosing one and recording its checkpoint. Failed owner evidence returns to that owner under normal review; P05 does not depend on a failed P05 PASS.
+P01–P04 had no semantic dependency on each other and were executed sequentially to reduce shared test/asset conflicts. P05 was a separate aggregate decision, not a repair ticket; its fresh audit and lint/format/Chromium/DB/visual evidence were reviewed at the combined commit. All owner and aggregate reviews passed; see the closeout above. Any later work consuming these seams belongs to its own downstream ticket and gate.
 
 ## Data contract approved for C-03
 
@@ -62,4 +62,4 @@ All captures compare source and application with equivalent data/viewport and do
 
 ## Readiness and exit
 
-Security-readiness IDs SR-01 transport/session/error boundary, SR-02 Delta/browser/server authority, SR-03 owner-scoped persistence and rollback, SR-04 scrim-only style boundary are mapped in owner tickets. M2.1 keeps D-04 LAN policy deferred and D-09 Quill advisory path unchanged. Audit candidate discovery was bounded to 20 production units and direct consumers; the gate reruns its documented method on the final commit and checks C-01–04 clones absent, C-05/06 local, C-07 reused. Gate PASS requires owner CK acceptance plus current-code evidence; this set itself is ready for GO but does not claim M2.1 achieved.
+Security-readiness IDs SR-01 transport/session/error boundary, SR-02 Delta/browser/server authority, SR-03 owner-scoped persistence and rollback, SR-04 scrim-only style boundary are mapped in owner tickets. M2.1 keeps D-04 LAN policy deferred and D-09 Quill advisory path unchanged. Audit discovery covered 20 baseline production units and direct consumers; P05 reran the documented method on the integrated commit and verified C-01–04 owners, C-05/06 local, and C-07 reused. All five tickets and the current-code gate have CK `PASS`; M2.1 closeout is recorded at [DAILY-M2-1 close-001](../../checkpoints/DAILY-M2-1/close-001.md).
