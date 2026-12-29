@@ -63,19 +63,19 @@ Selected: browser HTML/CSS/JavaScript, Node.js 24 LTS, Express 5, MySQL 8.4 Inno
 | UI JSON export and historical folder proposal | No material selected stack case: export is not required, and MySQL supersedes the earlier candidate mechanism. |
 | My Tasks/Settings menu names | No additional material stack case: existing CD-05/CD-07 cover their behavior; names do not change technology. |
 
-Second pass: the account-to-session boundary is CD-01; authorization is separately CD-02; persisted records and cross-device access are CD-03; different users' concurrent writes are CD-04; status, rich detail, and deletion are CD-05; date/search behavior is CD-06; profile/theme/responsiveness is CD-07. Every CD has a Project Context source, one handling row, and a validation scenario. No active material source remains unclassified.
+Second pass: the account-to-session boundary backed by MySQL account data is CD-01; authorization over MySQL records is separately CD-02; persisted records and cross-device access through the local MySQL backend are CD-03; different users' concurrent MySQL writes are CD-04; persisted task status, rich detail, and deletion are CD-05; queries and date/search behavior over owned tasks are CD-06; MySQL-backed profile plus theme/responsiveness is CD-07. These remain Project Context outcome cases, not cases invented by the database choice. Every CD has a Project Context source, one handling row, and a validation scenario. No active material source remains unclassified.
 
 ## Drivers and guarantees
 
 | Case | Trigger and adverse consequence | Required guarantee/capability | Claim state |
 | --- | --- | --- | --- |
-| CD-01 | Registration/sign-in/out; a forged or stale session could act as another user. | Backend-owned identity/session and protected credential handling. | Outcome documented; attack inferred. |
-| CD-02 | Cross-account request or Delete All; another account's records could leak or be removed. | Server-side authorization on every read and change. | Boundary documented; attack inferred. |
-| CD-03 | Browser or device changes; browser-local data disappears from view. | Shared persistent source and reachable backend; success only after durable write. | User-intent; interrupted-write risk inferred. |
-| CD-04 | Two accounts save concurrently; shared whole-file overwrite could lose data. | Per-account ownership and database concurrency/transaction capability. | Outcome user-intent; failure mechanism inferred. |
-| CD-05 | Task changes or rich content reload; data could be partial, invalid, or unsafe to render. | Valid state transitions and durable structured content. | Outcome documented/user-intent; unsafe rendering inferred. |
-| CD-06 | Boundary of today/overdue or combined filters; lists could disagree. | Consistent date semantics and query criteria. | Outcome documented; cross-device date mismatch inferred. |
-| CD-07 | Small viewport/theme/profile update; controls or identity could become unusable. | Browser layout adaptation and persisted profile/theme behavior. | Outcome documented/user-intent. |
+| CD-01 | Registration/sign-in/out against MySQL-backed account data; a forged or stale session could act as another user. | Backend-owned identity/session and protected credential handling. | Outcome documented; attack inferred. |
+| CD-02 | Cross-account request or Delete All against MySQL-backed records; another account's data could leak or be removed. | Server-side authorization on every read and change. | Boundary documented; attack inferred. |
+| CD-03 | Browser or device changes, or a MySQL write fails; saved data could be unavailable or a failed save reported as successful. | Reachable local backend and MySQL as shared durable source; success only after durable write. | User-intent; interrupted-write risk inferred. |
+| CD-04 | Two accounts save to MySQL concurrently; incorrect ownership scope or partial updates could lose or mix changes. | Per-account ownership and InnoDB concurrency/transaction capability. | Outcome user-intent; failure mechanism inferred. |
+| CD-05 | MySQL-backed task changes or rich content reload; data could be partial, invalid, or unsafe to render. | Valid state transitions and durable structured content. | Outcome documented/user-intent; unsafe rendering inferred. |
+| CD-06 | Boundary of today/overdue or combined filters over MySQL-backed tasks; lists could disagree. | Consistent date semantics and query criteria. | Outcome documented; cross-device date mismatch inferred. |
+| CD-07 | Small viewport/theme/profile update; controls or identity could become unusable or MySQL-backed profile changes could be lost. | Browser layout adaptation and persisted profile behavior. | Outcome documented/user-intent; loss mechanism inferred. |
 
 Method probe: MySQL InnoDB transactions are relevant to CD-04/CD-05, but a distributed event or outbox method has no current source boundary because no external workflow is requested. Replayed write handling may matter during implementation; no new user-facing feature follows from it. A scoped security lens is relevant to credential/session and record ownership; detailed control choices belong to Implementation Context and tickets. A backup/recovery method is an operational seam, with policy and proof left for implementation. No accepted post-milestone centralization audit exists, so no clone detector was selected.
 
