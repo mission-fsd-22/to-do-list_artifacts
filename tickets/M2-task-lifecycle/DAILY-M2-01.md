@@ -1,6 +1,6 @@
 # DAILY-M2-01 — kontrak dan skema tugas
 
-- State: `planned`; batch 1; trace M2-P01, OUT-01/04, SC-01/05/10. Code baseline `56685ccb3a8edf79301b512fa762eb1aac24d1db` at `https://github.com/mission-fsd-22/to-do-list`.
+- State: `awaiting_review`; batch 1; trace M2-P01, OUT-01/04, SC-01/05/10. Code baseline `56685ccb3a8edf79301b512fa762eb1aac24d1db` at `https://github.com/mission-fsd-22/to-do-list`.
 - Authority: [M2](../../contexts/implementation/milestones/M2-task-lifecycle.md), [D-01/06/09/10](../../contexts/implementation/decisions.md), [set dan persetujuan skema](README.md). Dependency: M1 account/session/DB handoff. Successors: 02 via H-01a, 03/04 via H-01b.
 - Activation: `preparation-only` for task capability, activated by 02; migration runner itself is reachable. Legacy: `forbidden`. SQL: `intended-migration` plus `ephemeral-test-setup`; no production-data seed.
 

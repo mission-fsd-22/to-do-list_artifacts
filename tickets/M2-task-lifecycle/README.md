@@ -1,6 +1,6 @@
 # DAILY-TS-M2 — siklus tugas pribadi
 
-- Status set: `ready` untuk urutan perencanaan; setiap ticket `planned`, belum GO atau approved. Revisi artefak v1; milestone `DAILY-IC-M2 / M2`.
+- Status set: `ready` untuk urutan perencanaan; `DAILY-M2-01` `awaiting_review`, ticket lain `planned`. Revisi artefak v1; milestone `DAILY-IC-M2 / M2`.
 - Repository kode: `https://github.com/mission-fsd-22/to-do-list`, commit `56685ccb3a8edf79301b512fa762eb1aac24d1db`. Perubahan sejak baseline Implementation Context `3808dcbed881e5029e764fca60479b4723c9b9dd` hanya gerbang skema/ERD pada `AGENTS.md`; aplikasi M1 tidak berubah. Prototipe `requirements/UI/daily-workspace-quill-v12.html`, SHA-256 `FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4`.
 - Otoritas: [Project v4](../../contexts/project/project-v4.md), [Stack v3](../../contexts/stack/stack-v3.md), [Implementation Context](../../contexts/implementation/index.md), [M2](../../contexts/implementation/milestones/M2-task-lifecycle.md), [D-01/02/06/09/10](../../contexts/implementation/decisions.md), [verification](../../contexts/implementation/verification.md), dan `AGENTS.md` kode. Pengguna menyetujui skema/ERD M2 dalam percakapan ini sesudah revisi `modified_by_account_id`; persetujuan berlaku hanya untuk rancangan dan cakupan yang ditampilkan. Perubahan material mengulang gerbang.
 - Predecessor: M1 localhost closed, DAILY-M1-01–05 approved/CK PASS. Handoff sesi, profil, shell, MySQL dan quality commands tetap dipakai. D-04 perangkat kedua tetap deferred; M2 tidak membuka LAN.
@@ -10,13 +10,13 @@
 
 | ID | Outcome pemilik | State | Dependensi langsung | Batch |
 | --- | --- | --- | --- | --- |
-| [DAILY-M2-01](DAILY-M2-01.md) | Skema tugas, kontrak dan validasi server | planned | M1 handoff | 1 |
+| [DAILY-M2-01](DAILY-M2-01.md) | Skema tugas, kontrak dan validasi server | awaiting_review | M1 handoff | 1 |
 | [DAILY-M2-02](DAILY-M2-02.md) | API dan penyimpanan tugas milik sesi | planned | 01 | 2, paralel dengan 03 |
 | [DAILY-M2-03](DAILY-M2-03.md) | Dialog/editor Quill dan state lokal | planned | 01 | 2, paralel dengan 02 |
 | [DAILY-M2-04](DAILY-M2-04.md) | Daftar dasar dan integrasi API/editor | planned | 02, 03 | 3 |
 | [DAILY-M2-05](DAILY-M2-05.md) | Gate integrasi M2 | planned | 04 | 4 |
 
-`01 → {02,03} → 04 → 05`. 01 adalah next eligible untuk GO setelah environment MySQL lokal tersedia; 02/03 memerlukan handoff 01 yang diterima. 03 menyiapkan state editor terisolasi dan hanya 04 mengaktifkan penyimpanan nyata. 05 memeriksa, bukan memperbaiki otomatis. Pemecahan ini mengikuti lima outcome/authority boundary M2; tidak ada ticket lint/filter atau review duplikat.
+`01 → {02,03} → 04 → 05`. 01 sudah diserahkan untuk CK; 02/03 memerlukan handoff 01 yang diterima. 03 menyiapkan state editor terisolasi dan hanya 04 mengaktifkan penyimpanan nyata. 05 memeriksa, bukan memperbaiki otomatis. Pemecahan ini mengikuti lima outcome/authority boundary M2; tidak ada ticket lint/filter atau review duplikat.
 
 ## Kontrak data yang disetujui
 
