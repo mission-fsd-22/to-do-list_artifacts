@@ -1,0 +1,29 @@
+
+> test:db
+> node tests/db-integration.js && node tests/task-contract-db.js && node tests/task-api-db.js
+
+Applied 001_accounts
+Applied 002_tasks
+Already applied 001_accounts
+Already applied 002_tasks
+Schema: accounts, schema_migrations, sessions, tasks; unique email, session owner/expiry/revocation; accounts=0 sessions=0
+Duplicate normalized email: rejected; temporary account removed
+Health with MySQL: 200 ready
+After health: accounts=0 sessions=0
+Auth: empty, validation, duplicate, hash, two-account isolation, session lifecycle, CSRF, rate limit, restart passed
+Unknown route: 404 not_found, no configuration exposed
+Auth after MySQL outage: 503 safe failure, no reported write success
+Health after MySQL outage: 503 unavailable
+Empty migration: Applied 001_accounts
+Applied 002_tasks
+Repeat migration: Already applied 001_accounts
+Already applied 002_tasks
+Schema: 12 approved columns/types/nullability; PK, two account FKs, owner/update/id index; ledger=001,002; tasks=0
+Upgrade migration: Already applied 001_accounts
+Applied 002_tasks
+Repeat upgrade: Already applied 001_accounts
+Already applied 002_tasks
+Upgrade: existing account/session preserved; no task seed; repeat migration unchanged
+Validator: title, enums, real/order dates, identity/timestamp injection, unsupported embed/attribute, 2000 ops, 30000 code points, 64 KiB, terminal/blank newline checked
+Round-trip: checklist/divider JSON preserved; TODO completed_at=NULL; both account FKs reject missing identity
+Task API: empty, CRUD/Delta, DONE/reopen, two-account isolation, invalid matrix, 404, CSRF, faulted writes passed
