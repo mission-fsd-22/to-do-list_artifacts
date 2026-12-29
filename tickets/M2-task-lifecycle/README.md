@@ -1,6 +1,6 @@
 # DAILY-TS-M2 — siklus tugas pribadi
 
-- Status set: `ready` untuk urutan perencanaan; `DAILY-M2-01` `approved`, `DAILY-M2-02` `approved`, `DAILY-M2-03` `approved`, ticket 04–05 `planned`. Revisi artefak v1; milestone `DAILY-IC-M2 / M2`.
+- Status set: `ready` untuk urutan perencanaan; ticket 01–04 `approved`, perbaikan 04-01 `planned`, gate 05 tertahan pada RC-04. Revisi artefak v1 dengan penambahan `PD-M2-01`; milestone `DAILY-IC-M2 / M2`.
 - Repository kode: `https://github.com/mission-fsd-22/to-do-list`, commit `56685ccb3a8edf79301b512fa762eb1aac24d1db`. Perubahan sejak baseline Implementation Context `3808dcbed881e5029e764fca60479b4723c9b9dd` hanya gerbang skema/ERD pada `AGENTS.md`; aplikasi M1 tidak berubah. Prototipe `requirements/UI/daily-workspace-quill-v12.html`, SHA-256 `FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4`.
 - Otoritas: [Project v4](../../contexts/project/project-v4.md), [Stack v3](../../contexts/stack/stack-v3.md), [Implementation Context](../../contexts/implementation/index.md), [M2](../../contexts/implementation/milestones/M2-task-lifecycle.md), [D-01/02/06/09/10](../../contexts/implementation/decisions.md), [verification](../../contexts/implementation/verification.md), dan `AGENTS.md` kode. Pengguna menyetujui skema/ERD M2 dalam percakapan ini sesudah revisi `modified_by_account_id`; persetujuan berlaku hanya untuk rancangan dan cakupan yang ditampilkan. Perubahan material mengulang gerbang.
 - Predecessor: M1 localhost closed, DAILY-M1-01–05 approved/CK PASS. Handoff sesi, profil, shell, MySQL dan quality commands tetap dipakai. D-04 perangkat kedua tetap deferred; M2 tidak membuka LAN.
@@ -13,10 +13,15 @@
 | [DAILY-M2-01](DAILY-M2-01.md) | Skema tugas, kontrak dan validasi server | approved | M1 handoff | 1 |
 | [DAILY-M2-02](DAILY-M2-02.md) | API dan penyimpanan tugas milik sesi | approved | 01 | 2, paralel dengan 03 |
 | [DAILY-M2-03](DAILY-M2-03.md) | Dialog/editor Quill dan state lokal | approved | 01 | 2, paralel dengan 02 |
-| [DAILY-M2-04](DAILY-M2-04.md) | Daftar dasar dan integrasi API/editor | planned | 02, 03 | 3 |
-| [DAILY-M2-05](DAILY-M2-05.md) | Gate integrasi M2 | planned | 04 | 4 |
+| [DAILY-M2-04](DAILY-M2-04.md) | Daftar dasar dan integrasi API/editor | approved (CK PASS) | 02, 03 | 3 |
+| [DAILY-M2-04-01](DAILY-M2-04-01.md) | Stabilkan tes breakpoint shell | planned | 04 CK PASS dan bukti gate 05 | 3R |
+| [DAILY-M2-05](DAILY-M2-05.md) | Gate integrasi M2 | blocked pada RC-04; perlu run ulang | 04; perbaikan 04-01 sebelum run ulang | 4 |
 
-`01 → {02,03} → 04 → 05`. 01 telah CK PASS; 02/03 memakai handoff 01 yang diterima. 03 menyiapkan state editor terisolasi dan hanya 04 mengaktifkan penyimpanan nyata. 05 memeriksa, bukan memperbaiki otomatis. Pemecahan ini mengikuti lima outcome/authority boundary M2; tidak ada ticket lint/filter atau review duplikat.
+Urutan semula `01 → {02,03} → 04 → 05`; setelah temuan gate, kelanjutan `04 CK PASS → 04-01 CK PASS → ulangi 05`. 01–04 telah CK PASS. 03 menyiapkan state editor terisolasi dan 04 mengaktifkan penyimpanan nyata. 05 memeriksa, bukan memperbaiki otomatis. 04-01 mengatasi satu blocker test harness tanpa membuka kembali owner 04.
+
+### PD-M2-01 — penambahan perbaikan gate
+
+Pengguna meminta `DAILY-M2-04-01` setelah [gate attempt 05](../../evidence/DAILY-M2-05-go-001/gate-report.md) menunjukkan `npm test` pertama gagal 1/20 pada tes breakpoint shell dan run ulang lulus. 04 tetap CK `PASS`; tidak ada AC, skema, atau implementasi 04 yang dibuka kembali. 05 tetap memiliki RC-01–05 dan tidak mengambil pekerjaan perbaikan; RC-04 belum terbukti pada attempt itu. Ticket baru memiliki satu outcome berbeda: menstabilkan harness visual M1-02 yang dikonsumsi M1-04. Biaya tambahan adalah pengulangan tes breakpoint, dua run suite Chromium, dan gate 05 baru pada commit hasil perbaikan. Jalur kelanjutan: baseline 04 CK PASS + bukti attempt 05 → 04-01 GO/CK → ulangi 05. Tidak ada siklus yang mensyaratkan 05 PASS untuk memperbaiki blocker 05. Ticket 04-01 adalah ticket berikutnya yang dapat dipilih untuk GO; pembuatan ticket ini tidak mengotorisasi implementasinya.
 
 ## Kontrak data yang disetujui
 
