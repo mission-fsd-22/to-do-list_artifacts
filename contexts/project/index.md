@@ -2,6 +2,8 @@
 
 Current revision: v4 · Format: `create-project-context@v3` · Status: `ready`
 
+Reconciled with [M2.1 closeout](../../checkpoints/DAILY-M2-1/close-001.md) at code commit `7e511fc6b3c062bcab434b1cd126508446bb634d`; product scope and revision are unchanged.
+
 - [Project request](project-v4.md)
 - [Supporting review record](supporting-project-v4.md)
 - [Revision history](history.md)

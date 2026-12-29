@@ -1,6 +1,10 @@
 # Decision Register — Daily
 
-Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit sumber refresh: `3808dcbed881e5029e764fca60479b4723c9b9dd`.
+Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit rekonsiliasi M2.1: `7e511fc6b3c062bcab434b1cd126508446bb634d`. Keputusan D-01–D-10 di bawah mempertahankan asal dan status masing-masing; rujukan commit M1/M2 di dalamnya adalah bukti historis.
+
+## Handoff keputusan setelah M2.1
+
+[Closeout M2.1](../../checkpoints/DAILY-M2-1/close-001.md) menyelesaikan owner transport JSON browser (D-01/D-10), rincian Delta browser (D-06/D-09), ekspresi transisi `completed_at` repository (D-06), dan token scrim UI (D-02). Tidak ada keputusan produk, stack, skema atau query baru dari closeout itu. M3 dan M4 merekonsiliasi owner tersebut pada ticket yang mengonsumsinya. Status D-07 (`blocked` untuk M3), D-08 (`proposed` untuk persistensi tema M4), dan D-04 (`deferred` untuk M5) tidak berubah; gerbang persetujuan skema/ERD tetap berlaku untuk pekerjaan data/query berikutnya.
 
 Keputusan berikut membatasi bentuk implementasi, bukan menentukan endpoint, tabel, algoritma, atau nama file. Klaim `confirmed` bersumber dari Project/Stack Context; inferensi implementasi ditandai eksplisit.
 

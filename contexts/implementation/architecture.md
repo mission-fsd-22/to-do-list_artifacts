@@ -1,10 +1,16 @@
 # Architecture Overview — Daily
 
-Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit yang diinspeksi untuk refresh ini: `3808dcbed881e5029e764fca60479b4723c9b9dd`. Catatan M1 di bawah mempertahankan dasar commit historisnya.
+Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit rekonsiliasi M2.1: `7e511fc6b3c062bcab434b1cd126508446bb634d`. Bagian M1 dan perencanaan sesudah M1 di bawah mempertahankan dasar historis `3808dcbed881e5029e764fca60479b4723c9b9dd`.
+
+## Keadaan setelah M2.1
+
+`observed`: [closeout M2.1](../../checkpoints/DAILY-M2-1/close-001.md) dan kode pada commit rekonsiliasi menunjukkan M1 akun/sesi/shell serta M2 tugas telah berjalan pada localhost. Transport JSON browser dimiliki `src/ui/json-transport.js` dan dipakai klien akun/tugas; kontrak rincian Delta browser dimiliki `src/ui/task-rich-content.js` dan dipakai editor/daftar; ekspresi transisi `completed_at` memiliki satu owner di `src/task-repository.js`; scrim memiliki satu token di `src/ui/daily.css` yang dipakai drawer/editor/dialog hapus. M2.1 tidak menambah skema, route atau kemampuan M3/M4. Pemilik modul akun, tugas, shell dan kebijakan error lokal tetap pada batasnya.
+
+M3 memperluas pembacaan daftar melalui task-client dan menjaga row/preview M2; M4 memperluas Settings/profil dan token tema tanpa menyalin transport atau scrim; M5 memeriksa empat seam tersebut bersama alur produk, operasi dan perangkat kedua. M3 tetap menunggu D-07 serta persetujuan skema/ERD untuk query; pekerjaan data M4 menunggu D-08 dan persetujuan skema/ERD. D-04 tetap memblokir pembuktian LAN M5. Ini handoff owner yang sudah ada, bukan keputusan data/query baru.
 
 ## Produk akhir dan batasnya
 
-`documented`: Daily adalah ruang kerja tugas pribadi responsif untuk pemilik akun. Alur akhir mencakup daftar/masuk/keluar, profil dan tanggal, buat/ubah/selesaikan/hapus tugas dengan rincian Quill Delta, pencarian dan tampilan waktu, pengaturan profil dan tema, serta data yang dapat dibuka kembali dari perangkat lain. Dua akun bekerja serentak pada data masing-masing. Penerimaan akhir memeriksa alur, pemisahan akun, data tersimpan, dan layar desktop/mobile. Dasar: [Project v4](../project/project-v4.md) dan [Stack v3](../stack/stack-v3.md).
+`documented`: Daily adalah ruang kerja tugas pribadi responsif untuk pemilik akun. Alur akhir mencakup daftar/masuk/keluar, profil dan tanggal, buat/ubah/selesaikan/hapus tugas dengan rincian Quill Delta, pencarian dan tampilan waktu, pengaturan profil dan tema, serta data yang dapat dibuka kembali dari perangkat lain. Dua akun bekerja serentak pada data masing-masing. Penerimaan akhir memeriksa alur, pemisahan akun, data tersimpan, dan layar desktop/mobile. Dasar: [Project v4](../project/project-v4.md) dan [Stack v4](../stack/stack-v4.md).
 
 `documented`: Browser memakai HTML/CSS/JavaScript; Node.js/Express lokal melayani permintaan; hanya backend mengakses MySQL InnoDB melalui mysql2. Tidak ada layanan database eksternal. Quill 2.0.3, ESLint 10, Prettier 3, Playwright 1.66.1 dengan Chromium yang cocok adalah pilihan Stack Context. `inferred`: server lokal harus tetap hidup dan terjangkau untuk penggunaan perangkat lain. Ketersediaan nyata belum terbukti.
 

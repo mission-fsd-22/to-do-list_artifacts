@@ -5,7 +5,7 @@ Request: [project-v4.md](project-v4.md)
 - Format: `create-project-context@v3`
 - Readiness: `ready`
 - Source code repository: `https://github.com/mission-fsd-22/to-do-list`
-- Source code commit: `0a9e0bbfc7ec5658c2d7345b6533db9172d1a5d7`
+- Source code commit for this reconciliation: `7e511fc6b3c062bcab434b1cd126508446bb634d`. The product-request decision baseline remains `0a9e0bbfc7ec5658c2d7345b6533db9172d1a5d7`.
 - Tracked requirement: `C:/Workspace/to-do-list/requirements/requirements.md`, Slides 3–5.
 - User-supplied UI evidence: `C:/Workspace/to-do-list/requirements/UI/daily-workspace-quill-v12.html`, untracked in the code working tree; SHA-256 `FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4`.
 - Revision reason: the user moved the storage mechanism decision from Project Context to Stack Context. The project request now commits to persistent account, profile, and task data and cross-device retrieval as an outcome, while JSON files, shared folders, directory layout, and browser file APIs become inputs for stack probing. This materially changes the committed deliverable and acceptance boundary. The v1–v3 pairs are preserved in [history.md](history.md).
@@ -109,6 +109,8 @@ Confirmed vision: a user opens Daily, registers or signs in, manages personal ta
 Confirmed delivery exit: check the current SC-01–SC-06 and SC-09–SC-12 across several screen sizes, with two users editing their respective accounts concurrently, and with a returning user accessing saved data from another device. Record each failed agreed condition with evidence. Close when all agreed conditions pass or remaining in-scope deficiencies are explicitly accepted or deferred by the project requester. New capabilities require a separate scope decision. Source: user's latest reply agreeing to the presented review rule.
 
 ## Handoff to Stack Context
+
+M2.1 reconciliation: [the achieved closeout](../../checkpoints/DAILY-M2-1/close-001.md) confirms a maintenance change to four shared code owners at the integrated code commit above. It adds no user-facing capability, product rule, storage requirement, or acceptance condition. The confirmed Project v4 request and its OUT/DEL/REQ/SC trace therefore remain current; M3 discovery, M4 Settings, and M5 cross-device acceptance retain their existing product scope. Implementation Context owns the downstream code-seam handoff.
 
 Probe storage mechanisms that preserve accounts, profiles, and tasks across sessions and devices without an external database service. Treat the user's earlier JSON files, shared local folder, and per-user-ID directories as candidates, not predetermined design. Assess browser/device access, simultaneous edits by different users, account confidentiality, and migration from the UI's current localStorage behavior. Do not infer that JSON export alone supplies persistence.
 

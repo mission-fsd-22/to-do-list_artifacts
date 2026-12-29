@@ -1,6 +1,6 @@
 # Stack Context
 
-Current revision: v4 · Format: `create-stack-context@v5` · Status: `ready` · Source-code commit: `1ce6543e850039f25a804cb5d5e99bf90859b2ad`
+Current revision: v4 · Format: `create-stack-context@v5` · Status: `ready` · Source-code commit: `7e511fc6b3c062bcab434b1cd126508446bb634d`
 
 - [Stack Context](stack-v4.md)
 - [Supporting review record](supporting-stack-v4.md)
