@@ -2,7 +2,7 @@
 
 - ID: `DAILY-IC-M1`; revisi: `v1`; format: `implementation-context-creation@v1`; status: `ready` untuk perencanaan M1.
 - Klasifikasi: `greenfield` (prototipe UI ada, aplikasi produksi, runtime, dan data otoritatif belum ada).
-- Kesiapan pembuatan ticket: `ready` untuk paket M1 setelah kontrak ticket menurunkan kriteria di [M1](milestones/M1-account-workspace.md); milestone sesudah M1 belum didekomposisi dan `not-ready`.
+- Kesiapan pembuatan ticket: paket M1 selesai; milestone sesudah M1 belum didekomposisi dan `not-ready` hingga konteks di-refresh.
 - Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit sumber: `e768fb8a670628b377555edbdf3bf6f739e4fa03`.
 - Dasar: [Project v4](../project/project-v4.md), [rekam Project v4](../project/supporting-project-v4.md), [Stack v3](../stack/stack-v3.md), [rekam Stack v3](../stack/supporting-stack-v3.md). Keduanya terikat pada commit kode sebelumnya `0a9e0bbfc7ec5658c2d7345b6533db9172d1a5d7`; inspeksi commit saat ini tidak menemukan perubahan kebutuhan atau prototipe terhadap dasar tersebut. SHA-256 prototipe: `FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4`.
 
@@ -12,13 +12,13 @@ Untuk M1, baca [paket dan gate M1](milestones/M1-account-workspace.md), [arsitek
 
 ## Eksekusi saat ini
 
-Milestone berikutnya: `M1` (planned). Paket yang dapat dimulai: `M1-P01` dan `M1-P02` (paralel aman); `M1-P03` setelah P01, `M1-P04` setelah P02/P03, `M1-P05` setelah P04. Tidak ada keputusan produk yang memblokir pembuatan ticket M1. Detail keamanan dan jaringan harus diputuskan dalam P01 sebelum implementasi sesi; `D-04` menjadi gate sebelum akses perangkat kedua. Bukti predecessor: tidak berlaku.
+Milestone `M1` selesai untuk scope localhost; akses lintas perangkat tetap deferred oleh D-04. Semua lima ticket M1 approved dan seluruh CK review PASS. Gate DAILY-M1-05 menyatakan RC-05 lintas perangkat BLOCKED dan hasil saat checkpoint `needs-review`; penutupan localhost tidak mengklaim gate itu terpenuhi. Sebelum akses perangkat kedua, tetapkan TLS/sertifikat tepercaya dan secure cookie, lalu kumpulkan bukti perangkat nyata.
 
 ## Registry milestone
 
 | ID | Status | Detail | Dependensi langsung | Kapan dibaca |
 | --- | --- | --- | --- | --- |
-| M1 — akun dan kerangka ruang kerja | planned | [M1](milestones/M1-account-workspace.md) | Tidak ada | Ticket set atau implementasi M1 |
+| M1 — akun dan kerangka ruang kerja | complete (localhost); cross-device deferred | [M1](milestones/M1-account-workspace.md) | Tidak ada | Handoff ke perencanaan milestone berikutnya; D-04 sebelum akses lintas perangkat |
 
 Sesudah M1, arah yang belum menjadi milestone terinci: siklus tugas termasuk Quill dan Delete; penemuan tugas berdasarkan waktu/pencarian/filter; Settings dan penerimaan lintas perangkat. Pemecahan, dependensi, dan paketnya perlu dibuat melalui refresh Implementation Context setelah gate M1, tanpa memperluas ticket M1.
 

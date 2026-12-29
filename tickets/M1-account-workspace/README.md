@@ -10,13 +10,13 @@
 
 | ID | Bounded outcome | State | Direct dependency | Batch |
 | --- | --- | --- | --- | --- |
-| [DAILY-M1-01](DAILY-M1-01.md) | Runtime, schema akun/sesi, quality commands | planned | none | 1, parallel with 02 |
+| [DAILY-M1-01](DAILY-M1-01.md) | Runtime, schema akun/sesi, quality commands | approved | none | 1, parallel with 02 |
 | [DAILY-M1-02](DAILY-M1-02.md) | UI akses akun dan empty shell statis | approved | none | 1, parallel with 01 |
-| [DAILY-M1-03](DAILY-M1-03.md) | Backend akun, sesi, profil | planned | 01 | 2 |
+| [DAILY-M1-03](DAILY-M1-03.md) | Backend akun, sesi, profil | approved | 01 | 2 |
 | [DAILY-M1-04](DAILY-M1-04.md) | Browser UI wired to real session | approved | 02, 03 | 3 |
-| [DAILY-M1-05](DAILY-M1-05.md) | M1 evidence and gate decision | planned | 04 | 4 |
+| [DAILY-M1-05](DAILY-M1-05.md) | M1 evidence and gate decision | approved | 04 | 4 |
 
-Current handoff: 04 is approved by CK-001 (`PASS`) on GO checkpoint `go-001` at code commit `9d0f0481ef729a787264a20d3cc5867b5fc4b04a`; 05 is the next planned ticket and may proceed through its own GO after confirming its direct dependency and required harness. Dependencies are interface gates; no ticket silently approves a predecessor.
+Current handoff: all five M1 tickets are approved and have CK-001 (`PASS`) reviews. DAILY-M1-05 checkpoint `go-001` at code commit `3808dcbed881e5029e764fca60479b4723c9b9dd` records localhost gate rows PASS and cross-device RC-05 BLOCKED. The milestone is closed for localhost scope; cross-device access remains deferred under D-04. Dependencies are interface gates; no ticket silently approves a predecessor.
 
 ## Entrypoint, endpoint, handoff and activation graph
 

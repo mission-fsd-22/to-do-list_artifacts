@@ -1,6 +1,6 @@
 # M1 — akun nyata dan kerangka My Tasks kosong
 
-Status: `planned`. Proyek: [Project v4](../../project/project-v4.md); stack: [Stack v3](../../stack/stack-v3.md); keputusan: [D-01–D-05](../decisions.md); verifikasi: [kontrak bukti](../verification.md).
+Status: `complete` untuk scope localhost; akses lintas perangkat `deferred`. Proyek: [Project v4](../../project/project-v4.md); stack: [Stack v3](../../stack/stack-v3.md); keputusan: [D-01–D-05](../decisions.md); verifikasi: [kontrak bukti](../verification.md).
 
 ## Tujuan, batas, dan gate
 
@@ -13,6 +13,12 @@ Scope M1: backend dan database minimum untuk akun, profil, sesi; halaman sambuta
 Urutan: P01 dan P02 tidak saling menunggu. P03 memerlukan lingkungan dan kontrak data P01. P04 menghubungkan UI P02 dengan sesi/profil P03. P05 memeriksa hasil P04 dan memperbaiki kegagalan gate. Penelitian sesi/kredensial dan HTTPS harus selesai sebelum membuka akses LAN. Tanggal hari ini pada M1 mengikuti tampilan lokal browser prototipe; aturan lintas perangkat untuk Today/Overdue ditentukan sebelum milestone tugas berbasis waktu.
 
 Exit gate: bukti [verifikasi](../verification.md) membuktikan daftar/masuk/keluar, sesi, pemisahan dua akun, profil dan tanggal, layar desktop/mobile, serta simpan DB yang bertahan. Jika M1 dinilai hanya pada localhost, bukti perangkat kedua tetap menjadi gap eksplisit dan status pencapaian lintas perangkat tidak diklaim. Jika gate gagal, rework paket penyebab atau refresh M1 sebelum melanjutkan ketergantungan. Handoff: kontrak identitas/pemilik data, shell, dan lingkungan uji untuk siklus tugas berikutnya.
+
+## Keputusan penutupan M1
+
+Pada 2026-12-29, berdasarkan persetujuan eksplisit pengguna, gate lintas perangkat D-04 ditetapkan `deferred` dan bukan penghalang penutupan scope localhost M1. DAILY-M1-01 sampai DAILY-M1-05 berstatus approved dan seluruh CK review berstatus PASS. Bukti DAILY-M1-05 tetap menyatakan RC-05 `BLOCKED` dan hasil gate penuh saat checkpoint `needs-review`; keputusan ini mempersempit klaim penutupan milestone menjadi scope localhost yang sudah dibuktikan, tanpa mengubah atau menimpa checkpoint maupun hasil review ticket.
+
+Penutupan M1 berlaku untuk akun, sesi, profil, dan shell responsif yang diuji pada localhost. M1 tidak mengklaim akses LAN atau lintas perangkat. Sebelum akses perangkat kedua, D-04 harus diselesaikan dengan keputusan TLS/sertifikat, secure cookie, dan bukti end-to-end dari perangkat nyata pada pekerjaan lanjutan.
 
 ## Pemetaan sumber UI ke pemilik dan penerimaan
 

@@ -9,9 +9,9 @@
 | Batas arsitektur M1 | complete | Browser, server, MySQL, sesi dan scope UI tercatat. |
 | Keputusan M1 | partial | HTTPS/sertifikat LAN dan data demo ditunda dengan pemicu jelas. |
 | Paket dan dependensi M1 | complete | Lima paket, graf dan bukti di dokumen M1. |
-| Bukti implementasi | missing | Wajar: belum ada kode/ticket. Gate M1 belum tercapai. |
+| Bukti implementasi | complete untuk localhost | DAILY-M1-01–05 approved dan CK PASS; bukti gate localhost tercatat pada DAILY-M1-05. Akses lintas perangkat deferred berdasarkan keputusan penutupan M1 dan tidak diklaim selesai. |
 
-Status Implementation Context: `ready` untuk ticket M1, bukan pernyataan bahwa M1 sudah tercapai. Ticket-generation readiness M1: `ready`; untuk pekerjaan sesudah M1: `not-ready` hingga paketnya disusun. Tidak ada keputusan yang memblokir pembuatan ticket M1. Pembuktian akses perangkat kedua dan kebijakan sesi harus ditutup sebelum mengklaim hasil produk penuh.
+Status Implementation Context: `ready`. M1 selesai untuk scope localhost; pembuktian akses perangkat kedua dan kebijakan TLS/sertifikat tetap deferred sebelum akses lintas perangkat dapat diklaim. Pekerjaan setelah M1 memerlukan refresh konteks dan ticket set untuk milestone terkait.
 
 ## Kontrak bukti M1
 

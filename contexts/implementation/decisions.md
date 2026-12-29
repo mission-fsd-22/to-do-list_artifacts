@@ -29,7 +29,7 @@ Keputusan berikut membatasi bentuk implementasi, bukan menentukan endpoint, tabe
 - Pertanyaan: Bagaimana HTTPS dan kepercayaan sertifikat disediakan bagi perangkat kedua?
 - Status: `deferred`; klaim: `documented` bahwa HTTPS diperlukan, `unknown` untuk pengaturan LAN/sertifikat nyata.
 - Bukti: [Stack v3](../stack/stack-v3.md#deferred-decisions-and-implementation-handoff).
-- Batas sementara: M1 dapat diuji pada localhost; jangan mengklaim akses lintas perangkat selesai. Sebelum membuka server ke perangkat lain atau menerima gate produk lintas perangkat, P01/P05 menetapkan konfigurasi jaringan dan bukti koneksi HTTPS tepercaya, termasuk cookie aman. Jika lingkungan tidak tersedia, gate lintas perangkat tetap terbuka dan milestone hasil penuh `needs-review`.
+- Batas sementara: M1 ditutup untuk scope localhost berdasarkan bukti DAILY-M1-05. Akses lintas perangkat tetap deferred dan tidak diklaim selesai. Sebelum membuka server ke perangkat lain atau menerima gate produk lintas perangkat, pekerjaan lanjutan menetapkan konfigurasi jaringan dan bukti koneksi HTTPS tepercaya, termasuk cookie aman. Checkpoint DAILY-M1-05 tetap mencatat RC-05 `BLOCKED` dan hasil gate pada saat checkpoint `needs-review`; keputusan penutupan milestone localhost tidak mengubah catatan tersebut.
 - Dampak: M1-P01/P03/P05 dan delivery berikutnya. Pemicu: uji perangkat kedua atau operasi LAN.
 
 ## D-05
