@@ -1,0 +1,26 @@
+
+> test
+> playwright test --project=chromium
+
+
+Running 11 tests using 3 workers
+
+(node:28024) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:28632) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17172) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chromium] › tests\health.spec.js:4:1 › Chromium sees unavailable health when MySQL is unreachable (764ms)
+  ok  3 [chromium] › tests\ui.spec.js:35:1 › shell changes at the 700px breakpoint (1.7s)
+  ok  4 [chromium] › tests\ui.spec.js:61:1 › profile and auth errors render as text (150ms)
+  ok  5 [chromium] › tests\ui.spec.js:83:5 › desktop › source and implementation auth states (691ms)
+  ok  6 [chromium] › tests\ui.spec.js:147:5 › desktop › empty shell and responsive navigation (365ms)
+  ok  7 [chromium] › tests\ui.spec.js:83:5 › mobile › source and implementation auth states (679ms)
+  ok  8 [chromium] › tests\ui.spec.js:147:5 › mobile › empty shell and responsive navigation (1.0s)
+  ok  2 [chromium] › tests\ui-live.spec.js:151:1 › registration, login, reload, two accounts and sign-out use MySQL (2.8s)
+  ok  9 [chromium] › tests\ui-live.spec.js:211:3 › desktop live auth and empty shell (986ms)
+  ok 10 [chromium] › tests\ui-live.spec.js:211:3 › mobile live auth and empty shell (1.2s)
+  ok 11 [chromium] › tests\ui-live.spec.js:270:1 › duplicate, invalid and expired sessions, and database outage stay signed out (2.3s)
+
+  11 passed (13.3s)
