@@ -1,0 +1,85 @@
+code_commit=7e511fc6b3c062bcab434b1cd126508446bb634d
+command: rg -n requestJson|fetch\( src/ui
+src/ui\task-client.js:4:import { requestJson } from "./json-transport.js";
+src/ui\task-client.js:41:      const result = await requestJson("/api/tasks");
+src/ui\task-client.js:61:      const result = await requestJson(path, options);
+src/ui\task-client.js:94:      const result = await requestJson(`/api/tasks/${task.id}`);
+src/ui\json-transport.js:3:export async function requestJson(path, options = {}) {
+src/ui\json-transport.js:4:  const response = await fetch(path, {
+src/ui\account-client.js:4:import { requestJson } from "./json-transport.js";
+src/ui\account-client.js:27:    const result = await requestJson("/api/profile");
+src/ui\account-client.js:57:    const result = await requestJson(path, {
+src/ui\account-client.js:90:      const result = await requestJson("/api/sessions/current", {
+command: rg -n loadTaskQuill|taskQuillFormats|validTaskContent|Divider src/ui
+src/ui\task-rich-content.js:20:export const taskQuillFormats = Object.freeze([...allowedFormats, "divider"]);
+src/ui\task-rich-content.js:22:export function validTaskContent(content) {
+src/ui\task-rich-content.js:135:/** Load local assets and register the task Divider once for both consumers. Reject on asset failure so callers can show their own failure UI. */
+src/ui\task-rich-content.js:136:export function loadTaskQuill() {
+src/ui\task-rich-content.js:141:        class Divider extends BlockEmbed {}
+src/ui\task-rich-content.js:142:        Divider.blotName = "divider";
+src/ui\task-rich-content.js:143:        Divider.tagName = "HR";
+src/ui\task-rich-content.js:144:        Quill.register(Divider);
+src/ui\task-list.js:3:  loadTaskQuill,
+src/ui\task-list.js:4:  taskQuillFormats,
+src/ui\task-list.js:5:  validTaskContent,
+src/ui\task-list.js:82:      const Quill = await loadTaskQuill();
+src/ui\task-list.js:88:        formats: [...taskQuillFormats],
+src/ui\task-list.js:181:      if (validTaskContent(task.content)) {
+src/ui\task-editor.js:4:  loadTaskQuill,
+src/ui\task-editor.js:5:  taskQuillFormats,
+src/ui\task-editor.js:6:  validTaskContent,
+src/ui\task-editor.js:60:      <button type="button" data-action="divider" title="Divider">― Divider</button><button type="button" data-action="undo" title="Undo">↶</button><button type="button" data-action="redo" title="Redo">↷</button>
+src/ui\task-editor.js:134:    if (!validTaskContent(content))
+src/ui\task-editor.js:169:        !validTaskContent(task.content) ||
+src/ui\task-editor.js:194:      const Quill = await loadTaskQuill();
+src/ui\task-editor.js:201:          formats: [...taskQuillFormats],
+command: rg -n completedAtTransition|completed_at|WHERE id = \? AND account_id = \? src/task-repository.js
+6:  t.completed_at AS completedAt, a.name AS modifiedBy
+27:function completedAtTransition(status) {
+30:      "CASE WHEN ? = 'TODO' THEN NULL WHEN status = 'DONE' THEN completed_at ELSE CURRENT_TIMESTAMP(3) END",
+89:       start_date, due_date, content, completed_at)
+109:    const transition = completedAtTransition(draft.status);
+112:       completed_at = ${transition.expression},
+115:       WHERE id = ? AND account_id = ?`,
+135:    const transition = completedAtTransition(status);
+138:       completed_at = ${transition.expression},
+140:       WHERE id = ? AND account_id = ?`,
+150:      "DELETE FROM tasks WHERE id = ? AND account_id = ?",
+command: rg -n --scrim|#161b1766|var\(--scrim\) src/ui CSS
+src/ui/daily.css:18:  --scrim: #161b1766;
+src/ui/daily.css:283:    background: var(--scrim);
+src/ui/task-editor.css:12:  background: var(--scrim);
+src/ui/task-list.css:109:  background: var(--scrim);
+command: rg -n createDailyUI|createTaskEditor|createTaskList src/ui
+src/ui\task-client.js:2:import { createTaskEditor } from "./task-editor.js";
+src/ui\task-client.js:3:import { createTaskList } from "./task-list.js";
+src/ui\task-client.js:80:  const editor = createTaskEditor(root, {
+src/ui\task-client.js:107:  const list = createTaskList(host, {
+src/ui\task-editor.js:38:export function createTaskEditor(host, { onSave, onCancel } = {}) {
+src/ui\task-list.js:70:export function createTaskList(host, actions) {
+src/ui\daily.js:52:export function createDailyUI(root, actions = {}) {
+src/ui\account-client.js:2:import { createDailyUI } from "./daily.js";
+src/ui\account-client.js:71:ui = createDailyUI(document.querySelector("#app"), {
+command: rg -n app routes src/app.js
+49:  app.get("/health", async (_request, response) => {
+84:  app.post("/api/accounts", sameOrigin, async (request, response) => {
+99:  app.post("/api/sessions", sameOrigin, async (request, response) => {
+133:  app.get("/api/profile", async (request, response) => {
+163:  app.post("/api/tasks", sameOrigin, (request, response) =>
+169:  app.get("/api/tasks", (request, response) =>
+174:  app.get("/api/tasks/:id", (request, response) =>
+182:  app.put("/api/tasks/:id", sameOrigin, (request, response) =>
+191:  app.patch("/api/tasks/:id/status", sameOrigin, (request, response) =>
+200:  app.delete("/api/tasks/:id", sameOrigin, (request, response) =>
+212:  app.delete("/api/sessions/current", sameOrigin, async (request, response) => {
+command: rg --files src/migrations
+src/migrations\002_tasks.sql
+src/migrations\001_accounts.sql
+command: sha256 source prototype
+FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4
+command: disposable fixture residue by test prefix
+daily-m1-mysql-*:
+daily-m2-mysql-*:
+daily-m2-api-*:
+daily-m1-04-mysql-*:
+exit=0
