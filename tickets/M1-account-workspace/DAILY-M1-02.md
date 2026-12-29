@@ -1,6 +1,6 @@
 # DAILY-M1-02 — source-faithful access UI and empty workspace shell
 
-- State: `planned`; batch 1; trace: M1-P02, REQ-01/06.
+- State: `approved`; batch 1; trace: M1-P02, REQ-01/06.
 - Code repository/commit used for planning: `https://github.com/mission-fsd-22/to-do-list` at `e768fb8a670628b377555edbdf3bf6f739e4fa03`.
 - Authority: [M1 P02 and UI map](../../contexts/implementation/milestones/M1-account-workspace.md), [D-02/D-03](../../contexts/implementation/decisions.md), repository `AGENTS.md`, source HTML `requirements/UI/daily-workspace-quill-v12.html` (SHA-256 in set index).
 - Dependencies: none, parallel-safe with 01. Successor: 04 through `H-03`; 01 quality command output must be consumed when it becomes available. Activation: `preparation-only` for account/profile data; 04 is immediate activator. Legacy: `forbidden`. SQL and data empty state: not applicable; UI empty state below.

@@ -11,7 +11,7 @@
 | ID | Bounded outcome | State | Direct dependency | Batch |
 | --- | --- | --- | --- | --- |
 | [DAILY-M1-01](DAILY-M1-01.md) | Runtime, schema akun/sesi, quality commands | planned | none | 1, parallel with 02 |
-| [DAILY-M1-02](DAILY-M1-02.md) | UI akses akun dan empty shell statis | planned | none | 1, parallel with 01 |
+| [DAILY-M1-02](DAILY-M1-02.md) | UI akses akun dan empty shell statis | approved | none | 1, parallel with 01 |
 | [DAILY-M1-03](DAILY-M1-03.md) | Backend akun, sesi, profil | planned | 01 | 2 |
 | [DAILY-M1-04](DAILY-M1-04.md) | Browser UI wired to real session | planned | 02, 03 | 3 |
 | [DAILY-M1-05](DAILY-M1-05.md) | M1 evidence and gate decision | planned | 04 | 4 |
