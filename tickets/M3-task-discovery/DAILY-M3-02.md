@@ -1,6 +1,6 @@
 # DAILY-M3-02 — API query dan hitungan penemuan tugas milik sesi
 
-- State: `awaiting_review`; batch 2; milestone M3-P02; trace OUT-02/04, SC-02/05/06/11. Code baseline `7e511fc6b3c062bcab434b1cd126508446bb634d` di `https://github.com/mission-fsd-22/to-do-list`.
+- State: `approved` after [CK-001 PASS](../../feedback/DAILY-M3-02-ck-001.md); batch 2; milestone M3-P02; trace OUT-02/04, SC-02/05/06/11. Code baseline `7e511fc6b3c062bcab434b1cd126508446bb634d` di `https://github.com/mission-fsd-22/to-do-list`.
 - Authority: [M3](../../contexts/implementation/milestones/M3-task-discovery.md), [D-01/06/07/10](../../contexts/implementation/decisions.md), [set dan skema/ERD yang disetujui](README.md#kontrak-data-dan-kalender-yang-disetujui), [01/H-M3-01](DAILY-M3-01.md), `AGENTS.md` kode.
 - Dependencies: 01 accepted contract; M2/M2.1 closeout. Successor: 03 memakai H-M3-02; 04 memverifikasi current-code. Activation: `active-in-this-ticket` via GET route produksi. Reuse: RD-M3-01/04; tidak membuat repository atau validator akun kedua. Legacy: `forbidden` untuk duplicate browser filtering/SQL list; default GET M2 dipertahankan sebagai kontrak predecessor yang masih hidup. SQL: `ephemeral-test-setup` saja; tidak ada intended migration atau production data. Empty: ES-M3-02 di bawah.
 
@@ -36,3 +36,4 @@ SR-M3-01 `implement-now` (D-01): setiap rows, total dan count owner-scoped oleh 
 | AC-06 / RC-06 | D-10, VALIDATION: lint dan format pada file kode/tes terdampak lulus; focused API/DB dan regresi M2 GET dijalankan. | Log terpisah `npm run lint`, `npm run format:check`, `npm run test:db` atau focused harness dengan exit code dan commit; hasil lama tidak mengganti current run. |
 
 Evidence diarahkan ke `evidence/DAILY-M3-02-<checkpoint>/` dan checkpoint memetakan RC. UI binding tidak berlaku sebagai perubahan tampilan; 03 pemilik binding UI-M3-01–03. Hard stop: perubahan material schema/ERD/query di luar persetujuan atau kegagalan mempertahankan owner sesi mengembalikan rancangan ke keputusan pengguna sebelum implementasi lebih lanjut.
+
