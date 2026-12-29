@@ -1,6 +1,6 @@
 # DAILY-M3-03 — overview, toolbar dan pager My Tasks pada data nyata
 
-- State: `planned`; batch 3; milestone M3-P03; trace OUT-02, SC-02/06/11. Code baseline `7e511fc6b3c062bcab434b1cd126508446bb634d` di `https://github.com/mission-fsd-22/to-do-list`.
+- State: `awaiting_review` after [GO-001](../../checkpoints/DAILY-M3-03/go-001.md); batch 3; milestone M3-P03; trace OUT-02, SC-02/06/11. Code baseline `7e511fc6b3c062bcab434b1cd126508446bb634d` di `https://github.com/mission-fsd-22/to-do-list`.
 - Authority: [M3](../../contexts/implementation/milestones/M3-task-discovery.md), [D-01/02/07/10](../../contexts/implementation/decisions.md), [01/H-M3-01](DAILY-M3-01.md), [02/H-M3-02](DAILY-M3-02.md), [set UI binding](README.md#ui-sumber--pemilik--kriteria--bukti-yang-direncanakan), `AGENTS.md` kode, prototipe SHA di set.
 - Dependencies: 01, 02 accepted outputs; M1 shell, M2 list/editor, M2.1 transport/rich-content/scrim. Successor: 04 gate. Activation: `active-in-this-ticket`. Reuse: RD-M3-02/03/04/05/06. Legacy: `forbidden` untuk filter/paging hasil penuh di browser atau `localStorage`; hanya jalur API H-M3-02. SQL: `ephemeral-test-setup` pada fixture browser/DB; tidak mengubah skema/query. Empty: ES-M3-03 di bawah.
 
