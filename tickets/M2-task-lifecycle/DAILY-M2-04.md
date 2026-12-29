@@ -1,6 +1,6 @@
 # DAILY-M2-04 — daftar tugas dan alur terintegrasi
 
-- State: `planned`; batch 3; trace M2-P04, OUT-01/02/03/04, SC-01/03/04/05/10. Code baseline `56685ccb3a8edf79301b512fa762eb1aac24d1db` at `https://github.com/mission-fsd-22/to-do-list`.
+- State: `approved` (CK PASS; see [CK-001](../../feedback/DAILY-M2-04-ck-001.md)); batch 3; trace M2-P04, OUT-01/02/03/04, SC-01/03/04/05/10. Code baseline `56685ccb3a8edf79301b512fa762eb1aac24d1db` at `https://github.com/mission-fsd-22/to-do-list`.
 - Authority: [M2](../../contexts/implementation/milestones/M2-task-lifecycle.md), [D-01/02/06/09/10](../../contexts/implementation/decisions.md), [set](README.md), source HTML lines 8, 15, 36, 40–44. Dependencies: 02 H-02 and 03 H-03; M1 shell. Successor: 05 H-04 and M3 base list.
 - Activation: `active-in-this-ticket`. Legacy: `forbidden`. SQL: no new migration/query structure; consumes 02 query. Tests use ephemeral fixtures only.
 

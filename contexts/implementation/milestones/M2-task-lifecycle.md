@@ -2,7 +2,7 @@
 
 Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit sumber: `3808dcbed881e5029e764fca60479b4723c9b9dd`.
 
-Status: `planned`. Trace: OUT-01/OUT-02/OUT-03/OUT-04, REQ-02/04/05/07/12, SC-01/03/04/05/10. Dasar: [Project v4](../../project/project-v4.md), [Stack v3](../../stack/stack-v3.md), [arsitektur](../architecture.md), [keputusan](../decisions.md), [verifikasi](../verification.md).
+Status: `achieved`. Closeout: [DAILY-M2 close-001](../../checkpoints/DAILY-M2/close-001.md), based on DAILY-M2-05 GO-002 and CK-001 `PASS`. Trace: OUT-01/OUT-02/OUT-03/OUT-04, REQ-02/04/05/07/12, SC-01/03/04/05/10. Dasar: [Project v4](../../project/project-v4.md), [Stack v3](../../stack/stack-v3.md), [arsitektur](../architecture.md), [keputusan](../decisions.md), [verifikasi](../verification.md).
 
 ## Outcome dan gate
 

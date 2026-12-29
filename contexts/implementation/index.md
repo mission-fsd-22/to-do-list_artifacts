@@ -2,7 +2,7 @@
 
 - ID: `DAILY-IC`; revisi: `v2`; format: `implementation-context-creation@v1`; status: `ready` untuk peta implementasi lanjutan.
 - Klasifikasi sekarang: `hybrid` — akun/sesi, MySQL dan shell M1 adalah batas nyata localhost; tugas, discovery, Settings dan jaringan perangkat kedua belum selesai.
-- Kesiapan ticket penuh: M2–M5 `not-ready` sampai keputusan dan predecessor masing-masing selesai; M2-P01 dapat menjadi sumber ticket berikutnya. Lihat [readiness dan bukti](verification.md).
+- Kesiapan ticket penuh: M2 `achieved`; M3–M5 tetap mengikuti keputusan dan dependency masing-masing. Lihat [readiness dan bukti](verification.md).
 - Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit sumber: `3808dcbed881e5029e764fca60479b4723c9b9dd`. Working tree kode bersih saat inspeksi. Dasar produk/stack: [Project v4](../project/project-v4.md), [rekam Project](../project/supporting-project-v4.md), [Stack v3](../stack/stack-v3.md), [rekam Stack](../stack/supporting-stack-v3.md). Keduanya terikat commit awal `0a9e0bbfc7ec5658c2d7345b6533db9172d1a5d7`; kebutuhan dan prototipe tetap cocok pada refresh ini. SHA-256 prototipe `FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4`.
 
 ## Read first
@@ -11,14 +11,14 @@ Untuk pekerjaan berikutnya, baca [M2](milestones/M2-task-lifecycle.md), handoff 
 
 ## Eksekusi saat ini
 
-M1 selesai untuk localhost; gate RC-05 lintas perangkat pada checkpoint M1 tetap `BLOCKED` dan ditunda oleh keputusan penutupan, bukan terbukti. Kandidat berikutnya M2-P01; M2-P03 menunggu pemeriksaan D-09. M3-P01 menunggu D-07; M4 mengikuti kontrak tugas M2 dan dapat berjalan sejajar M3; M5-P01 menunggu D-04. Tidak ada ticket M2–M5 yang disetujui oleh dokumen ini.
+M1 selesai untuk localhost; gate RC-05 lintas perangkat pada checkpoint M1 tetap `BLOCKED` dan ditunda oleh keputusan penutupan, bukan terbukti. M2 selesai dan tercatat achieved pada [closeout](../../checkpoints/DAILY-M2/close-001.md). M3-P01 menunggu D-07; M4 mengikuti kontrak tugas M2 dan dapat berjalan sejajar M3; M5-P01 menunggu D-04.
 
 ## Registry milestone
 
 | ID | Status | Detail | Dependensi langsung | Kapan dibaca |
 | --- | --- | --- | --- | --- |
 | M1 — akun dan shell | achieved (localhost); lintas perangkat deferred | [M1](milestones/M1-account-workspace.md) | Tidak ada | Preservasi sesi/shell untuk M2 dan M4; jaringan M5 |
-| M2 — siklus tugas | planned | [M2](milestones/M2-task-lifecycle.md) | M1 | Ticket tugas dan editor |
+| M2 — siklus tugas | achieved | [M2](milestones/M2-task-lifecycle.md) | M1 | Kontrak tugas dan daftar dasar untuk M3/M4 |
 | M3 — penemuan tugas | planned; D-07 blocked | [M3](milestones/M3-task-discovery.md) | M2 | Setelah kontrak tugas dan hari tersedia |
 | M4 — Settings | planned | [M4](milestones/M4-settings.md) | M1, M2 | Setelah kontrak tugas; paralel dengan M3 |
 | M5 — penerimaan dan perangkat kedua | planned; D-04 blocked | [M5](milestones/M5-delivery.md) | M1, M2, M3, M4 | Operasi LAN dan gate produk akhir |
