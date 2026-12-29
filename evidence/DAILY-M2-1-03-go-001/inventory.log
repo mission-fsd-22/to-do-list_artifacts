@@ -1,0 +1,9 @@
+Code commit: d8cd892aa801ec95f5c2e3f66d203d7c6e2aaaa8
+Migration change inventory: git diff --name-only HEAD^ HEAD -- src/migrations
+Changed migration paths: 0
+Migration graph:
+src/migrations\002_tasks.sql
+src/migrations\001_accounts.sql
+Disposable fixture cleanup after npm run test:db and npm test:
+daily-m2-api-* remaining: 0
+daily-m1-04-mysql-* remaining: 0
