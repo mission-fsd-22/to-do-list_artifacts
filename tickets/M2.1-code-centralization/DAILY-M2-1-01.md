@@ -1,6 +1,6 @@
 # DAILY-M2-1-01 — one browser JSON transport
 
-- State: planned; batch 1; milestone M2.1-P01/C-01. Code baseline: https://github.com/mission-fsd-22/to-do-list at 1ce6543e850039f25a804cb5d5e99bf90859b2ad.
+- State: approved; batch 1; milestone M2.1-P01/C-01. Code baseline: https://github.com/mission-fsd-22/to-do-list at 1ce6543e850039f25a804cb5d5e99bf90859b2ad.
 - Authority: [M2.1](../../contexts/implementation/milestones/M2.1-code-centralization.md), [audit C-01](../../evidence/DAILY-M2-1-audit/audit-report.md), [D-01/10](../../contexts/implementation/decisions.md), [set](README.md). Dependency: M2 closeout. Successor: 05; H-01 to existing account/task callers.
 - Activation: active-in-this-ticket. Reuse: RD-01 extract-shared; RD-07 reuse-existing; RD-05 keep-local. Legacy: forbidden. SQL: not-applicable. Empty state: no profile/session or no tasks retains existing UI/API behavior.
 
@@ -29,3 +29,4 @@ SR-01 implement-now (D-01, OWASP ASVS API/session, NIST SC/SI): preserve same-or
 ## UI, evidence and stop
 
 UI is behavior-preservation only: signed-out welcome/login and signed-in My Tasks empty/error/filled, desktop/mobile when affected by requests. Existing UI owner daily.js and task-client remain; no new page/visual token. Bind source signed-in shell and #tasks to AC-02 and a fresh Chromium observation; stable source comparison may cite M2 evidence. GO records actual caller→helper→UI path. Stop if the shared helper must own account/task policy or changes the server contract; route that to planning.
+
