@@ -11,7 +11,7 @@
 | --- | --- | --- | --- | --- |
 | [DAILY-M2-1-01](DAILY-M2-1-01.md) | Shared same-origin JSON transport | planned | M2 closeout | 1 |
 | [DAILY-M2-1-02](DAILY-M2-1-02.md) | Shared browser task-rich-content owner | planned | M2 closeout | 2 |
-| [DAILY-M2-1-03](DAILY-M2-1-03.md) | Single repository completed-at transition expression | planned | M2 closeout; database gate approved | 3 |
+| [DAILY-M2-1-03](DAILY-M2-1-03.md) | Single repository completed-at transition expression | approved | M2 closeout; database gate approved | 3 |
 | [DAILY-M2-1-04](DAILY-M2-1-04.md) | Shared scrim style token | planned | M2 closeout | 4 |
 | [DAILY-M2-1-05](DAILY-M2-1-05.md) | Current-commit integration and audit gate | planned | 01–04 accepted outputs | 5 |
 

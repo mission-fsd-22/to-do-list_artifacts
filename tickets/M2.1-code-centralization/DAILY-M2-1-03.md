@@ -1,6 +1,6 @@
 # DAILY-M2-1-03 — one completed-at transition expression
 
-- State: planned; batch 3; milestone M2.1-P03/C-03. Code baseline: https://github.com/mission-fsd-22/to-do-list at 1ce6543e850039f25a804cb5d5e99bf90859b2ad.
+- State: approved; batch 3; milestone M2.1-P03/C-03. Code baseline: https://github.com/mission-fsd-22/to-do-list at 1ce6543e850039f25a804cb5d5e99bf90859b2ad.
 - Authority: [M2.1](../../contexts/implementation/milestones/M2.1-code-centralization.md), [audit C-03/C-05](../../evidence/DAILY-M2-1-audit/audit-report.md), [D-01/06/10](../../contexts/implementation/decisions.md), [set](README.md), and explicit user schema/ERD/query approval in this conversation. Dependency: M2 closeout and approval. Successor: 05; H-03 to PUT/PATCH callers.
 - Activation: active-in-this-ticket. Reuse: RD-03 extract-shared inside repository; RD-05 keep-local account transaction. Legacy: forbidden. SQL: ephemeral-test-setup only for disposable DB fixtures; no intended-migration or production-data. Empty state: absent task or foreign-owned task yields existing 404/null, no write.
 
