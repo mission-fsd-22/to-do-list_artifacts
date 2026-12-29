@@ -1,4 +1,4 @@
-# Architecture Overview — M1
+# Architecture Overview — Daily
 
 ## Produk akhir dan batasnya
 
@@ -23,3 +23,24 @@ Tekanan metode: sesi dan kredensial menuntut penyimpanan server, hash satu arah 
 ## Handoff
 
 M1 menyerahkan identitas sesi tepercaya, profil tersimpan, kerangka navigasi responsif, serta pola pengujian browser/backend. Paket berikutnya dapat memakai kontrak pemilik akun untuk tugas. Bila kontrak sesi/data berubah, refresh keputusan dan semua dependensi sebelum membuat ticket tugas.
+
+## Rekonsiliasi repository setelah M1
+
+`observed` pada commit kode `3808dcbed881e5029e764fca60479b4723c9b9dd`: aplikasi Node/Express, migrasi MySQL akun/sesi, endpoint daftar/masuk/profil baca/keluar, UI akses dan My Tasks kosong, serta uji backend/Playwright sudah ada. Ini mengubah klasifikasi perencanaan berikutnya menjadi `hybrid`: batas akun/sesi dan shell localhost adalah kode nyata yang harus dipertahankan; tugas, Settings, dan bagian prototipe lainnya masih belum diimplementasi. Klasifikasi greenfield di atas adalah sejarah saat M1 direncanakan, bukan deskripsi repo saat ini. Tidak ditemukan skema tugas atau data tugas produksi di kode yang diinspeksi; keberadaan data pengguna pada instalasi nyata tetap `unknown`.
+
+| Batas kini | Pertahankan / perluas | Pemilik dan konsumen berikutnya |
+| --- | --- | --- |
+| `src/app.js`, `src/auth.js`, `src/account-repository.js`, `src/migrations/001_accounts.sql` | Sesi server, cookie dan asal permintaan, akun/profil baca, MySQL otoritatif; perluas kontrak akses yang selalu dibatasi pemilik. | Akun M1 → tugas M2, discovery M3, Settings M4, jaringan M5. |
+| `src/ui/index.html`, `daily.css`, `daily.js`, `account-client.js` | UI sambutan/daftar/masuk, shell, profil/tanggal dan empty state. Ganti hanya placeholder area tugas saat paket M2/M3 mengaktifkannya. | Shell M1 → editor/daftar M2, toolbar M3, Settings M4. |
+| `tests/*`, `playwright.config.js`, `eslint.config.js`, `package.json` | Uji sesi/DB dan entrypoint lint/format/Chromium tetap berlaku; perluas skenario, jangan menimpa bukti M1. | Semua paket kode dan gate M2–M5. |
+| Prototipe `requirements/UI/daily-workspace-quill-v12.html` | Referensi tampilan/state/interaksi; `localStorage`, akun contoh dan CDN demo bukan sumber data aplikasi. | Setiap pemilik UI membandingkan bagian scope ticket pada data sepadan. |
+
+## Bentuk implementasi sesudah M1
+
+`documented` oleh Project/Stack: tugas, rincian Delta, profil dan preferensi harus bertahan lewat backend dan MySQL; browser tidak memegang identitas atau data otoritatif. `inferred` dari kode kini: kontrak sesi yang sudah berjalan menjadi pintu masuk bersama untuk endpoint tugas/Settings. Perubahan state hanya dianggap berhasil setelah respons simpan DB; kegagalan tidak boleh memalsukan keberhasilan UI. Setiap baca, ubah, status dan hapus memakai akun sesi sebagai pemilik, bukan ID akun dari browser. Delete All terbatas pada akun sesi dan semua status.
+
+M2 menetapkan bentuk tugas dan menghubungkan editor/daftar ke data nyata. M3 menambahkan semantik view waktu serta query/filter/pager pada daftar M2. M4 menambahkan Settings; M3 dan M4 paralel aman setelah M2 karena keduanya menggunakan kontrak tugas, dengan verifikasi tema bersama saat integrasi. M5 menyatukan bukti dan menutup D-04 sebelum akses jaringan. Backup/restore MySQL diuji sebelum serah. Tidak ada queue atau workflow eksternal: permintaan sinkron dan transaksi DB yang tepat cukup untuk perubahan lokal ini; batas transaksi dan kesalahan ditentukan pada ticket dari invariant paket.
+
+Wilayah UI berulang yang perlu dibandingkan saat ticket set: shell/nav/header/profil dan token gaya M1 dipakai oleh My Tasks dan Settings dengan judul, aksi New task, dan nav aktif yang berbeda; daftar tugas M2 menjadi konsumen discovery M3; dialog/editor M2 berbagi tema dengan daftar/Settings. Ini calon batas bersama berdasar peran dan konsumen, bukan perintah untuk membuat API komponen tertentu. Validasi tanggal/status/Delta, aturan pemilik, state Done, serta token tema adalah kontrak yang memperoleh lebih dari satu konsumen; ticket set memutuskan lokasi dan bentuk reuse dari kode aktual.
+
+Riset yang mengubah batas: inspeksi repo menunjukkan M1 adalah batas hidup sehingga M2 harus menjaga sesi dan MySQL yang ada; Project/Stack menetapkan Quill Delta dan hari lokal prototipe, tetapi kesetaraan kalender antar perangkat belum diputuskan untuk M3; lingkungan TLS/sertifikat perangkat kedua belum ada untuk M5. Jangan mempromosikan asumsi tersebut menjadi keputusan implementasi tanpa bukti/gate di [decisions.md](decisions.md).
