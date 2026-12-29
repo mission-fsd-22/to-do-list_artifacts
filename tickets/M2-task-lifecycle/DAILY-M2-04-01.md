@@ -1,6 +1,6 @@
 # DAILY-M2-04-01 — stabilkan tes breakpoint shell
 
-- State: `planned`; batch `3R`; trace: D-02, D-10, M2-P05 RC-04, dan keputusan penambahan `PD-M2-01` pada [indeks set](README.md).
+- State: `approved` (CK PASS); batch `3R`; trace: D-02, D-10, M2-P05 RC-04, dan keputusan penambahan `PD-M2-01` pada [indeks set](README.md).
 - Repository kode: `https://github.com/mission-fsd-22/to-do-list`, baseline `afd7436ced2aae5e2876313303c70e07f60246ad`. Sumber temuan: [gate attempt 05](../../evidence/DAILY-M2-05-go-001/gate-report.md) pada commit artefak `76525bf0a0150dccb0bbc1a0a40fa558e2904af2`.
 - Otoritas: permintaan pengguna membuat ticket ini; [M1-02 AC-02](../M1-account-workspace/DAILY-M1-02.md) untuk shell/breakpoint, [M1-04 AC-03](../M1-account-workspace/DAILY-M1-04.md) untuk konsumsi shell oleh sesi, [M2-05 AC-04](DAILY-M2-05.md) untuk gate repeatable; [D-02/D-10](../../contexts/implementation/decisions.md) dan `AGENTS.md` kode.
 - Dependensi: DAILY-M2-04 CK-001 `PASS` dan baseline kode/evidence di atas. Tidak bergantung pada DAILY-M2-05 `PASS` karena ticket ini memperbaiki blocker gate itu. Successor: pengulangan DAILY-M2-05 setelah ticket ini CK `PASS`.

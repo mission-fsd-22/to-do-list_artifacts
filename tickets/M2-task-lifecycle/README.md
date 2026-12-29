@@ -14,8 +14,8 @@
 | [DAILY-M2-02](DAILY-M2-02.md) | API dan penyimpanan tugas milik sesi | approved | 01 | 2, paralel dengan 03 |
 | [DAILY-M2-03](DAILY-M2-03.md) | Dialog/editor Quill dan state lokal | approved | 01 | 2, paralel dengan 02 |
 | [DAILY-M2-04](DAILY-M2-04.md) | Daftar dasar dan integrasi API/editor | approved (CK PASS) | 02, 03 | 3 |
-| [DAILY-M2-04-01](DAILY-M2-04-01.md) | Stabilkan tes breakpoint shell | planned | 04 CK PASS dan bukti gate 05 | 3R |
-| [DAILY-M2-05](DAILY-M2-05.md) | Gate integrasi M2 | blocked pada RC-04; perlu run ulang | 04; perbaikan 04-01 sebelum run ulang | 4 |
+| [DAILY-M2-04-01](DAILY-M2-04-01.md) | Stabilkan tes breakpoint shell | approved (CK PASS) | 04 CK PASS dan gate 05 dilanjutkan | 3R |
+| [DAILY-M2-05](DAILY-M2-05.md) | Gate integrasi M2 | approved (CK PASS) | 04 dan 04-01 CK PASS | 4 |
 
 Urutan semula `01 → {02,03} → 04 → 05`; setelah temuan gate, kelanjutan `04 CK PASS → 04-01 CK PASS → ulangi 05`. 01–04 telah CK PASS. 03 menyiapkan state editor terisolasi dan 04 mengaktifkan penyimpanan nyata. 05 memeriksa, bukan memperbaiki otomatis. 04-01 mengatasi satu blocker test harness tanpa membuka kembali owner 04.
 
