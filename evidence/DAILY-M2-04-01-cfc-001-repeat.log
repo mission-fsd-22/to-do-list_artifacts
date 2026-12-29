@@ -1,0 +1,35 @@
+
+Running 10 tests using 8 workers
+
+(node:21584) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:32172) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:7648) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:24272) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:27784) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:9080) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14988) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:11080) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  2 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (3.8s)
+  ok  1 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (3.9s)
+  ok  4 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (3.9s)
+  ok  3 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (4.4s)
+  ok  5 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (4.3s)
+  ok  8 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (3.6s)
+  ok  6 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (3.7s)
+  ok  7 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (3.7s)
+(node:25704) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:16504) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 10 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (1.0s)
+  ok  9 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (1.1s)
+
+  10 passed (14.5s)
