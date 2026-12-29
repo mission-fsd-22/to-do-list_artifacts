@@ -1,5 +1,7 @@
 # M3 — penemuan dan tampilan tugas
 
+Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit sumber: `3808dcbed881e5029e764fca60479b4723c9b9dd`.
+
 Status: `planned`. Trace: OUT-02/OUT-04, REQ-03/08/12, SC-02/05/06/11. Dasar: [Project v4](../../project/project-v4.md), [Stack v3](../../stack/stack-v3.md), [keputusan](../decisions.md), [verifikasi](../verification.md).
 
 ## Outcome dan gate

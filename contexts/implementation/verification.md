@@ -1,5 +1,7 @@
 # Verifikasi dan readiness — Daily
 
+Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit sumber refresh: `3808dcbed881e5029e764fca60479b4723c9b9dd`.
+
 ## Readiness board
 
 | Area | Keadaan | Dasar / konsekuensi |

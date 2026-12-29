@@ -1,5 +1,7 @@
 # Architecture Overview — Daily
 
+Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit yang diinspeksi untuk refresh ini: `3808dcbed881e5029e764fca60479b4723c9b9dd`. Catatan M1 di bawah mempertahankan dasar commit historisnya.
+
 ## Produk akhir dan batasnya
 
 `documented`: Daily adalah ruang kerja tugas pribadi responsif untuk pemilik akun. Alur akhir mencakup daftar/masuk/keluar, profil dan tanggal, buat/ubah/selesaikan/hapus tugas dengan rincian Quill Delta, pencarian dan tampilan waktu, pengaturan profil dan tema, serta data yang dapat dibuka kembali dari perangkat lain. Dua akun bekerja serentak pada data masing-masing. Penerimaan akhir memeriksa alur, pemisahan akun, data tersimpan, dan layar desktop/mobile. Dasar: [Project v4](../project/project-v4.md) dan [Stack v3](../stack/stack-v3.md).

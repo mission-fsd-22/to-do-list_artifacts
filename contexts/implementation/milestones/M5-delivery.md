@@ -1,5 +1,7 @@
 # M5 — penerimaan produk dan akses perangkat kedua
 
+Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit sumber: `3808dcbed881e5029e764fca60479b4723c9b9dd`.
+
 Status: `planned`; jalur jaringan `blocked` oleh D-04 sampai keputusan lingkungan nyata. Trace: DEL-01, OUT-01–04, REQ-01–09/12, SC-01–06/09–12. Dasar: [Project v4](../../project/project-v4.md), [Stack v3](../../stack/stack-v3.md), [keputusan](../decisions.md), [verifikasi](../verification.md).
 
 ## Outcome dan gate

@@ -1,5 +1,7 @@
 # Decision Register — Daily
 
+Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit sumber refresh: `3808dcbed881e5029e764fca60479b4723c9b9dd`.
+
 Keputusan berikut membatasi bentuk implementasi, bukan menentukan endpoint, tabel, algoritma, atau nama file. Klaim `confirmed` bersumber dari Project/Stack Context; inferensi implementasi ditandai eksplisit.
 
 ## D-01
