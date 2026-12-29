@@ -12,7 +12,7 @@
 | [DAILY-M2-1-01](DAILY-M2-1-01.md) | Shared same-origin JSON transport | planned | M2 closeout | 1 |
 | [DAILY-M2-1-02](DAILY-M2-1-02.md) | Shared browser task-rich-content owner | planned | M2 closeout | 2 |
 | [DAILY-M2-1-03](DAILY-M2-1-03.md) | Single repository completed-at transition expression | approved | M2 closeout; database gate approved | 3 |
-| [DAILY-M2-1-04](DAILY-M2-1-04.md) | Shared scrim style token | planned | M2 closeout | 4 |
+| [DAILY-M2-1-04](DAILY-M2-1-04.md) | Shared scrim style token | awaiting_review | M2 closeout | 4 |
 | [DAILY-M2-1-05](DAILY-M2-1-05.md) | Current-commit integration and audit gate | planned | 01–04 accepted outputs | 5 |
 
 P01–P04 have no semantic dependency on each other. Execute sequentially to reduce shared test/asset conflicts; independent branches may be parallel only with a clean merge and fresh owner evidence. P05 is a separate aggregate decision, not a repair ticket. Its extra cost is a fresh audit and aggregate lint/format/Chromium/DB/visual evidence at the combined commit. Next eligible GO: 01–04, after choosing one and recording its checkpoint. Failed owner evidence returns to that owner under normal review; P05 does not depend on a failed P05 PASS.
