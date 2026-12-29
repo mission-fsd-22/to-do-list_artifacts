@@ -1,6 +1,6 @@
 # DAILY-M1-01 — runtime, account schema and quality entrypoints
 
-- State: `planned`; batch 1; trace: M1-P01, REQ-06/12, SC-09.
+- State: `approved`; batch 1; trace: M1-P01, REQ-06/12, SC-09.
 - Code repository/commit used for planning: `https://github.com/mission-fsd-22/to-do-list` at `e768fb8a670628b377555edbdf3bf6f739e4fa03`.
 - Authority: [M1 P01](../../contexts/implementation/milestones/M1-account-workspace.md), [D-01/D-03/D-04](../../contexts/implementation/decisions.md), [Stack v3](../../contexts/stack/stack-v3.md).
 - Dependencies: none. Successor: 03 through `H-01`; 02–04 consume `H-02` quality commands.
