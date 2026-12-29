@@ -1,6 +1,6 @@
 # DAILY-M1-03 — real account, session and profile backend
 
-- State: `planned`; batch 2; trace: M1-P03, REQ-06/12, SC-05/09.
+- State: `approved`; batch 2; trace: M1-P03, REQ-06/12, SC-05/09.
 - Code repository/commit used for planning: `https://github.com/mission-fsd-22/to-do-list` at `e768fb8a670628b377555edbdf3bf6f739e4fa03`.
 - Authority: [M1 P03](../../contexts/implementation/milestones/M1-account-workspace.md), [D-01/D-04](../../contexts/implementation/decisions.md), [Project account workflow](../../contexts/project/project-v4.md), [Stack v3](../../contexts/stack/stack-v3.md).
 - Dependency: 01 accepted `H-01` schema/runtime and `H-02` quality commands, plus available disposable MySQL. Successor: 04 consumes `H-04`; later task milestone consumes session-derived owner ID after its own planning. Activation: `active-in-this-ticket`. Legacy: `forbidden`. SQL: no new migration unless required by the accepted H-01 schema; ephemeral test setup only.
