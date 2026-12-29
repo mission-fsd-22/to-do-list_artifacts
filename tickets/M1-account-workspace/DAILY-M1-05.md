@@ -1,6 +1,6 @@
 # DAILY-M1-05 — M1 verification and gate record
 
-- State: `awaiting_review`; batch 4; trace: M1-P05, DEL-01, REQ-01/06/12. GO checkpoint: [go-001](../../checkpoints/DAILY-M1-05/go-001.md), code commit `3808dcbed881e5029e764fca60479b4723c9b9dd`.
+- State: `approved`; batch 4; trace: M1-P05, DEL-01, REQ-01/06/12. GO checkpoint: [go-001](../../checkpoints/DAILY-M1-05/go-001.md), CK review: [ck-001](../../feedback/DAILY-M1-05-ck-001.md), code commit `3808dcbed881e5029e764fca60479b4723c9b9dd`.
 - Code repository/commit used for planning: `https://github.com/mission-fsd-22/to-do-list` at `e768fb8a670628b377555edbdf3bf6f739e4fa03`.
 - Authority: [M1 exit gate](../../contexts/implementation/milestones/M1-account-workspace.md), [verification](../../contexts/implementation/verification.md), [D-02/D-03/D-04](../../contexts/implementation/decisions.md), repository `AGENTS.md`.
 - Dependency: 04 accepted `H-05`, with 01–03 outputs intact. Successor: M1 gate and later milestone context refresh. Activation: `not-applicable` because this ticket creates an evidence/gate decision, not production runtime. Legacy/SQL/empty state: no new code path or schema; review `ES-03/04` through integrated evidence.
