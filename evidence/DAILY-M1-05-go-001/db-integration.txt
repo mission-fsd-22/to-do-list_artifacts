@@ -1,0 +1,14 @@
+
+> test:db
+> node tests/db-integration.js
+
+Applied 001_accounts
+Already applied 001_accounts
+Schema: accounts, schema_migrations, sessions; unique email, session owner/expiry/revocation; accounts=0 sessions=0
+Duplicate normalized email: rejected; temporary account removed
+Health with MySQL: 200 ready
+After health: accounts=0 sessions=0
+Auth: empty, validation, duplicate, hash, two-account isolation, session lifecycle, CSRF, rate limit, restart passed
+Unknown route: 404 not_found, no configuration exposed
+Auth after MySQL outage: 503 safe failure, no reported write success
+Health after MySQL outage: 503 unavailable
