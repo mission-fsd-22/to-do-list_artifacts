@@ -1,0 +1,6 @@
+daily-workspace@ C:\Workspace\to-do-list
+├── @playwright/test@1.66.1
+├── eslint@10.17.0
+├── prettier@3.10.3
+└── quill@2.0.3
+

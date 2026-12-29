@@ -1,0 +1,71 @@
+
+> test
+> playwright test --project=chromium
+
+
+Running 20 tests using 4 workers
+
+(node:20176) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:19544) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:16836) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:25472) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chromium] › tests\health.spec.js:4:1 › Chromium sees unavailable health when MySQL is unreachable (4.2s)
+  ok  3 [chromium] › tests\task-editor.spec.js:91:3 › create and edit dialog desktop (3.4s)
+  ok  5 [chromium] › tests\task-editor.spec.js:91:3 › create and edit dialog mobile (1.7s)
+  ok  6 [chromium] › tests\task-editor.spec.js:177:1 › Delta formats and malicious content stay bounded (705ms)
+  x   4 [chromium] › tests\ui.spec.js:35:1 › shell changes at the 700px breakpoint (6.1s)
+  ok  7 [chromium] › tests\task-editor.spec.js:226:1 › checklist and divider produce accepted Delta (750ms)
+(node:6548) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  8 [chromium] › tests\task-editor.spec.js:245:1 › save failure preserves draft and blocked asset disables save (957ms)
+  ok  9 [chromium] › tests\ui.spec.js:61:1 › source list reference at desktop and mobile widths (2.0s)
+  ok 10 [chromium] › tests\ui.spec.js:118:1 › profile and auth errors render as text (434ms)
+  ok 11 [chromium] › tests\ui.spec.js:140:5 › desktop › source and implementation auth states (2.5s)
+  ok 12 [chromium] › tests\ui.spec.js:204:5 › desktop › empty shell and responsive navigation (1.1s)
+  ok 13 [chromium] › tests\ui.spec.js:140:5 › mobile › source and implementation auth states (2.0s)
+  ok  2 [chromium] › tests\ui-live.spec.js:151:1 › registration, login, reload, two accounts and sign-out use MySQL (7.2s)
+  ok 14 [chromium] › tests\ui.spec.js:204:5 › mobile › empty shell and responsive navigation (2.2s)
+  ok 15 [chromium] › tests\ui-live.spec.js:211:3 › desktop live auth and empty shell (2.7s)
+  ok 16 [chromium] › tests\ui-live.spec.js:211:3 › mobile live auth and empty shell (3.1s)
+  ok 17 [chromium] › tests\ui-live.spec.js:270:1 › task list, editor, persistence and account isolation in Chromium (15.6s)
+  ok 18 [chromium] › tests\ui-live.spec.js:418:1 › task failures preserve draft and server-backed list (3.0s)
+  ok 19 [chromium] › tests\ui-live.spec.js:493:1 › hostile task text remains text and session expiry hides task data (2.7s)
+  ok 20 [chromium] › tests\ui-live.spec.js:535:1 › duplicate, invalid and expired sessions, and database outage stay signed out (4.5s)
+
+
+  1) [chromium] › tests\ui.spec.js:35:1 › shell changes at the 700px breakpoint ────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('#sidebar')
+    Expected: visible
+    Received: hidden
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeVisible" locator('#sidebar') with timeout 5000ms
+      - waiting for locator('#sidebar')
+        13 × locator resolved to <aside inert="" id="sidebar" aria-label="Workspace sidebar">…</aside>
+           - unexpected value "hidden"
+
+
+      37 |   await page.goto(base);
+      38 |   await setVisualState(page, { view: "workspace", profile });
+    > 39 |   await expect(page.locator("#sidebar")).toBeVisible();
+         |                                          ^
+      40 |   await expect(page.locator("#mobileMenu")).toBeHidden();
+      41 |   await capture(page, "current-701-workspace");
+      42 |   await page.setViewportSize({ width: 700, height: 800 });
+        at C:\Workspace\to-do-list\tests\ui.spec.js:39:42
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium\error-context.md
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium\error-context.md
+
+  1 failed
+    [chromium] › tests\ui.spec.js:35:1 › shell changes at the 700px breakpoint ─────────────────────
+  19 passed (57.5s)
