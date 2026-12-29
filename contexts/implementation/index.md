@@ -1,17 +1,17 @@
 # Implementation Context — Daily
 
-- ID: `DAILY-IC`; revisi: `v2`; format: `implementation-context-creation@v1`; status: `ready` untuk peta implementasi lanjutan.
-- Klasifikasi sekarang: `hybrid` — akun/sesi, MySQL dan shell M1 adalah batas nyata localhost; tugas, discovery, Settings dan jaringan perangkat kedua belum selesai.
-- Kesiapan ticket penuh: M2 `achieved`; M3–M5 tetap mengikuti keputusan dan dependency masing-masing. Lihat [readiness dan bukti](verification.md).
-- Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit sumber: `3808dcbed881e5029e764fca60479b4723c9b9dd`. Working tree kode bersih saat inspeksi. Dasar produk/stack: [Project v4](../project/project-v4.md), [rekam Project](../project/supporting-project-v4.md), [Stack v3](../stack/stack-v3.md), [rekam Stack](../stack/supporting-stack-v3.md). Keduanya terikat commit awal `0a9e0bbfc7ec5658c2d7345b6533db9172d1a5d7`; kebutuhan dan prototipe tetap cocok pada refresh ini. SHA-256 prototipe `FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4`.
+- ID: `DAILY-IC`; revisi: `v3`; format: `implementation-context-creation@v1`; status: `ready` untuk peta implementasi lanjutan.
+- Klasifikasi sekarang: `hybrid` — akun/sesi, MySQL, shell M1 dan siklus tugas M2 adalah batas nyata localhost; discovery, Settings dan jaringan perangkat kedua belum selesai.
+- Kesiapan ticket: M2 `achieved`; M2.1 audit selesai dengan paket refactor kandidat, belum ticket/implementasi; M3–M5 tetap mengikuti keputusan dan dependency masing-masing. Lihat [readiness dan bukti](verification.md).
+- Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit audit: `1ce6543e850039f25a804cb5d5e99bf90859b2ad` (worktree kode bersih). Dasar produk/stack: [Project v4](../project/project-v4.md), [rekam Project](../project/supporting-project-v4.md), [Stack v4](../stack/stack-v4.md), [rekam Stack](../stack/supporting-stack-v4.md). Baseline historis Implementation Context v2 terikat commit `3808dcbed881e5029e764fca60479b4723c9b9dd`; SHA-256 prototipe `FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4`.
 
 ## Read first
 
-Untuk pekerjaan berikutnya, baca [M2](milestones/M2-task-lifecycle.md), handoff [M1](milestones/M1-account-workspace.md), [arsitektur](architecture.md), [keputusan](decisions.md) D-01/D-02/D-06/D-09/D-10, dan [verifikasi](verification.md). Untuk milestone lain, buka baris registry dan dependensi langsungnya saja.
+Untuk audit/refactor M2.1, baca [M2.1](milestones/M2.1-code-centralization.md), handoff [M2](milestones/M2-task-lifecycle.md), [metode Stack v4](../stack/stack-v4.md#metode-audit-sentralisasi-kode-pasca-milestone), [keputusan](decisions.md) D-01/D-02/D-06/D-09/D-10, dan [verifikasi](verification.md). Untuk milestone lain, buka baris registry dan dependensi langsungnya saja.
 
 ## Eksekusi saat ini
 
-M1 selesai untuk localhost; gate RC-05 lintas perangkat pada checkpoint M1 tetap `BLOCKED` dan ditunda oleh keputusan penutupan, bukan terbukti. M2 selesai dan tercatat achieved pada [closeout](../../checkpoints/DAILY-M2/close-001.md). M3-P01 menunggu D-07; M4 mengikuti kontrak tugas M2 dan dapat berjalan sejajar M3; M5-P01 menunggu D-04.
+M1 selesai untuk localhost; gate RC-05 lintas perangkat pada checkpoint M1 tetap `BLOCKED` dan ditunda oleh keputusan penutupan, bukan terbukti. M2 selesai pada [closeout](../../checkpoints/DAILY-M2/close-001.md). M2.1 [audit](../../evidence/DAILY-M2-1-audit/audit-report.md) selesai; kandidat refactor menunggu ticket set dan gate implementasi. M3-P01 menunggu D-07; M4 mengikuti kontrak tugas M2 dan dapat berjalan sejajar M3; M5-P01 menunggu D-04.
 
 ## Registry milestone
 
@@ -19,11 +19,12 @@ M1 selesai untuk localhost; gate RC-05 lintas perangkat pada checkpoint M1 tetap
 | --- | --- | --- | --- | --- |
 | M1 — akun dan shell | achieved (localhost); lintas perangkat deferred | [M1](milestones/M1-account-workspace.md) | Tidak ada | Preservasi sesi/shell untuk M2 dan M4; jaringan M5 |
 | M2 — siklus tugas | achieved | [M2](milestones/M2-task-lifecycle.md) | M1 | Kontrak tugas dan daftar dasar untuk M3/M4 |
+| M2.1 — sentralisasi terarah | audit-complete; implementation-planned | [M2.1](milestones/M2.1-code-centralization.md) | M2 closeout | Sebelum ticket refactor dan ketika seam bersama dikonsumsi downstream |
 | M3 — penemuan tugas | planned; D-07 blocked | [M3](milestones/M3-task-discovery.md) | M2 | Setelah kontrak tugas dan hari tersedia |
 | M4 — Settings | planned | [M4](milestones/M4-settings.md) | M1, M2 | Setelah kontrak tugas; paralel dengan M3 |
 | M5 — penerimaan dan perangkat kedua | planned; D-04 blocked | [M5](milestones/M5-delivery.md) | M1, M2, M3, M4 | Operasi LAN dan gate produk akhir |
 
-Graf milestone: `M1 → M2 → {M3, M4} → M5`; `M1 → M5` untuk handoff jaringan D-04. M3 dan M4 paralel aman setelah M2. Paket dan edge rinci ada pada tiap dokumen milestone; tidak ada fixture produksi yang menunggu migrasi. Fixture visual M2-P03 diganti M2-P04, sedangkan fixture visual M1-P02 sudah diganti M1-P04.
+Graf produk: `M1 → M2 → {M3, M4} → M5`; `M1 → M5` untuk handoff jaringan D-04. Child maintenance `M2 → M2.1` tidak retroaktif mengubah ticket M2 atau otomatis memblokir M3/M4; seam yang diubah perlu direkonsiliasi sebelum ticket downstream bergantung padanya. Paket dan edge rinci ada pada tiap dokumen milestone; tidak ada fixture produksi yang menunggu migrasi. Fixture visual M2-P03 diganti M2-P04, sedangkan fixture visual M1-P02 sudah diganti M1-P04.
 
 ## Registry keputusan
 

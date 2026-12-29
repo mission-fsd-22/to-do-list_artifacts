@@ -45,7 +45,8 @@ Jika akses LAN, kebijakan sesi, atau perubahan Stack Context membuat kontrak M1 
 | M2 | `achieved` | DAILY-M2-05 GO-002 CK-001 `PASS`; closeout DAILY-M2 close-001 mencatat seluruh ticket approved dan handoff M3/M4. |
 | M3–M5 | `planned` | Setiap paket memiliki batas, dependency, interface, bukti, handoff dan fixture/replacement pada dokumen milestone; M3 D-07 dan M5 D-04 tetap menjadi gate downstream. |
 | Aturan hari M3 | `blocked` | D-07; kontrak kalender dan matriks query perlu disepakati sebelum ticket query. |
-| Quill M2 | `proposed` | D-09; validasi Delta, advisory dan pemuatan harus diperiksa sebelum aktivasi editor. |
+| Quill M2 | bounded path verified | M2-05 GO-002/CK-001 membuktikan validasi Delta, pemuatan lokal dan kegagalan aset pada scope M2; D-09 tetap perlu penilaian ulang untuk rilis/perangkat kedua. |
+| M2.1 sentralisasi | audit-complete; implementation-planned | [Audit C-01–07](../../evidence/DAILY-M2-1-audit/audit-report.md) dan [child map](milestones/M2.1-code-centralization.md); ticket/refactor belum dibuat. |
 | Jaringan M5 | `blocked` | D-04; TLS tepercaya, secure cookie dan perangkat kedua belum dibuktikan. |
 | Operasi M5 | `planned` | Backup/restore, startup, health, versi paket aktual dan penanganan DB gagal perlu bukti. |
 
