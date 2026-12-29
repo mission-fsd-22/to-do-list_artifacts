@@ -1,6 +1,6 @@
 # DAILY-M2-03 — dialog dan editor tugas
 
-- State: `awaiting_review`; batch 2 parallel-safe with 02; trace M2-P03, OUT-01, SC-01/10. Code baseline `56685ccb3a8edf79301b512fa762eb1aac24d1db` at `https://github.com/mission-fsd-22/to-do-list`. GO checkpoint: [go-001](../../checkpoints/DAILY-M2-03/go-001.md).
+- State: `approved`; CK review: [ck-001](../../feedback/DAILY-M2-03-ck-001.md); batch 2 parallel-safe with 02; trace M2-P03, OUT-01, SC-01/10. Code baseline `56685ccb3a8edf79301b512fa762eb1aac24d1db` at `https://github.com/mission-fsd-22/to-do-list`. GO checkpoint: [go-001](../../checkpoints/DAILY-M2-03/go-001.md), reviewed code commit `7522bdb5dbdd05c8bfa3a763a50b44858c29aa0a`.
 - Authority: [M2](../../contexts/implementation/milestones/M2-task-lifecycle.md), [D-02/06/09/10](../../contexts/implementation/decisions.md), [set](README.md), source HTML lines 2–4, 32, 36, 42–44. Dependency: 01 H-01b, M1 shell/tokens. Successor: 04 H-03.
 - Activation: `preparation-only` editor visual/interaction seam, immediate activator 04. Legacy: `forbidden`. SQL: not applicable; browser fixtures only.
 
