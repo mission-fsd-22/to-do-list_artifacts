@@ -1,6 +1,6 @@
 # DAILY-M2-1-05 — integration and audit gate
 
-- State: planned; batch 5; milestone M2.1-P05. Code baseline: https://github.com/mission-fsd-22/to-do-list at 1ce6543e850039f25a804cb5d5e99bf90859b2ad.
+- State: approved; batch 5; milestone M2.1-P05. Code baseline: https://github.com/mission-fsd-22/to-do-list at 1ce6543e850039f25a804cb5d5e99bf90859b2ad.
 - Authority: [M2.1](../../contexts/implementation/milestones/M2.1-code-centralization.md), [Stack v4 audit method](../../contexts/stack/stack-v4.md), [audit](../../evidence/DAILY-M2-1-audit/audit-report.md), [D-01/02/06/09/10](../../contexts/implementation/decisions.md), [set](README.md). Dependency: accepted 01–04 outputs at one integrated code commit. Successor: M2.1 closeout, then downstream M3/M4 may consume reconciled seams under their own gates.
 - Activation: not-applicable, review/evidence only. Reuse: RD-01–07 verification. Legacy: forbidden. SQL: ephemeral-test-setup only; no durable migration/data. Empty state: fresh zero-task account and signed-out state included.
 
