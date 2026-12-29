@@ -4,7 +4,7 @@ Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit rekonsil
 
 ## Handoff keputusan setelah M2.1
 
-[Closeout M2.1](../../checkpoints/DAILY-M2-1/close-001.md) menyelesaikan owner transport JSON browser (D-01/D-10), rincian Delta browser (D-06/D-09), ekspresi transisi `completed_at` repository (D-06), dan token scrim UI (D-02). Tidak ada keputusan produk, stack, skema atau query baru dari closeout itu. M3 dan M4 merekonsiliasi owner tersebut pada ticket yang mengonsumsinya. Status D-07 (`blocked` untuk M3), D-08 (`proposed` untuk persistensi tema M4), dan D-04 (`deferred` untuk M5) tidak berubah; gerbang persetujuan skema/ERD tetap berlaku untuk pekerjaan data/query berikutnya.
+[Closeout M2.1](../../checkpoints/DAILY-M2-1/close-001.md) menyelesaikan owner transport JSON browser (D-01/D-10), rincian Delta browser (D-06/D-09), ekspresi transisi `completed_at` repository (D-06), dan token scrim UI (D-02). Tidak ada keputusan produk, stack, skema atau query baru dari closeout itu. M3 dan M4 merekonsiliasi owner tersebut pada ticket yang mengonsumsinya. Sesudah closeout, pengguna menetapkan tanggal lokal setiap perangkat untuk M3 dan menyetujui skema/ERD M3 tanpa perubahan struktur; D-07 diperbarui di bawah. D-08 (`proposed` untuk persistensi tema M4) dan D-04 (`deferred` untuk M5) tetap terbuka.
 
 Keputusan berikut membatasi bentuk implementasi, bukan menentukan endpoint, tabel, algoritma, atau nama file. Klaim `confirmed` bersumber dari Project/Stack Context; inferensi implementasi ditandai eksplisit.
 
@@ -56,9 +56,9 @@ Keputusan berikut membatasi bentuk implementasi, bukan menentukan endpoint, tabe
 ## D-07
 
 - Pertanyaan: Apa arti hari kalender dan timestamp untuk tampilan waktu lintas perangkat?
-- Status: `blocked` untuk ticket query M3; klaim `documented` untuk definisi Today/Upcoming/Overdue pada [Project v4](../project/project-v4.md#meninjau-pekerjaan), `observed` bahwa prototipe memakai tanggal lokal browser, `unknown` untuk zona acuan lintas perangkat.
-- Batas: M2 dapat menyimpan tanggal kalender dan timestamp tanpa mengklaim hasil M3. Sebelum M3-P01 lulus, tetapkan tanggal acuan, zona untuk field timestamp, batas rentang inklusif dan semantik tanggal kosong; uji dua perangkat pada hari acuan sama. Ini mencegah perbedaan query backend/label browser.
-- Dampak: M3-P01–P04 dan gate M5; revisit setelah keputusan kalender teruji.
+- Status: `confirmed` untuk acuan tanggal lokal tiap perangkat melalui keputusan eksplisit pengguna saat permintaan ticket set M3. Definisi Today/Upcoming/Overdue tetap [Project v4](../project/project-v4.md#meninjau-pekerjaan); prototipe yang memakai hari lokal browser adalah bukti UI.
+- Keputusan: setiap pemuatan daftar menggunakan tanggal kalender lokal perangkat peminta. Field `DATE` dibandingkan langsung dengan tanggal itu. Untuk filter pada `created_at`, `updated_at`, dan `completed_at` yang tersimpan sebagai timestamp UTC, batas hari lokal perangkat dikonversi menjadi instan UTC; rentang From/To bersifat inklusif sebagai tanggal lokal dan dieksekusi sebagai interval UTC setengah terbuka agar hari pergantian daylight saving tetap utuh. Browser memasok kriteria tanggal/batas waktu kepada backend; backend memvalidasi bentuknya dan tetap membatasi akun dari sesi. Perangkat pada zona berbeda boleh memperoleh Today/Upcoming/Overdue berbeda pada saat yang sama. Tidak ada zona akun tersimpan atau perubahan skema.
+- Dampak: M3-P01 merinci matriks tanggal kosong, Done, batas hari dan keselarasan UI/query; M3-P02–P04 membuktikan hasil pada dua zona perangkat dan hasil yang sama untuk acuan lokal yang sama. M5 mewarisi semantik per perangkat ini. Revisit bila produk kemudian mensyaratkan satu zona akun lintas perangkat.
 
 ## D-08
 

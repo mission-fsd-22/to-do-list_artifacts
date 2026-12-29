@@ -4,7 +4,7 @@ Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit rekonsil
 
 ## Handoff verifikasi sesudah M2.1
 
-[Closeout M2.1](../../checkpoints/DAILY-M2-1/close-001.md) mengikat audit dan gate integrasi pada commit di atas: empat owner bersama telah diverifikasi, dengan preservasi alur akun M1 dan tugas M2. M3 harus membuktikan query/view/filter/paging barunya sambil mempertahankan klien JSON dan preview Delta; M4 harus membuktikan profil/tema/Delete All sambil mempertahankan klien JSON dan scrim drawer/editor/dialog; M5 memeriksa seluruh alur terintegrasi dan perangkat kedua. Bukti M2.1 tidak menggantikan Playwright desktop/mobile, API/DB, atau gate skema/ERD untuk pekerjaan baru. D-07, D-08, dan D-04 tetap terbuka sesuai [keputusan](decisions.md).
+[Closeout M2.1](../../checkpoints/DAILY-M2-1/close-001.md) mengikat audit dan gate integrasi pada commit di atas: empat owner bersama telah diverifikasi, dengan preservasi alur akun M1 dan tugas M2. M3 harus membuktikan query/view/filter/paging barunya sambil mempertahankan klien JSON dan preview Delta; M4 harus membuktikan profil/tema/Delete All sambil mempertahankan klien JSON dan scrim drawer/editor/dialog; M5 memeriksa seluruh alur terintegrasi dan perangkat kedua. Bukti M2.1 tidak menggantikan Playwright desktop/mobile, API/DB, atau gate skema/ERD untuk pekerjaan baru. D-07 telah dikonfirmasi untuk tanggal lokal tiap perangkat dan skema/ERD M3 tanpa perubahan struktur telah disetujui pengguna; D-08 dan D-04 tetap terbuka sesuai [keputusan](decisions.md).
 
 ## Readiness board
 
@@ -17,7 +17,7 @@ Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit rekonsil
 | Paket dan dependensi M1 | complete | Lima paket, graf dan bukti di dokumen M1. |
 | Bukti implementasi | complete untuk localhost | DAILY-M1-01–05 approved dan CK PASS; bukti gate localhost tercatat pada DAILY-M1-05. Akses lintas perangkat deferred berdasarkan keputusan penutupan M1 dan tidak diklaim selesai. |
 
-Catatan readiness pada refresh Implementation Context v2 di bawah ini adalah snapshot historis sebelum ticket M2 dibekukan dan dijalankan. M2 kini achieved sesuai closeout; M3-P01 tetap menunggu D-07, M5-P01 tetap menunggu D-04, dan tidak ada klaim akses lintas perangkat sebelum bukti nyata.
+Catatan readiness pada refresh Implementation Context v2 di bawah ini adalah snapshot historis sebelum ticket M2 dibekukan dan dijalankan. M2 kini achieved sesuai closeout; M3-P01 dapat diticketkan setelah D-07 dan persetujuan skema/ERD pengguna, M5-P01 tetap menunggu D-04, dan tidak ada klaim akses lintas perangkat sebelum bukti nyata.
 
 ## Kontrak bukti M1
 
@@ -48,7 +48,7 @@ Jika akses LAN, kebijakan sesi, atau perubahan Stack Context membuat kontrak M1 
 | Repo pada refresh Implementation Context v2 | snapshot historis, hybrid | Baseline `3808dcbed881e5029e764fca60479b4723c9b9dd` mendahului implementasi tugas. Gate M2 final dinilai pada `1ce6543e850039f25a804cb5d5e99bf90859b2ad`; M2 closeout: [close-001](../../checkpoints/DAILY-M2/close-001.md). |
 | M2 | `achieved` | DAILY-M2-05 GO-002 CK-001 `PASS`; closeout DAILY-M2 close-001 mencatat seluruh ticket approved dan handoff M3/M4. |
 | M3–M5 | `planned` | Setiap paket memiliki batas, dependency, interface, bukti, handoff M2.1 dan fixture/replacement pada dokumen milestone; M3 D-07, M4 D-08 dan gerbang data, serta M5 D-04 tetap menjadi gate downstream. |
-| Aturan hari M3 | `blocked` | D-07; kontrak kalender dan matriks query perlu disepakati sebelum ticket query. |
+| Aturan hari M3 | `confirmed` untuk acuan perangkat | D-07; batas hari dan matriks query tetap menjadi bukti M3-P01/P02. |
 | Quill M2 | bounded path verified | M2-05 GO-002/CK-001 membuktikan validasi Delta, pemuatan lokal dan kegagalan aset pada scope M2; D-09 tetap perlu penilaian ulang untuk rilis/perangkat kedua. |
 | M2.1 sentralisasi | achieved | [Closeout](../../checkpoints/DAILY-M2-1/close-001.md) pada commit `7e511fc6b3c062bcab434b1cd126508446bb634d`, seluruh ticket 01–05 CK `PASS`; audit C-01–07 di [laporan audit](../../evidence/DAILY-M2-1-audit/audit-report.md). |
 | Jaringan M5 | `blocked` | D-04; TLS tepercaya, secure cookie dan perangkat kedua belum dibuktikan. |
@@ -66,4 +66,4 @@ Jika akses LAN, kebijakan sesi, atau perubahan Stack Context membuat kontrak M1 
 
 Riset lanjutan: `R-05` (`answered`, confidence tinggi untuk batas repo): inspeksi `src/app.js`, migrasi akun/sesi, `src/ui/*`, `tests/*` dan package metadata menunjukkan M1 telah diimplementasi tetapi belum ada tugas/Settings; dampak klasifikasi hybrid dan preservasi M1. `R-06` (`planned`): keputusan kalender D-07, dibuktikan dengan kasus hari batas dan zona dua perangkat sebelum M3-P01. `R-07` (`planned`): advisory, distribusi dan validasi Quill D-09 sebelum editor produksi. `R-08` (`planned`): lingkungan TLS/sertifikat D-04 dan pemulihan MySQL sebelum M5. Klaim versi atau keamanan yang dapat berubah harus diperiksa ulang pada versi yang benar-benar dipasang saat ticket/gate, bukan diturunkan dari prototipe.
 
-Readiness ticket generation per milestone: M2 dan M2.1 `achieved` dan ditutup melalui [M2 closeout](../../checkpoints/DAILY-M2/close-001.md) serta [M2.1 closeout](../../checkpoints/DAILY-M2-1/close-001.md); M3 `not-ready` (D-07 dan gerbang skema/ERD query), M4 `not-ready` (D-08 dan gerbang skema/ERD data), M5 `not-ready` (D-04 dan bukti predecessor). Implementation Context tetap `ready` sebagai peta dan rute keputusan; ini tidak menyatakan semua ticket downstream dapat langsung dibekukan. Perubahan source context, prototipe, sesi, skema tugas atau keputusan hari/TLS mewajibkan rekonsiliasi dependency, decision dan status downstream sebelum ticket terkait dibuat.
+Readiness ticket generation per milestone: M2 dan M2.1 `achieved` dan ditutup melalui [M2 closeout](../../checkpoints/DAILY-M2/close-001.md) serta [M2.1 closeout](../../checkpoints/DAILY-M2-1/close-001.md); M3 siap disusun dari D-07 dan persetujuan skema/ERD untuk query tanpa perubahan struktur, M4 `not-ready` (D-08 dan gerbang skema/ERD data), M5 `not-ready` (D-04 dan bukti predecessor). Implementation Context tetap `ready` sebagai peta dan rute keputusan; ini tidak menyatakan semua ticket downstream dapat langsung dibekukan. Perubahan source context, prototipe, sesi, skema tugas atau keputusan hari/TLS mewajibkan rekonsiliasi dependency, decision dan status downstream sebelum ticket terkait dibuat.
