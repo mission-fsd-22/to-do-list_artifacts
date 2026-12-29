@@ -1,6 +1,6 @@
 # DAILY-M2-02 — API dan penyimpanan satu tugas
 
-- State: `awaiting_review`; batch 2; trace M2-P02, OUT-01/02/03/04, SC-01/03/04/05/10. Code baseline `56685ccb3a8edf79301b512fa762eb1aac24d1db` at `https://github.com/mission-fsd-22/to-do-list`. GO checkpoint: [go-001](../../checkpoints/DAILY-M2-02/go-001.md), code commit `31976d475dcb8c9e24cf4da8db78e0efa772662a`.
+- State: `approved`; batch 2; trace M2-P02, OUT-01/02/03/04, SC-01/03/04/05/10. CK review: [ck-001](../../feedback/DAILY-M2-02-ck-001.md). Code baseline `56685ccb3a8edf79301b512fa762eb1aac24d1db` at `https://github.com/mission-fsd-22/to-do-list`. GO checkpoint: [go-001](../../checkpoints/DAILY-M2-02/go-001.md), code commit `31976d475dcb8c9e24cf4da8db78e0efa772662a`.
 - Authority: [M2](../../contexts/implementation/milestones/M2-task-lifecycle.md), [D-01/06/09/10](../../contexts/implementation/decisions.md), [set](README.md). Dependency: 01 H-01a and M1 session API. Successor: 04 H-02; M3/M4 consume task data later.
 - Activation: `active-in-this-ticket`. Legacy: `forbidden`. SQL: no new intended migration; `ephemeral-test-setup` only.
 
