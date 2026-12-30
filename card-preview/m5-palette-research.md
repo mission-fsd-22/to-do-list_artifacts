@@ -1,4 +1,6 @@
-# M5 palette research — candidate, not an approved design
+# M5 card palette research — superseded candidate
+
+The user clarified that the cards' green, yellow, and red colors should stay. The candidate card-color replacements below were not adopted. The current [shell theme research](m5-theme-palette-research.md) changes the surrounding Daily theme instead.
 
 This note evaluates color for the M5 cards and nearby buttons. It does not change the application or the source prototype. The existing Daily theme supplies the neutral shell and green accent; the proposed card colors are deliberately quieter than the current preview's saturated green/yellow/pink fills.
 
