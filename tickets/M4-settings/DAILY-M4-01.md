@@ -1,6 +1,6 @@
 # DAILY-M4-01 — API profil, tema dan Delete All akun sesi
 
-- State: `planned`; batch 1; milestone M4-P01; baseline kode `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f` di `https://github.com/mission-fsd-22/to-do-list`.
+- State: `awaiting_review` after [GO-001](../../checkpoints/DAILY-M4-01/go-001.md); batch 1; milestone M4-P01; baseline kode `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f` di `https://github.com/mission-fsd-22/to-do-list`.
 - Authority: [M4](../../contexts/implementation/milestones/M4-settings.md), [set/skema disetujui](README.md#kontrak-skemaerdquery-yang-disetujui), Project v4, Stack v4, D-01/06/08/10 dan `AGENTS.md` kode. Dependensi: M1 sesi/profil, M2 tugas, M2.1 transport seam, persetujuan pengguna. Successor: 02 memakai H-M4-01; 03 gate.
 - Activation: `active-in-this-ticket`. Reuse: RD-M4-01/05. Legacy: `forbidden` untuk storage browser/akun demo atau route mutasi ganda. SQL: `intended-migration` 003 dan `ephemeral-test-setup`, tanpa production-data seed. Empty: ES-M4-01.
 

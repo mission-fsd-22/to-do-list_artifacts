@@ -1,0 +1,5 @@
+
+> lint
+> eslint src tests playwright.config.js eslint.config.js
+
+exit=0

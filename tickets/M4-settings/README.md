@@ -1,6 +1,6 @@
 # DAILY-TS-M4 — Settings dan data akun
 
-- Status set: `ready` untuk GO ticket 01; revisi `v1`; paket M4-P01–P03. Ticket set ini bukan persetujuan implementasi atau klaim M4 selesai.
+- Status set: ticket 01 `awaiting_review` after [GO-001](../../checkpoints/DAILY-M4-01/go-001.md); revisi `v1`; paket M4-P01–P03. Ticket set ini bukan klaim M4 selesai.
 - Repository kode: `https://github.com/mission-fsd-22/to-do-list`; baseline commit `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f`. Baseline UI: `requirements/UI/daily-workspace-quill-v12.html`, SHA-256 `FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4`.
 - Otoritas: [Project v4](../../contexts/project/project-v4.md), [Stack v4](../../contexts/stack/stack-v4.md), [Implementation Context v4](../../contexts/implementation/index.md), [M4](../../contexts/implementation/milestones/M4-settings.md), [D-01/02/06/08/10](../../contexts/implementation/decisions.md), [verifikasi](../../contexts/implementation/verification.md), dan `AGENTS.md` kode. Dalam percakapan pembuatan set ini pengguna secara eksplisit menyetujui D-08: tema per akun tersimpan di MySQL, serta skema/ERD/query di bawah. Persetujuan perlu diulang bila rancangan material berubah; status `proposed` pada snapshot Decision Register lama dibaca bersama persetujuan eksplisit ini, bukan sebagai penolakan.
 - Predecessor: [M2 closeout](../../checkpoints/DAILY-M2/close-001.md), [M2.1 closeout](../../checkpoints/DAILY-M2-1/close-001.md), [M3 closeout](../../checkpoints/DAILY-M3/close-001.md), [M3.1 closeout](../../checkpoints/DAILY-M3-1/close-001.md) achieved. Handoff: sesi/profil/shell M1, task repository/list/editor M2, JSON transport dan scrim M2.1, discovery M3, kalender/descriptor M3.1. D-04 jaringan milik M5.
@@ -9,7 +9,7 @@
 
 | ID | Outcome dan alasan batas | State | Dependensi | Batch |
 | --- | --- | --- | --- | --- |
-| [DAILY-M4-01](DAILY-M4-01.md) | Persistensi profil/tema dan Delete All akun sesi; batas skema, query, API, otorisasi dan migrasi | planned | predecessor M1/M2/M2.1; persetujuan D-08 + data | 1 |
+| [DAILY-M4-01](DAILY-M4-01.md) | Persistensi profil/tema dan Delete All akun sesi; batas skema, query, API, otorisasi dan migrasi | awaiting_review | predecessor M1/M2/M2.1; persetujuan D-08 + data | 1 |
 | [DAILY-M4-02](DAILY-M4-02.md) | Settings, navigasi, tema dan dialog Delete All memakai API 01; batas visual/interaksi | planned | 01; preservasi M3/M3.1 | 2 |
 | [DAILY-M4-03](DAILY-M4-03.md) | Gate integrasi Settings pada commit akhir; bukti lintas owner tanpa mengambil implementasi 01/02 | planned | 02 dan output 01 | 3 |
 
@@ -70,4 +70,4 @@ Kontrak bersama: shell/nav/profil dan token punya satu owner `daily.js`/`daily.c
 
 D-10 adalah otoritas `npm run lint`, `npm run format:check`, `npm test` Chromium, `npm run test:db`. Tidak ada setup formatter/linter baru; 01/02 memeriksa cakupan perubahan masing-masing dan 03 gate gabungan. `ephemeral-test-setup` memakai DB disposable seperti harness `tests/task-api-db.js` dengan cleanup; intended migration 003 hanya kolom tema. Akun baru light dan nol tugas tetap dapat membuka Settings; Delete All 0 row sukses, tidak membuat data. Setelah tugas pertama dibuat melalui API M2, daftar/count muncul seperti biasa. Profil lama tetap tersedia setelah reload/login; tema kembali dari akun MySQL, termasuk sesi/perangkat lain saat kelak tersedia, tanpa klaim uji LAN M5.
 
-Hard stop: perubahan material kolom/ERD/query memerlukan persetujuan ulang; perubahan otoritas sesi/owner atau kebutuhan ekspor mengarah ke refresh konteks. D-04/TLS/perangkat kedua berada pada M5. Next eligible: `DAILY-M4-01` untuk GO; 02–03 menunggu output sebelumnya. Set ini tidak menjalankan GO/CK.
+Hard stop: perubahan material kolom/ERD/query memerlukan persetujuan ulang; perubahan otoritas sesi/owner atau kebutuhan ekspor mengarah ke refresh konteks. D-04/TLS/perangkat kedua berada pada M5. Next eligible: `DAILY-M4-01` untuk CK; 02–03 menunggu output sebelumnya. Set ini tidak menjalankan CK.
