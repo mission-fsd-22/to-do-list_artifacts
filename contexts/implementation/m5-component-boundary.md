@@ -23,7 +23,7 @@ This is a component map for planning, not an M5 ticket or implementation approva
 - `src/ui/json-transport.js`, authentication/session modules, account repository, and Settings data behavior retain their current contracts. `src/ui/settings-result.js` stays unchanged unless a concrete integration need appears.
 - `src/migrations/001_accounts.sql` through `003_account_theme.sql`, `requirements/UI/daily-workspace-quill-v12.html`, and the user images remain untouched. The source HTML remains the UI baseline for in-scope regions and deliberate M5 differences must be recorded.
 
-Visual candidates: [light shell](../../card-preview/m5-theme-ink-blue-light.png), [dark shell](../../card-preview/m5-theme-ink-blue-dark.png), and [interactive preview](../../card-preview/m5-card-preview.html). The candidate preview is not application code.
+Visual reference selected for later M5 list-route work: [mobile light](../../card-preview/m5-list-route-mobile-light.png), [mobile dark](../../card-preview/m5-list-route-mobile-dark.png), [mobile selected](../../card-preview/m5-list-route-mobile-selected.png), [desktop light](../../card-preview/m5-list-route-desktop-light.png), and the [standalone study](../../card-preview/m5-list-route-preview.html). The older [card study](../../card-preview/m5-card-preview.html) and [palette research](../../card-preview/m5-theme-palette-research.md) remain supporting history. The selected reference establishes visual direction, while the source HTML remains the baseline for shared regions; no application code changed.
 
 ## Browser review: eight component decisions
 
@@ -40,4 +40,4 @@ The user's browser comments on the current 634 px workspace are the M5 scope cor
 | 7 — `.filter-heading` (`Task overview`) | Do not refactor. |
 | 8 — `.compact-tools` | Adjust search width so search and the filter icon share one line at the reviewed viewport; retain filter/sort controls and behavior. |
 
-The earlier standalone preview places New beside search and Check all beside a new Tasks heading. Those positions are **superseded by this browser review**. Use the live component positions above when creating M5 tickets and implementation criteria; update the preview only when a visual review package calls for it. The repository remains clean and the user images stay preserved.
+The earlier standalone preview places New beside search and Check all beside a new Tasks heading. Those positions are **superseded** by the later list-route captures linked above, which keep New in the header and put Check/Uncheck in `#activeFilters`. Use the live source component positions and selected captures when creating M5 tickets and implementation criteria. The code repository remains at the clean M4.1 baseline; the user images remain preserved.
