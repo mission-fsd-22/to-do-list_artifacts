@@ -1,6 +1,6 @@
 # DAILY-M3-1-03 — gate audit dan integrasi M3.1
 
-- State: planned; batch 3; milestone M3.1-P03. Otoritas: [set](README.md), [M3.1](../../contexts/implementation/milestones/M3.1-code-centralization.md), [audit](../../evidence/DAILY-M3-1-audit/audit-report.md), [kajian CK](../../evidence/DAILY-M3-1-audit/ck-process-review.md), Stack v4, D-01/02/06/07/10, AGENTS.md.
+- State: awaiting_review after [GO-001](../../checkpoints/DAILY-M3-1-03/go-001.md); batch 3; milestone M3.1-P03. Otoritas: [set](README.md), [M3.1](../../contexts/implementation/milestones/M3.1-code-centralization.md), [audit](../../evidence/DAILY-M3-1-audit/audit-report.md), [kajian CK](../../evidence/DAILY-M3-1-audit/ck-process-review.md), Stack v4, D-01/02/06/07/10, AGENTS.md.
 - Dependensi: 01/02 CK PASS dan commit kode terintegrasi. Penerus: closeout M3.1 dan hanya owner yang benar-benar berubah untuk M4/M5. Aktivasi: `not-applicable`, gate bukti tanpa kode produksi. Reuse: verifikasi RD-01–05. Legacy: forbidden. SQL: `ephemeral-test-setup` untuk DB test saja. Empty: akun tanpa tugas, hasil filter kosong dan editor create pertama termasuk gate.
 
 ## Outcome dan batas

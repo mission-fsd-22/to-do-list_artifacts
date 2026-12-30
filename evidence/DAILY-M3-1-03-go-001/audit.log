@@ -1,0 +1,9 @@
+codeCommit=9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f
+command=node .atlas/evidence/DAILY-M3-1-03-go-001/discover.mjs C:/Workspace/to-do-list
+exitCode=0
+scriptSha256=F7DCD3FB33B1E7511E94B8CDF45E6F41106FA0FE3CE33F7E813755788DF6C6C9
+sourceHtmlSha256=FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4
+scope=src/**/*.js,css,html,sql
+units=27
+clones=7
+repeatedColors=0
