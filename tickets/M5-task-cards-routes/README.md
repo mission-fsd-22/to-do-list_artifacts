@@ -71,6 +71,6 @@ Methods probe: 02 UI state is ephemeral and reset with discovery/session; 03A se
 
 | Ticket | Owner and outcome | State | Dependency |
 | --- | --- | --- | --- |
-| [DAILY-M5-02-01](DAILY-M5-02-01.md) | task-list date formatting, alignment and badge spacing, focused visual regression | awaiting_review (GO-002) | approved 02 |
+| [DAILY-M5-02-01](DAILY-M5-02-01.md) | task-list date formatting, alignment and badge spacing, focused visual regression | approved ([CK-001 PASS](../../feedback/DAILY-M5-02-01-ck-001.md)) | approved 02 |
 
 User-requested follow-up after CK-002. The parent remains approved with its original frozen contract. The follow-up owns the date presentation repair and live visual proof. Downstream card consumers retain their existing contracts.
