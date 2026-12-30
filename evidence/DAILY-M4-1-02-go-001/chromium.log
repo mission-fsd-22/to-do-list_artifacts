@@ -1,0 +1,56 @@
+
+> test
+> playwright test --project=chromium
+
+
+Running 38 tests using 4 workers
+
+(node:24196) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:10128) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:27572) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:12572) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chromium] › tests\health.spec.js:4:1 › Chromium sees unavailable health when MySQL is unreachable (6.3s)
+  ok  3 [chromium] › tests\ui.spec.js:59:1 › shell changes at the 700px breakpoint (3.3s)
+  ok  4 [chromium] › tests\task-editor.spec.js:91:3 › create and edit dialog desktop (7.1s)
+  ok  5 [chromium] › tests\ui.spec.js:94:3 › shared overlay scrim desktop (4.5s)
+  ok  6 [chromium] › tests\task-editor.spec.js:91:3 › create and edit dialog mobile (3.4s)
+  ok  7 [chromium] › tests\ui.spec.js:94:3 › shared overlay scrim mobile (3.7s)
+  ok  8 [chromium] › tests\task-editor.spec.js:177:1 › Delta formats and malicious content stay bounded (1.6s)
+  ok 10 [chromium] › tests\task-editor.spec.js:236:1 › checklist and divider produce accepted Delta (1.5s)
+  ok  9 [chromium] › tests\ui.spec.js:236:1 › source list reference at desktop and mobile widths (3.3s)
+  ok 11 [chromium] › tests\task-editor.spec.js:255:1 › save failure preserves draft and blocked asset disables save (2.1s)
+  ok 13 [chromium] › tests\task-editor.spec.js:282:5 › shared rich content quill.js failure and retry desktop (1.6s)
+  ok 14 [chromium] › tests\task-editor.spec.js:282:5 › shared rich content quill.js failure and retry mobile (1.6s)
+  ok 15 [chromium] › tests\task-editor.spec.js:282:5 › shared rich content quill.snow.css failure and retry desktop (1.8s)
+  ok 16 [chromium] › tests\task-editor.spec.js:282:5 › shared rich content quill.snow.css failure and retry mobile (1.5s)
+  ok 17 [chromium] › tests\task-editor.spec.js:321:1 › list refuses hostile Delta before Quill rendering (936ms)
+  ok 18 [chromium] › tests\task-editor.spec.js:343:3 › source and current task detail desktop (3.0s)
+  ok 12 [chromium] › tests\ui.spec.js:299:1 › shared browser calendar drives discovery and task create (11.7s)
+  ok 20 [chromium] › tests\ui.spec.js:429:1 › profile and auth errors render as text (1.5s)
+  ok 19 [chromium] › tests\task-editor.spec.js:343:3 › source and current task detail mobile (2.9s)
+  ok 21 [chromium] › tests\ui.spec.js:447:5 › desktop › source and implementation auth states (3.3s)
+  ok 22 [chromium] › tests\ui.spec.js:511:5 › desktop › empty shell and responsive navigation (1.8s)
+  ok 23 [chromium] › tests\ui.spec.js:447:5 › mobile › source and implementation auth states (3.3s)
+  ok  2 [chromium] › tests\ui-live.spec.js:173:3 › Settings profile, theme, source comparison and delete all desktop (9.8s)
+  ok 24 [chromium] › tests\ui.spec.js:511:5 › mobile › empty shell and responsive navigation (2.9s)
+  ok 25 [chromium] › tests\ui-live.spec.js:173:3 › Settings profile, theme, source comparison and delete all mobile (8.7s)
+  ok 26 [chromium] › tests\ui-live.spec.js:321:1 › Settings result kinds preserve UI policy when success copy changes (3.8s)
+  ok 27 [chromium] › tests\ui-live.spec.js:361:1 › Settings distinguishes server validation and a failed list refresh after Delete All (4.1s)
+  ok 28 [chromium] › tests\ui-live.spec.js:418:1 › Settings cancel, database failures, account isolation and logout use live sessions (10.0s)
+  ok 29 [chromium] › tests\ui-live.spec.js:530:1 › discovery cards, criteria, paging and account reset use the live API (18.2s)
+  ok 30 [chromium] › tests\ui-live.spec.js:811:1 › discovery rejects failed and stale responses without replacing current results (4.4s)
+  ok 31 [chromium] › tests\ui-live.spec.js:878:1 › registration, login, reload, two accounts and sign-out use MySQL (8.9s)
+  ok 32 [chromium] › tests\ui-live.spec.js:938:3 › desktop live auth and empty shell (3.2s)
+  ok 33 [chromium] › tests\ui-live.spec.js:938:3 › mobile live auth and empty shell (3.4s)
+  ok 34 [chromium] › tests\ui-live.spec.js:1000:1 › shared transport keeps account and task failure policy in Chromium (5.0s)
+  ok 35 [chromium] › tests\ui-live.spec.js:1083:1 › task list, editor, persistence and account isolation in Chromium (20.7s)
+  ok 36 [chromium] › tests\ui-live.spec.js:1239:1 › task failures preserve draft and server-backed list (3.9s)
+  ok 37 [chromium] › tests\ui-live.spec.js:1314:1 › hostile task text remains text and session expiry hides task data (3.5s)
+  ok 38 [chromium] › tests\ui-live.spec.js:1356:1 › duplicate, invalid and expired sessions, and database outage stay signed out (5.2s)
+
+  38 passed (2.5m)
+Exit code: 0
