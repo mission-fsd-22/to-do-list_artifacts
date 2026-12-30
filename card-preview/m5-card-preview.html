@@ -18,6 +18,8 @@
         --text: #30332e;
         --muted: #6c7067;
         --accent: #496b59;
+        --accent-contrast: #fff;
+        --danger: #b34d4d;
       }
       body.dark {
         --bg: #262824;
@@ -27,6 +29,8 @@
         --text: #e8e8df;
         --muted: #aeb3a8;
         --accent: #71977e;
+        --accent-contrast: #17231a;
+        --danger: #ef9999;
       }
       body { background: var(--bg); color: var(--text); }
       .mobile-bar {
@@ -48,10 +52,22 @@
       .actions span { display: inline-flex; align-items: center; justify-content: center; height: 38px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); }
       .actions .search { flex: 1; justify-content: flex-start; padding: 0 12px; color: var(--muted); }
       .actions .icon { width: 40px; font-size: 17px; }
-      .actions .new { padding: 0 12px; background: var(--accent); color: white; border-color: var(--accent); white-space: nowrap; }
+      .actions .new { padding: 0 12px; background: var(--accent); color: var(--accent-contrast); border-color: var(--accent); white-space: nowrap; }
       .section-title { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 11px; }
       .section-title strong { font-size: 15px; }
       .section-title small { color: var(--muted); }
+      .bulk-tools { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin: 0 0 12px; }
+      .bulk-tools button, .confirm-tools button { min-height: 38px; padding: 5px 4px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); color: var(--text); font: 600 12px system-ui, sans-serif; cursor: pointer; white-space: nowrap; }
+      .bulk-tools button:hover:enabled, .confirm-tools button:hover:enabled { border-color: var(--accent); }
+      .bulk-tools button:focus-visible, .confirm-tools button:focus-visible, .select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      .bulk-tools button:disabled { opacity: .53; cursor: default; }
+      .bulk-tools .delete { color: var(--danger); border-color: var(--danger); }
+      .bulk-tools .done-action { border-color: var(--accent); }
+      .confirm-delete { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 0 12px; padding: 9px; border: 1px solid var(--danger); border-radius: 7px; font-size: 11px; }
+      .confirm-delete[hidden] { display: none; }
+      .confirm-tools { display: flex; gap: 5px; }
+      .confirm-tools .confirm { background: var(--danger); color: var(--accent-contrast); border-color: var(--danger); }
+      .dark .confirm-tools .confirm { color: #17231a; }
       .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
       .card {
         height: 252px;
@@ -69,6 +85,7 @@
       .dark .card.low { background: #354b3b; color: #e5f1e3; }
       .dark .card.medium { background: #4a4535; color: #f3edda; }
       .dark .card.high { background: #513b3b; color: #f4e8e5; }
+      .card:has(.select:checked) { outline: 2px solid var(--accent); outline-offset: -2px; }
       .card-top { display: flex; justify-content: space-between; align-items: center; gap: 4px; min-height: 24px; }
       .select { width: 16px; height: 16px; margin: 0; accent-color: var(--accent); }
       .priority { padding: 4px 4px; border-radius: 6px; background: #ffffff75; font-size: 9px; font-weight: 750; letter-spacing: 0; white-space: nowrap; }
@@ -84,7 +101,7 @@
       .dates .arrow { opacity: .55; font-weight: 400; }
       .modified { margin-top: auto; padding-top: 9px; border-top: 1px solid currentColor; border-color: color-mix(in srgb, currentColor 20%, transparent); font-size: 10px; text-align: right; }
       .modified time { white-space: nowrap; }
-      @media (max-width: 350px) { .grid { grid-template-columns: 1fr; } .card { height: 252px; } }
+      @media (max-width: 350px) { .grid, .bulk-tools { grid-template-columns: repeat(2, minmax(0, 1fr)); } .card { height: 252px; } }
     </style>
   </head>
   <body>
@@ -94,7 +111,11 @@
       <h1>My Tasks</h1>
       <div class="subtitle">A little progress every day.</div>
       <div class="actions" aria-hidden="true"><span class="search">Search tasks…</span><span class="icon">☷</span><span class="new">＋ New</span></div>
-      <div class="section-title"><strong>Tasks</strong><small>6 tasks</small></div>
+      <div class="section-title"><strong>Tasks</strong><small id="task-count">6 tasks</small></div>
+      <div class="bulk-tools" aria-label="Task selection actions">
+        <button id="check-all" type="button">Check all</button><button id="uncheck-all" type="button">Uncheck all</button><button id="delete-selected" class="delete" type="button" disabled>Delete</button><button id="done-selected" class="done-action" type="button" disabled>Done</button>
+      </div>
+      <div class="confirm-delete" id="confirm-delete" hidden><span>Delete selected tasks?</span><span class="confirm-tools"><button id="cancel-delete" type="button">Cancel</button><button id="confirm-selected-delete" class="confirm" type="button">Delete</button></span></div>
       <div class="grid">
         <article class="card medium">
           <div class="card-top"><input class="select" type="checkbox" aria-label="Select Prepare presentation" /><div class="labels"><span class="label overdue">Overdue</span><span class="label">To Do</span><span class="priority">MEDIUM</span></div></div>
@@ -153,6 +174,36 @@
           time.textContent = `${days} ${days === 1 ? 'day' : 'days'} ago`;
         }
       }
+      const cards = () => [...document.querySelectorAll('.grid .card')];
+      const selected = () => cards().filter(card => card.querySelector('.select').checked);
+      const syncActions = () => {
+        const chosen = selected();
+        document.querySelector('#check-all').disabled = cards().length === 0 || chosen.length === cards().length;
+        document.querySelector('#uncheck-all').disabled = chosen.length === 0;
+        document.querySelector('#delete-selected').disabled = chosen.length === 0;
+        document.querySelector('#done-selected').disabled = !chosen.some(card => !card.classList.contains('done'));
+        document.querySelector('#task-count').textContent = `${cards().length} ${cards().length === 1 ? 'task' : 'tasks'}`;
+        if (!chosen.length) document.querySelector('#confirm-delete').hidden = true;
+      };
+      document.querySelector('.grid').addEventListener('change', event => { if (event.target.matches('.select')) syncActions(); });
+      document.querySelector('#check-all').onclick = () => { cards().forEach(card => { card.querySelector('.select').checked = true; }); syncActions(); };
+      document.querySelector('#uncheck-all').onclick = () => { cards().forEach(card => { card.querySelector('.select').checked = false; }); syncActions(); };
+      document.querySelector('#done-selected').onclick = () => {
+        for (const card of selected().filter(item => !item.classList.contains('done'))) {
+          card.classList.add('done');
+          card.querySelector('.label.overdue')?.remove();
+          card.querySelector('.labels .label').textContent = 'Done';
+          const time = card.querySelector('.modified time');
+          time.textContent = 'just now';
+          time.dateTime = new Date(previewNow).toISOString();
+          time.setAttribute('aria-label', 'Modified 30 December 2026 at 12:00 UTC');
+        }
+        syncActions();
+      };
+      document.querySelector('#delete-selected').onclick = () => { document.querySelector('#confirm-delete').hidden = false; };
+      document.querySelector('#cancel-delete').onclick = () => { document.querySelector('#confirm-delete').hidden = true; };
+      document.querySelector('#confirm-selected-delete').onclick = () => { selected().forEach(card => card.remove()); syncActions(); };
+      syncActions();
     </script>
   </body>
 </html>
