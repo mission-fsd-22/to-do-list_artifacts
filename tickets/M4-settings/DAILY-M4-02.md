@@ -1,6 +1,6 @@
 # DAILY-M4-02 — Settings responsif, tema dan Delete All UI
 
-- State: `planned`; batch 2; milestone M4-P02; baseline kode `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f` di `https://github.com/mission-fsd-22/to-do-list`.
+- State: `awaiting_review` after [GO-001](../../checkpoints/DAILY-M4-02/go-001.md) on code commit `411fa099eef129d9b40b977c81850f062d8c60cb`; batch 2; milestone M4-P02; baseline kode `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f` di `https://github.com/mission-fsd-22/to-do-list`.
 - Authority: [M4](../../contexts/implementation/milestones/M4-settings.md), [UI/set](README.md#ui-sumber--pemilik--kriteria--bukti), Project v4, D-01/02/08/10, prototipe dan `AGENTS.md` kode. Dependencies: 01 H-M4-01 accepted; shell M1, task UI M2/M3, M2.1/M3.1 seams. Successor: 03 gate; M5 acceptance.
 - Activation: `active-in-this-ticket`. Reuse: RD-M4-02/03/04/05/06. Legacy: `forbidden` untuk `localStorage` tema/data akun atau UI Settings kedua. SQL: `not-applicable` (hanya panggil H-M4-01). Empty: ES-M4-02.
 
