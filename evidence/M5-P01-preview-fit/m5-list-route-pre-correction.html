@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily — M5 list route preview</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font: 14px system-ui, sans-serif;
+        background: #f5f3ef;
+        color: #292d30;
+        --bg: #f5f3ef;
+        --side: #ece9e2;
+        --surface: #fffdf9;
+        --line: #d7d8d3;
+        --text: #292d30;
+        --muted: #62686d;
+        --accent: #365d74;
+        --accent-contrast: #fff;
+        --danger: #b34d4d;
+      }
+      body.dark {
+        --bg: #20252b;
+        --side: #1b2026;
+        --surface: #2b3239;
+        --line: #414950;
+        --text: #ecebe5;
+        --muted: #b2b9bc;
+        --accent: #9bbbd0;
+        --accent-contrast: #182630;
+        --danger: #ef9999;
+      }
+      body { background: var(--bg); color: var(--text); }
+      .mobile-bar {
+        height: 56px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 0 14px;
+        background: var(--side);
+        border-bottom: 1px solid var(--line);
+      }
+      .mobile-bar strong { font-size: 19px; }
+      .menu { font-size: 22px; line-height: 1; }
+      .sidebar { display: none; }
+      main { padding: 22px 14px 26px; max-width: 620px; margin: auto; }
+      .page-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+      .page-head .new { min-height: 38px; padding: 0 12px; border: 1px solid var(--accent); border-radius: 7px; background: var(--accent); color: var(--accent-contrast); font: 600 13px system-ui, sans-serif; white-space: nowrap; }
+      .eyebrow { color: var(--muted); font-size: 12px; }
+      h1 { margin: 5px 0 3px; font-size: 29px; line-height: 1.15; }
+      .subtitle { color: var(--muted); font-size: 13px; }
+      .overview-heading { margin-top: 24px; font-weight: 650; }
+      .filter-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 10px 0 18px; }
+      .filter-card { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 49px; padding: 9px 11px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--text); font: 600 12px system-ui, sans-serif; text-align: left; cursor: pointer; }
+      .filter-card:last-child { grid-column: 1 / -1; }
+      .filter-card > span { display: inline-flex; align-items: center; gap: 7px; }
+      .filter-card .filter-icon { color: var(--accent); font-size: 16px; }
+      .filter-card strong { font-size: 18px; }
+      .filter-card[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 15%, var(--surface)); }
+      .filter-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      .actions { display: flex; gap: 9px; margin: 0 0 18px; }
+      .actions span { display: inline-flex; align-items: center; justify-content: center; height: 38px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); }
+      .actions .search { flex: 1; justify-content: flex-start; padding: 0 12px; color: var(--muted); }
+      .actions .icon { width: 40px; font-size: 17px; }
+      .actions .search { min-width: 0; }
+      .actions .new { padding: 0 12px; background: var(--accent); color: var(--accent-contrast); border-color: var(--accent); white-space: nowrap; }
+      .section-title { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 11px; }
+      .active-filters { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+      .active-filters .filter-state { color: var(--muted); font-size: 12px; }
+      .section-title strong { font-size: 15px; }
+      .section-title small { color: var(--muted); }
+      .task-heading-actions { display: flex; align-items: center; gap: 8px; }
+      .select-page { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 5px 10px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); color: var(--text); font: 600 12px system-ui, sans-serif; white-space: nowrap; cursor: pointer; }
+      .select-page::before { content: ""; display: inline-block; width: 13px; height: 13px; border: 1.5px solid currentColor; border-radius: 3px; }
+      .select-page[data-all-selected="true"]::before { content: "✓"; text-align: center; line-height: 12px; background: var(--accent); border-color: var(--accent); color: var(--accent-contrast); }
+      .bulk-tools { display: flex; align-items: center; gap: 7px; margin: 0 0 12px; padding: 8px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); }
+      .bulk-tools[hidden] { display: none; }
+      .bulk-tools .selection-count { flex: 1; min-width: 0; color: var(--muted); font-size: 12px; font-weight: 650; }
+      .bulk-tools button, .confirm-tools button { min-height: 34px; padding: 5px 10px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); color: var(--text); font: 600 12px system-ui, sans-serif; cursor: pointer; white-space: nowrap; }
+      .bulk-tools button:hover:enabled, .confirm-tools button:hover:enabled, .select-page:hover:enabled { border-color: var(--accent); }
+      .bulk-tools button:focus-visible, .confirm-tools button:focus-visible, .select-page:focus-visible, .select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      .bulk-tools button:disabled, .select-page:disabled { opacity: .53; cursor: default; }
+      .bulk-tools .delete { color: var(--danger); border-color: var(--danger); }
+      .bulk-tools .done-action { border-color: var(--accent); }
+      .confirm-delete { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 0 12px; padding: 9px; border: 1px solid var(--danger); border-radius: 7px; font-size: 11px; }
+      .confirm-delete[hidden] { display: none; }
+      .confirm-tools { display: flex; gap: 5px; }
+      .confirm-tools .confirm { background: var(--danger); color: var(--accent-contrast); border-color: var(--danger); }
+      .dark .confirm-tools .confirm { color: #182630; }
+      .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .card {
+        height: 252px;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        padding: 12px;
+        border-radius: 16px;
+        box-shadow: 0 5px 16px #171d1810;
+        overflow: hidden;
+      }
+      .card[hidden] { display: none; }
+      .card.low { background: #dceec8; color: #29362a; }
+      .card.medium { background: #f4e7ae; color: #363126; }
+      .card.high { background: #f5c9c5; color: #332a2b; }
+      .dark .card.low { background: #354b3b; color: #e5f1e3; }
+      .dark .card.medium { background: #4a4535; color: #f3edda; }
+      .dark .card.high { background: #513b3b; color: #f4e8e5; }
+      .card:has(.select:checked) { outline: 2px solid var(--accent); outline-offset: -2px; }
+      .card-top { display: flex; justify-content: space-between; align-items: center; gap: 4px; min-height: 24px; }
+      .select { width: 16px; height: 16px; margin: 0; accent-color: var(--accent); }
+      .priority { padding: 4px 4px; border-radius: 6px; background: #ffffff75; font-size: 9px; font-weight: 750; letter-spacing: 0; white-space: nowrap; }
+      .dark .priority { background: #00000038; }
+      h2 { font-size: 16px; line-height: 1.22; margin: 11px 0 9px; font-weight: 700; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; min-height: 39px; }
+      .done h2 { text-decoration: line-through; opacity: .7; }
+      .labels { display: flex; align-items: center; justify-content: flex-end; gap: 2px; white-space: nowrap; min-width: 0; }
+      .label { border: 1px solid currentColor; border-radius: 5px; padding: 3px 3px; font-size: 9px; font-weight: 650; line-height: 1.1; }
+      .label.overdue { background: #9f3535; border-color: #9f3535; color: white; }
+      .dark .label.overdue { background: #ef9999; border-color: #ef9999; color: #2c1d1d; }
+      .excerpt { margin: 9px 0 0; height: 51px; overflow: hidden; font-size: 12px; line-height: 17px; opacity: .83; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow-wrap: anywhere; }
+      .dates { margin-top: 10px; display: flex; align-items: center; justify-content: space-between; gap: 4px; font-size: 11px; font-weight: 700; white-space: nowrap; }
+      .dates .arrow { opacity: .55; font-weight: 400; }
+      .modified { margin-top: auto; padding-top: 9px; border-top: 1px solid currentColor; border-color: color-mix(in srgb, currentColor 20%, transparent); font-size: 10px; text-align: right; }
+      .modified time { white-space: nowrap; }
+      @media (min-width: 701px) { .mobile-bar { display: none; } .sidebar { display: flex; position: fixed; inset: 0 auto 0 0; width: 240px; flex-direction: column; padding: 24px 18px; background: var(--side); border-right: 1px solid var(--line); } .sidebar-brand { font-size: 21px; font-weight: 700; margin-bottom: 34px; } .sidebar small { color: var(--muted); margin: 0 10px 10px; } .sidebar-nav { padding: 12px 10px; border-radius: 8px; font-weight: 650; } .sidebar-nav.active { background: color-mix(in srgb, var(--accent) 14%, var(--side)); } .sidebar-profile { margin-top: auto; padding: 14px 10px; border-top: 1px solid var(--line); } .sidebar-profile span { display: block; color: var(--muted); font-size: 12px; margin-top: 3px; } .sidebar-logout { margin: 12px 10px 0; } main { max-width: 1120px; margin-left: calc(240px + max(0px, (100vw - 240px - 1120px) / 2)); padding: 32px 28px; } .filter-cards { grid-template-columns: repeat(5, minmax(0, 1fr)); } .filter-card:last-child { grid-column: auto; } .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+      @media (max-width: 350px) { .grid { grid-template-columns: 1fr; } .card { height: 252px; } }
+    </style>
+  </head>
+  <body>
+    <div class="mobile-bar"><span class="menu" aria-hidden="true">☰</span><strong>◈ Daily</strong></div>
+    <aside class="sidebar" aria-label="Workspace sidebar"><div class="sidebar-brand">◈ Daily</div><small>WORKSPACE</small><div class="sidebar-nav active">☷ &nbsp; My Tasks</div><div class="sidebar-nav">⚙ &nbsp; Settings</div><div class="sidebar-profile"><strong>Aditya</strong><span>Personal workspace</span></div><div class="sidebar-logout">Keluar</div></aside>
+    <main>
+      <div class="page-head"><div><div class="eyebrow">Wednesday, December 30, 2026</div>
+      <h1>My Tasks</h1>
+      <div class="subtitle">A little progress every day.</div></div><button class="new" type="button">＋ New task</button></div>
+      <div class="overview-heading">Task overview</div>
+      <div class="filter-cards" role="group" aria-label="Quick task filters">
+        <button class="filter-card" data-filter="Today" aria-pressed="false"><span><span class="filter-icon" aria-hidden="true">☀</span>Today</span><strong>2</strong></button>
+        <button class="filter-card" data-filter="Upcoming" aria-pressed="false"><span><span class="filter-icon" aria-hidden="true">↗</span>Upcoming</span><strong>2</strong></button>
+        <button class="filter-card" data-filter="To Do" aria-pressed="false"><span><span class="filter-icon" aria-hidden="true">☷</span>To Do</span><strong>5</strong></button>
+        <button class="filter-card" data-filter="Completed" aria-pressed="false"><span><span class="filter-icon" aria-hidden="true">✓</span>Completed</span><strong>1</strong></button>
+        <button class="filter-card" data-filter="Overdue" aria-pressed="false"><span><span class="filter-icon" aria-hidden="true">◷</span>Overdue</span><strong>1</strong></button>
+      </div>
+      <div class="actions" aria-hidden="true"><span class="search">Search tasks…</span><span class="icon">☷</span><span class="icon">↧</span></div>
+      <div class="active-filters" id="activeFilters"><span class="filter-state">All tasks · <span id="task-count">6 tasks</span></span><button id="select-page" class="select-page" type="button" aria-label="Check all visible tasks">Check all</button></div>
+      <div class="bulk-tools" aria-label="Selected task actions" hidden>
+        <span class="selection-count" id="selection-count">0 selected</span><button id="delete-selected" class="delete" type="button">Delete</button><button id="done-selected" class="done-action" type="button">Done</button>
+      </div>
+      <div class="confirm-delete" id="confirm-delete" hidden><span>Delete selected tasks?</span><span class="confirm-tools"><button id="cancel-delete" type="button">Cancel</button><button id="confirm-selected-delete" class="confirm" type="button">Delete</button></span></div>
+      <div class="grid">
+        <article class="card medium">
+          <div class="card-top"><input class="select" type="checkbox" aria-label="Select Prepare presentation" /><div class="labels"><span class="label overdue">Overdue</span><span class="label">To Do</span><span class="priority">MEDIUM</span></div></div>
+          <div class="dates"><time datetime="2026-12-28" aria-label="Start date 28 December 2026">28 Dec</time><span class="arrow" aria-hidden="true">→</span><time datetime="2026-12-29" aria-label="Due date 29 December 2026">29 Dec</time></div>
+          <h2>Prepare presentation</h2>
+          <p class="excerpt">Finish the opening slides, check the figures, and send the deck to the team for review.</p>
+          <div class="modified"><time datetime="2026-12-30T11:59:00Z" data-updated-at="2026-12-30T11:59:00Z" aria-label="Modified 30 December 2026 at 11:59 UTC"></time></div>
+        </article>
+        <article class="card medium">
+          <div class="card-top"><input class="select" type="checkbox" aria-label="Select Grocery list" /><div class="labels"><span class="label">To Do</span><span class="priority">MEDIUM</span></div></div>
+          <div class="dates"><time datetime="2026-12-30" aria-label="Start date 30 December 2026">30 Dec</time><span class="arrow" aria-hidden="true">→</span><time datetime="2027-01-02" aria-label="Due date 2 January 2027">02 Jan</time></div>
+          <h2>Grocery list for the weekend</h2>
+          <p class="excerpt">Bread, fresh vegetables, fruit, and ingredients for dinner.</p>
+          <div class="modified"><time datetime="2026-12-30T11:48:00Z" data-updated-at="2026-12-30T11:48:00Z" aria-label="Modified 30 December 2026 at 11:48 UTC"></time></div>
+        </article>
+        <article class="card low done">
+          <div class="card-top"><input class="select" type="checkbox" aria-label="Select Read chapter four" /><div class="labels"><span class="label">Done</span><span class="priority">LOW</span></div></div>
+          <div class="dates"><time datetime="2026-12-27" aria-label="Start date 27 December 2026">27 Dec</time><span class="arrow" aria-hidden="true">→</span><time datetime="2026-12-29" aria-label="Due date 29 December 2026">29 Dec</time></div>
+          <h2>Read chapter four</h2>
+          <p class="excerpt">Read the chapter and note three useful ideas for the next discussion.</p>
+          <div class="modified"><time datetime="2026-12-30T09:00:00Z" data-updated-at="2026-12-30T09:00:00Z" aria-label="Modified 30 December 2026 at 09:00 UTC"></time></div>
+        </article>
+        <article class="card high">
+          <div class="card-top"><input class="select" type="checkbox" aria-label="Select Send project notes" /><div class="labels"><span class="label">To Do</span><span class="priority">HIGH</span></div></div>
+          <div class="dates"><time datetime="2026-12-30" aria-label="Start date 30 December 2026">30 Dec</time><span class="arrow" aria-hidden="true">→</span><time datetime="2026-12-30" aria-label="Due date 30 December 2026">30 Dec</time></div>
+          <h2>Send project notes</h2>
+          <p class="excerpt">Summarize the decisions, open questions, and next steps from the meeting.</p>
+          <div class="modified"><time datetime="2026-12-29T12:00:00Z" data-updated-at="2026-12-29T12:00:00Z" aria-label="Modified 29 December 2026 at 12:00 UTC"></time></div>
+        </article>
+        <article class="card medium">
+          <div class="card-top"><input class="select" type="checkbox" aria-label="Select Plan spring trip" /><div class="labels"><span class="label">To Do</span><span class="priority">MEDIUM</span></div></div>
+          <div class="dates"><span aria-label="No start date">—</span><span class="arrow" aria-hidden="true">→</span><span aria-label="No due date">—</span></div>
+          <h2>Plan spring trip</h2>
+          <p class="excerpt">Compare travel dates, set a budget, and list places to visit.</p>
+          <div class="modified"><time datetime="2026-12-28T12:00:00Z" data-updated-at="2026-12-28T12:00:00Z" aria-label="Modified 28 December 2026 at 12:00 UTC"></time></div>
+        </article>
+        <article class="card low">
+          <div class="card-top"><input class="select" type="checkbox" aria-label="Select Organize files" /><div class="labels"><span class="label">To Do</span><span class="priority">LOW</span></div></div>
+          <div class="dates"><time datetime="2027-01-02" aria-label="Start date 2 January 2027">02 Jan</time><span class="arrow" aria-hidden="true">→</span><span aria-label="No due date">—</span></div>
+          <h2>Organize files</h2>
+          <p class="excerpt">Sort the shared folder and archive documents that are no longer active.</p>
+          <div class="modified"><time datetime="2026-12-27T12:00:00Z" data-updated-at="2026-12-27T12:00:00Z" aria-label="Modified 27 December 2026 at 12:00 UTC"></time></div>
+        </article>
+      </div>
+    </main>
+    <script>
+      // Fixed reference instant keeps this standalone visual preview reproducible.
+      const previewNow = Date.parse('2026-12-30T12:00:00Z');
+      for (const time of document.querySelectorAll('[data-updated-at]')) {
+        const minutes = Math.max(0, Math.floor((previewNow - Date.parse(time.dataset.updatedAt)) / 60000));
+        if (minutes < 1) time.textContent = 'just now';
+        else if (minutes < 60) time.textContent = `${minutes} min ago`;
+        else if (minutes < 1440) time.textContent = `${Math.floor(minutes / 60)} hr ago`;
+        else {
+          const days = Math.floor(minutes / 1440);
+          time.textContent = `${days} ${days === 1 ? 'day' : 'days'} ago`;
+        }
+      }
+      const cards = () => [...document.querySelectorAll('.grid .card')];
+      const visibleCards = () => cards().filter(card => !card.hidden);
+      const selected = () => visibleCards().filter(card => card.querySelector('.select').checked);
+      const isMatch = (card, filter) => {
+        const dates = [...card.querySelectorAll('.dates time')].map(time => time.dateTime);
+        const due = card.querySelector('.dates time:last-child')?.dateTime;
+        const todo = !card.classList.contains('done');
+        if (filter === 'Today') return todo && dates.includes('2026-12-30');
+        if (filter === 'Upcoming') return todo && dates.some(date => date > '2026-12-30');
+        if (filter === 'To Do') return todo;
+        if (filter === 'Completed') return !todo;
+        if (filter === 'Overdue') return todo && due && due < '2026-12-30';
+        return true;
+      };
+      let activeFilter = 'All';
+      const syncFilters = () => {
+        for (const button of document.querySelectorAll('.filter-card')) {
+          button.querySelector('strong').textContent = cards().filter(card => isMatch(card, button.dataset.filter)).length;
+          button.setAttribute('aria-pressed', String(activeFilter === button.dataset.filter));
+        }
+        cards().forEach(card => { card.hidden = !isMatch(card, activeFilter); });
+      };
+      const syncActions = () => {
+        const chosen = selected();
+        const allSelected = visibleCards().length > 0 && chosen.length === visibleCards().length;
+        const selectPage = document.querySelector('#select-page');
+        selectPage.disabled = visibleCards().length === 0;
+        selectPage.dataset.allSelected = String(allSelected);
+        selectPage.textContent = allSelected ? 'Uncheck all' : 'Check all';
+        selectPage.setAttribute('aria-label', `${allSelected ? 'Uncheck all' : 'Check all'} visible tasks`);
+        document.querySelector('.bulk-tools').hidden = chosen.length === 0;
+        document.querySelector('#selection-count').textContent = `${chosen.length} selected`;
+        document.querySelector('#delete-selected').disabled = chosen.length === 0;
+        document.querySelector('#done-selected').disabled = !chosen.some(card => !card.classList.contains('done'));
+        document.querySelector('#task-count').textContent = `${visibleCards().length} ${visibleCards().length === 1 ? 'task' : 'tasks'}`;
+        if (!chosen.length) document.querySelector('#confirm-delete').hidden = true;
+      };
+      document.querySelector('.grid').addEventListener('change', event => { if (event.target.matches('.select')) syncActions(); });
+      document.querySelector('#select-page').onclick = () => {
+        const check = selected().length !== visibleCards().length;
+        visibleCards().forEach(card => { card.querySelector('.select').checked = check; });
+        syncActions();
+      };
+      document.querySelector('.filter-cards').addEventListener('click', event => {
+        const button = event.target.closest('.filter-card');
+        if (!button) return;
+        activeFilter = activeFilter === button.dataset.filter ? 'All' : button.dataset.filter;
+        cards().forEach(card => { card.querySelector('.select').checked = false; });
+        syncFilters();
+        syncActions();
+      });
+      document.querySelector('#done-selected').onclick = () => {
+        for (const card of selected().filter(item => !item.classList.contains('done'))) {
+          card.classList.add('done');
+          card.querySelector('.label.overdue')?.remove();
+          card.querySelector('.labels .label').textContent = 'Done';
+          const time = card.querySelector('.modified time');
+          time.textContent = 'just now';
+          time.dateTime = new Date(previewNow).toISOString();
+          time.setAttribute('aria-label', 'Modified 30 December 2026 at 12:00 UTC');
+        }
+        syncFilters();
+        syncActions();
+      };
+      document.querySelector('#delete-selected').onclick = () => { document.querySelector('#confirm-delete').hidden = false; };
+      document.querySelector('#cancel-delete').onclick = () => { document.querySelector('#confirm-delete').hidden = true; };
+      document.querySelector('#confirm-selected-delete').onclick = () => { selected().forEach(card => card.remove()); syncFilters(); syncActions(); };
+      syncFilters();
+      syncActions();
+    </script>
+  </body>
+</html>

@@ -51,7 +51,12 @@
       .eyebrow { color: var(--muted); font-size: 12px; }
       h1 { margin: 5px 0 3px; font-size: 29px; line-height: 1.15; }
       .subtitle { color: var(--muted); font-size: 13px; }
-      .overview-heading { margin-top: 24px; font-weight: 650; }
+      .overview-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 24px; font-weight: 650; }
+      .overview-toggle { display: none; place-items: center; width: 36px; height: 36px; padding: 0; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); color: var(--text); cursor: pointer; }
+      .overview-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      .overview-toggle[aria-expanded="false"] svg { transform: rotate(180deg); }
+      .filter-cards[hidden] { display: none; }
+      @media (max-width: 700px) { .overview-toggle { display: grid; } .overview-heading:has(.overview-toggle[aria-expanded="false"]) { margin-bottom: 14px; } }
       .filter-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 10px 0 18px; }
       .filter-card { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 49px; padding: 9px 11px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--text); font: 600 12px system-ui, sans-serif; text-align: left; cursor: pointer; }
       .filter-card:last-child { grid-column: 1 / -1; }
@@ -107,15 +112,14 @@
       .dark .card.low { background: #354b3b; color: #e5f1e3; }
       .dark .card.medium { background: #4a4535; color: #f3edda; }
       .dark .card.high { background: #513b3b; color: #f4e8e5; }
-      .card:has(.select:checked) { outline: 2px solid var(--accent); outline-offset: -2px; }
       .card-top { display: flex; justify-content: space-between; align-items: center; gap: 4px; min-height: 24px; }
-      .select { width: 16px; height: 16px; margin: 0; accent-color: var(--accent); }
-      .priority { padding: 4px 4px; border-radius: 6px; background: #ffffff75; font-size: 9px; font-weight: 750; letter-spacing: 0; white-space: nowrap; }
+      .select { width: 16px; height: 16px; margin: 0; flex-shrink: 0; accent-color: var(--accent); }
+      .priority { padding: 3px 2px; border-radius: 6px; background: #ffffff75; font-size: 10px; font-weight: 750; letter-spacing: 0; white-space: nowrap; }
       .dark .priority { background: #00000038; }
       h2 { font-size: 16px; line-height: 1.22; margin: 11px 0 9px; font-weight: 700; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; min-height: 39px; }
       .done h2 { text-decoration: line-through; opacity: .7; }
-      .labels { display: flex; align-items: center; justify-content: flex-end; gap: 2px; white-space: nowrap; min-width: 0; }
-      .label { border: 1px solid currentColor; border-radius: 5px; padding: 3px 3px; font-size: 9px; font-weight: 650; line-height: 1.1; }
+      .labels { display: flex; align-items: center; justify-content: flex-end; gap: 1px; white-space: nowrap; min-width: 0; }
+      .label { border: 1px solid currentColor; border-radius: 5px; padding: 2px; font-size: 10px; font-weight: 650; line-height: 1.1; }
       .label.overdue { background: #9f3535; border-color: #9f3535; color: white; }
       .dark .label.overdue { background: #ef9999; border-color: #ef9999; color: #2c1d1d; }
       .excerpt { margin: 9px 0 0; height: 51px; overflow: hidden; font-size: 12px; line-height: 17px; opacity: .83; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow-wrap: anywhere; }
@@ -134,8 +138,8 @@
       <div class="page-head"><div><div class="eyebrow">Wednesday, December 30, 2026</div>
       <h1>My Tasks</h1>
       <div class="subtitle">A little progress every day.</div></div><button class="new" type="button">＋ New task</button></div>
-      <div class="overview-heading">Task overview</div>
-      <div class="filter-cards" role="group" aria-label="Quick task filters">
+      <div class="overview-heading"><span>Task overview</span><button id="overview-toggle" class="overview-toggle" type="button" aria-controls="stats" aria-expanded="true" aria-label="Collapse task overview" title="Collapse task overview"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6" /></svg></button></div>
+      <div class="filter-cards" id="stats" role="group" aria-label="Quick task filters">
         <button class="filter-card" data-filter="Today" aria-pressed="false"><span><span class="filter-icon" aria-hidden="true">☀</span>Today</span><strong>2</strong></button>
         <button class="filter-card" data-filter="Upcoming" aria-pressed="false"><span><span class="filter-icon" aria-hidden="true">↗</span>Upcoming</span><strong>2</strong></button>
         <button class="filter-card" data-filter="To Do" aria-pressed="false"><span><span class="filter-icon" aria-hidden="true">☷</span>To Do</span><strong>5</strong></button>
@@ -207,6 +211,16 @@
         }
       }
       const cards = () => [...document.querySelectorAll('.grid .card')];
+      document.querySelector('#overview-toggle').addEventListener('click', () => {
+        const overview = document.querySelector('#stats');
+        overview.hidden = !overview.hidden;
+        const expanded = !overview.hidden;
+        const toggle = document.querySelector('#overview-toggle');
+        toggle.setAttribute('aria-expanded', String(expanded));
+        const label = `${expanded ? 'Collapse' : 'Expand'} task overview`;
+        toggle.setAttribute('aria-label', label);
+        toggle.title = label;
+      });
       const visibleCards = () => cards().filter(card => !card.hidden);
       const selected = () => visibleCards().filter(card => card.querySelector('.select').checked);
       const isMatch = (card, filter) => {

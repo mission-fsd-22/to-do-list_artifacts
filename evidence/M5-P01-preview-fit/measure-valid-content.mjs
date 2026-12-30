@@ -6,7 +6,7 @@ import { validateTaskContent, validateTaskDraft } from 'file:///C:/Workspace/to-
 const require = createRequire('C:/Workspace/to-do-list/package.json');
 const { chromium } = require('playwright');
 const base = 'C:/Workspace/to-do-list_artifacts/evidence/M5-P01-preview-fit';
-const preview = pathToFileURL('C:/Workspace/to-do-list_artifacts/card-preview/m5-list-route-preview.html').href;
+const preview = pathToFileURL(`${base}/m5-list-route-pre-correction.html`).href;
 const longDelta = { format: 'quill-delta', version: 1, data: { ops: [
   { insert: 'A'.repeat(14000), attributes: { bold: true } },
   { insert: '\n', attributes: { list: 'unchecked' } },
