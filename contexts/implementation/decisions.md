@@ -3,9 +3,9 @@
 ## D-11
 
 - Question: What compact card/grid and browser-route contract replaces the task table and task modals in M5?
-- Status: `proposed`; claim `user-intent` for compact cards with title, start/due dates, priority header, modified footer, fixed summary size, a two-across multirow mobile grid, `/`, `/new`, `/:id`, `/:id/edit`, `/:id/delete`, and list bulk selection/deletion. Preserve the rest of the task UI. Numeric sizing and final completion/selection placement need acceptance detail.
+- Status: `proposed` for sizing/interaction detail; `confirmed` for priority-based light/dark card color. Claim `user-intent` for compact cards with title, start/due dates, priority header, modified footer, fixed summary size, a two-across multirow mobile grid, `/`, `/new`, `/:id`, `/:id/edit`, `/:id/delete`, and list bulk selection/deletion. The user explicitly chose Low/Medium/High priority, rather than status, as the color driver. Preserve the rest of the task UI. Numeric sizing and final completion/selection placement need acceptance detail.
 - Evidence: [M5 draft](milestones/M5-task-cards-routes.md), the user's attached photograph, the current dirty `src/ui/task-list.js`/`.css` and `task-editor.js`, and the standalone UI source. The photo inspires density but does not supply task data or workflow requirements.
-- Effect: M5-P01 freezes the UX contract before M5-P02/P03 tickets; M5-P03 consumes confirmed D-12 for existing reads and bulk deletion. Existing task APIs, owner isolation, Delta and discovery are preserved. M7-P03 must test the agreed departures from the source.
+- Effect: M5-P01 freezes the UX contract and checks the six light/dark priority color variants against content readability before M5-P02/P03 tickets; M5-P03 consumes confirmed D-12 for existing reads and bulk deletion. Existing task APIs, owner isolation, Delta and discovery are preserved. M7-P03 must test the agreed departures from the source.
 - Revisit trigger: responsive sizing/readability, completion and bulk-selection behavior, route transition, or data/query design changes materially.
 
 ## D-12
