@@ -4,7 +4,11 @@ Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit rekonsil
 
 ## Keadaan setelah M3.1
 
-`observed`: [closeout M3.1](../../checkpoints/DAILY-M3-1/close-001.md) pada commit `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f` menempatkan hari/batas tengah malam perangkat di `src/ui/local-calendar.js`, dipakai editor dan discovery. Descriptor field discovery di `src/task-discovery-fields.js` dipakai validator dan repository server. Skema, semantik query, API, dan hasil UI M1–M3 tetap; M4 mempertahankan owner tersebut pada jalur yang tersentuh Settings/tema/Delete All, M5 memeriksanya bersama seluruh produk. D-08 dan D-04 tetap terbuka.
+`observed`: [closeout M3.1](../../checkpoints/DAILY-M3-1/close-001.md) pada commit `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f` menempatkan hari/batas tengah malam perangkat di `src/ui/local-calendar.js`, dipakai editor dan discovery. Descriptor field discovery di `src/task-discovery-fields.js` dipakai validator dan repository server. Skema, semantik query, API, dan hasil UI M1–M3 tetap; M4 mempertahankan owner tersebut pada jalur yang tersentuh Settings/tema/Delete All, M5 memeriksanya bersama seluruh produk. Pada saat handoff M3.1, D-08 dan D-04 masih terbuka; M4 kemudian mengonfirmasi D-08 dan D-04 tetap deferred untuk M5.
+
+## Keadaan setelah M4
+
+`observed`: [M4 closeout](../../checkpoints/DAILY-M4/close-001.md) pada integrated commit `411fa099eef129d9b40b977c81850f062d8c60cb` menambahkan dan membuktikan Settings/profil/tema/Delete All pada batas yang disetujui, sambil mempertahankan satu owner JSON transport, scrim, kalender lokal dan descriptor discovery. D-08 kini confirmed; D-04 tetap deferred untuk M5.
 
 ## Keadaan setelah M2.1
 
