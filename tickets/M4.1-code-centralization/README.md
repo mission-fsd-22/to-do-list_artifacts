@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | [DAILY-M4-1-01](DAILY-M4-1-01.md) | Mapper profil row dan transaksi internal repository akun, C-01/C-02 | awaiting_review | M4 closeout; konfirmasi skema/ERD/query | 1 |
 | [DAILY-M4-1-02](DAILY-M4-1-02.md) | Kontrak jenis hasil Settings dan token danger, C-08/C-03 | approved (CK-001 PASS) | M4 closeout; API M4 stabil | 2 |
-| [DAILY-M4-1-03](DAILY-M4-1-03.md) | Gate integrasi dan audit owner akhir | planned | 01 dan 02 CK PASS | 3 |
+| [DAILY-M4-1-03](DAILY-M4-1-03.md) | Gate integrasi dan audit owner akhir | awaiting_review (GO-001) | 01 dan 02 CK PASS | 3 |
 
 01/02 dapat dikerjakan paralel pada kode dan kontrak; batch berurutan mengurangi benturan bukti. 03 adalah keputusan agregat tersendiri dan tidak memiliki kode aplikasi. Penggabungan C-01/C-02 dalam 01 memakai owner dan regresi repository akun yang sama. Penggabungan C-08/C-03 dalam 02 memakai owner Settings/shell dan pemeriksaan dua tema yang sama. Tidak ada ticket untuk C-04/05/06 `keep-local` atau C-07 `reuse-existing`.
 
