@@ -4,15 +4,15 @@ Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit rekonsil
 
 ## Handoff keputusan setelah M3.1
 
-[Closeout M3.1](../../checkpoints/DAILY-M3-1/close-001.md) pada commit `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f` membuktikan satu owner kalender lokal perangkat pada editor/discovery dan satu owner descriptor discovery server pada validator/repository. D-07 tetap berlaku tanpa perubahan aturan hari atau struktur/query; M4/M5 mempertahankan owner tersebut jika jalurnya tersentuh. D-08 untuk M4 dan D-04 untuk M5 masih terbuka.
+[Closeout M3.1](../../checkpoints/DAILY-M3-1/close-001.md) pada commit `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f` membuktikan satu owner kalender lokal perangkat pada editor/discovery dan satu owner descriptor discovery server pada validator/repository. D-07 tetap berlaku tanpa perubahan aturan hari atau struktur/query; M4/M7 mempertahankan owner tersebut jika jalurnya tersentuh. D-08 untuk M4 dan D-04 untuk M7 masih terbuka.
 
 ## Handoff keputusan setelah M4
 
-[M4 closeout](../../checkpoints/DAILY-M4/close-001.md) pada integrated code commit `411fa099eef129d9b40b977c81850f062d8c60cb` confirms D-08: theme preference is account data stored in MySQL, with the approved `accounts.theme` migration and session-owned profile/theme API. D-04 remains deferred for M5 LAN/HTTPS and trusted second-device work.
+[M4 closeout](../../checkpoints/DAILY-M4/close-001.md) pada integrated code commit `411fa099eef129d9b40b977c81850f062d8c60cb` confirms D-08: theme preference is account data stored in MySQL, with the approved `accounts.theme` migration and session-owned profile/theme API. D-04 remains deferred for M7 LAN/HTTPS and trusted second-device work.
 
 ## Handoff keputusan setelah M2.1
 
-[Closeout M2.1](../../checkpoints/DAILY-M2-1/close-001.md) menyelesaikan owner transport JSON browser (D-01/D-10), rincian Delta browser (D-06/D-09), ekspresi transisi `completed_at` repository (D-06), dan token scrim UI (D-02). Tidak ada keputusan produk, stack, skema atau query baru dari closeout itu. M3 dan M4 merekonsiliasi owner tersebut pada ticket yang mengonsumsinya. Sesudah closeout, pengguna menetapkan tanggal lokal setiap perangkat untuk M3 dan menyetujui skema/ERD M3 tanpa perubahan struktur; D-07 diperbarui di bawah. D-08 (`proposed` untuk persistensi tema M4) dan D-04 (`deferred` untuk M5) tetap terbuka.
+[Closeout M2.1](../../checkpoints/DAILY-M2-1/close-001.md) menyelesaikan owner transport JSON browser (D-01/D-10), rincian Delta browser (D-06/D-09), ekspresi transisi `completed_at` repository (D-06), dan token scrim UI (D-02). Tidak ada keputusan produk, stack, skema atau query baru dari closeout itu. M3 dan M4 merekonsiliasi owner tersebut pada ticket yang mengonsumsinya. Sesudah closeout, pengguna menetapkan tanggal lokal setiap perangkat untuk M3 dan menyetujui skema/ERD M3 tanpa perubahan struktur; D-07 diperbarui di bawah. D-08 (`proposed` untuk persistensi tema M4) dan D-04 (`deferred` untuk M7) tetap terbuka.
 
 Keputusan berikut membatasi bentuk implementasi, bukan menentukan endpoint, tabel, algoritma, atau nama file. Klaim `confirmed` bersumber dari Project/Stack Context; inferensi implementasi ditandai eksplisit.
 
@@ -66,25 +66,25 @@ Keputusan berikut membatasi bentuk implementasi, bukan menentukan endpoint, tabe
 - Pertanyaan: Apa arti hari kalender dan timestamp untuk tampilan waktu lintas perangkat?
 - Status: `confirmed` untuk acuan tanggal lokal tiap perangkat melalui keputusan eksplisit pengguna saat permintaan ticket set M3. Definisi Today/Upcoming/Overdue tetap [Project v4](../project/project-v4.md#meninjau-pekerjaan); prototipe yang memakai hari lokal browser adalah bukti UI.
 - Keputusan: setiap pemuatan daftar menggunakan tanggal kalender lokal perangkat peminta. Field `DATE` dibandingkan langsung dengan tanggal itu. Untuk filter pada `created_at`, `updated_at`, dan `completed_at` yang tersimpan sebagai timestamp UTC, batas hari lokal perangkat dikonversi menjadi instan UTC; rentang From/To bersifat inklusif sebagai tanggal lokal dan dieksekusi sebagai interval UTC setengah terbuka agar hari pergantian daylight saving tetap utuh. Browser memasok kriteria tanggal/batas waktu kepada backend; backend memvalidasi bentuknya dan tetap membatasi akun dari sesi. Perangkat pada zona berbeda boleh memperoleh Today/Upcoming/Overdue berbeda pada saat yang sama. Tidak ada zona akun tersimpan atau perubahan skema.
-- Dampak: M3-P01 merinci matriks tanggal kosong, Done, batas hari dan keselarasan UI/query; M3-P02–P04 membuktikan hasil pada dua zona perangkat dan hasil yang sama untuk acuan lokal yang sama. M5 mewarisi semantik per perangkat ini. Revisit bila produk kemudian mensyaratkan satu zona akun lintas perangkat.
+- Dampak: M3-P01 merinci matriks tanggal kosong, Done, batas hari dan keselarasan UI/query; M3-P02–P04 membuktikan hasil pada dua zona perangkat dan hasil yang sama untuk acuan lokal yang sama. M7 mewarisi semantik per perangkat ini. Revisit bila produk kemudian mensyaratkan satu zona akun lintas perangkat.
 
 ## D-08
 
 - Pertanyaan: Di mana pilihan tema tersimpan?
 - Status: `confirmed`; klaim `user-approved` dari persetujuan eksplisit pada M4 ticket set, dengan implementasi dan verifikasi pada M4 closeout.
 - Keputusan: preferensi tema akun disimpan di backend/MySQL melalui `accounts.theme ENUM('light','dark') NOT NULL DEFAULT 'light'`; UI memakai token terang/gelap sumber. Data `localStorage` prototipe tidak dipakai sebagai otoritas. Detail skema, query owner predicate dan respons API tercatat pada M4 ticket set.
-- Dampak: M4-P01/P02/P03 selesai; M5 mempertahankan tema per akun pada integrasi produk. Revisit hanya jika Project Context mengubah persistensi preferensi.
+- Dampak: M4-P01/P02/P03 selesai; M7 mempertahankan tema per akun pada integrasi produk. Revisit hanya jika Project Context mengubah persistensi preferensi.
 
 ## D-09
 
 - Pertanyaan: Bagaimana Quill dan rincian tidak tepercaya dibawa ke produksi?
 - Status: `proposed` untuk jalur distribusi/validasi tepat; klaim `documented` untuk Quill 2.0.3 dan advisory ekspor HTML di [Stack v3](../stack/stack-v3.md#cross-stack-behavior-and-trade-offs), `observed` untuk CDN pada prototipe.
 - Batas: simpan Delta terstruktur, validasi input backend dan render tanpa mempercayai ekspor HTML. Sebelum M2-P03/P04 diaktifkan, periksa advisory versi terpasang, jalur pemuatan pada lingkungan lokal/LAN dan perilaku bila editor tak tersedia. Pemeriksaan dapat mengubah rincian ticket, bukan memilih stack baru diam-diam.
-- Dampak: M2-P01/P03/P04/P05 dan gate keamanan M5.
+- Dampak: M2-P01/P03/P04/P05 dan gate keamanan M7.
 
 ## D-10
 
 - Pertanyaan: Bagaimana code quality M1 diterapkan ke paket lanjutan?
 - Status: `confirmed`; klaim `observed` dari `package.json`/`eslint.config.js` pada commit `3808dcbed881e5029e764fca60479b4723c9b9dd`, sejalan D-03 dan [Stack v3](../stack/stack-v3.md#stack-overview).
 - Keputusan: entrypoint `npm run lint`, `npm run format:check`, `npm test` dan `npm run test:db` tetap dipakai untuk kode `src`, `tests` dan konfigurasi yang dicakup. Pemilik konfigurasi awal M1-P01; perluasan scope file pada ticket paket yang menambah sumber baru. Prototipe dan artefak Atlas tetap di luar lint/format aplikasi. Baseline legacy M1 lulus pada gate yang direkam; pengecualian baru harus dicatat dalam ticket.
-- Dampak: semua paket kode M2–M5 dan [verifikasi](verification.md). Revisit jika Stack Context atau konfigurasi proyek berubah.
+- Dampak: paket kode M2–M4.1 dan M7 serta [verifikasi](verification.md); terapkan ke M5/M6 sesuai scope yang nanti ditetapkan. Revisit jika Stack Context atau konfigurasi proyek berubah.

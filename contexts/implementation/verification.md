@@ -4,19 +4,19 @@ Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit rekonsil
 
 ## Handoff verifikasi sesudah M3.1
 
-[Closeout M3.1](../../checkpoints/DAILY-M3-1/close-001.md) mengikat kalender lokal browser, descriptor discovery server dan gate lint/format, Chromium 33/33 serta API/DB pada commit `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f`. M4 mempertahankan hasil M3/M3.1 pada UI/data yang disentuh tema dan Delete All; M5 menguji integrasi lengkap serta dua owner M3.1. D-08 dan D-04 tetap belum diputuskan.
+[Closeout M3.1](../../checkpoints/DAILY-M3-1/close-001.md) mengikat kalender lokal browser, descriptor discovery server dan gate lint/format, Chromium 33/33 serta API/DB pada commit `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f`. M4 mempertahankan hasil M3/M3.1 pada UI/data yang disentuh tema dan Delete All; M7 menguji integrasi lengkap serta dua owner M3.1. D-08 dan D-04 tetap belum diputuskan.
 
 ## Handoff verifikasi sesudah M4
 
-[M4 closeout](../../checkpoints/DAILY-M4/close-001.md) mengikat Settings, profil, tema per akun, Delete All, logout, isolation dan M3/M3.1 owner preservation pada integrated code commit `411fa099eef129d9b40b977c81850f062d8c60cb`. D-08 is confirmed by the approved schema/ERD/query and M4 evidence; D-04 remains deferred/blocking for M5 LAN/HTTPS, trusted second-device and delivery operations.
+[M4 closeout](../../checkpoints/DAILY-M4/close-001.md) mengikat Settings, profil, tema per akun, Delete All, logout, isolation dan M3/M3.1 owner preservation pada integrated code commit `411fa099eef129d9b40b977c81850f062d8c60cb`. D-08 is confirmed by the approved schema/ERD/query and M4 evidence; D-04 remains deferred/blocking for M7 LAN/HTTPS, trusted second-device and delivery operations.
 
 ## Handoff verifikasi sesudah M4.1
 
-[M4.1 closeout](../../checkpoints/DAILY-M4-1/close-001.md) mengikat mapper profil dan transaksi lokal repository akun, jenis hasil Settings, token danger, serta preservasi owner M4 pada code commit terintegrasi `703343e3e552ed944153b86adeb163430e388c3b`. Ketiga ticket CK `PASS`; gate terakhir mencatat lint, format, Chromium 38/38, API/DB disposable, dan perbandingan UI yang terdampak. M5 mengonsumsi handoff ini; D-04 tetap deferred/blocking untuk akses perangkat kedua.
+[M4.1 closeout](../../checkpoints/DAILY-M4-1/close-001.md) mengikat mapper profil dan transaksi lokal repository akun, jenis hasil Settings, token danger, serta preservasi owner M4 pada code commit terintegrasi `703343e3e552ed944153b86adeb163430e388c3b`. Ketiga ticket CK `PASS`; gate terakhir mencatat lint, format, Chromium 38/38, API/DB disposable, dan perbandingan UI yang terdampak. M7 mengonsumsi handoff ini; D-04 tetap deferred/blocking untuk akses perangkat kedua.
 
 ## Handoff verifikasi sesudah M2.1
 
-[Closeout M2.1](../../checkpoints/DAILY-M2-1/close-001.md) mengikat audit dan gate integrasi pada commit di atas: empat owner bersama telah diverifikasi, dengan preservasi alur akun M1 dan tugas M2. [Closeout M3](../../checkpoints/DAILY-M3/close-001.md) mengikat query/view/filter/paging, Playwright desktop/mobile, API/DB dan regresi owner bersama pada commit terintegrasi `7b23f962f5433f7557a08aeaa7e66779ab4e2ca6`. M4 harus membuktikan profil/tema/Delete All sambil mempertahankan klien JSON dan scrim drawer/editor/dialog; M5 memeriksa seluruh alur terintegrasi dan perangkat kedua. D-07 telah dikonfirmasi untuk tanggal lokal tiap perangkat; D-08 dan D-04 tetap terbuka sesuai [keputusan](decisions.md).
+[Closeout M2.1](../../checkpoints/DAILY-M2-1/close-001.md) mengikat audit dan gate integrasi pada commit di atas: empat owner bersama telah diverifikasi, dengan preservasi alur akun M1 dan tugas M2. [Closeout M3](../../checkpoints/DAILY-M3/close-001.md) mengikat query/view/filter/paging, Playwright desktop/mobile, API/DB dan regresi owner bersama pada commit terintegrasi `7b23f962f5433f7557a08aeaa7e66779ab4e2ca6`. M4 harus membuktikan profil/tema/Delete All sambil mempertahankan klien JSON dan scrim drawer/editor/dialog; M7 memeriksa seluruh alur terintegrasi dan perangkat kedua. D-07 telah dikonfirmasi untuk tanggal lokal tiap perangkat; D-08 dan D-04 tetap terbuka sesuai [keputusan](decisions.md).
 
 ## Readiness board
 
@@ -29,7 +29,7 @@ Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit rekonsil
 | Paket dan dependensi M1 | complete | Lima paket, graf dan bukti di dokumen M1. |
 | Bukti implementasi | complete untuk localhost | DAILY-M1-01–05 approved dan CK PASS; bukti gate localhost tercatat pada DAILY-M1-05. Akses lintas perangkat deferred berdasarkan keputusan penutupan M1 dan tidak diklaim selesai. |
 
-Catatan readiness pada refresh Implementation Context v2 di bawah ini adalah snapshot historis sebelum ticket M2 dibekukan dan dijalankan. M2 kini achieved sesuai closeout; M3-P01 dapat diticketkan setelah D-07 dan persetujuan skema/ERD pengguna, M5-P01 tetap menunggu D-04, dan tidak ada klaim akses lintas perangkat sebelum bukti nyata.
+Catatan readiness pada refresh Implementation Context v2 di bawah ini adalah snapshot historis sebelum ticket M2 dibekukan dan dijalankan. M2 kini achieved sesuai closeout; M3-P01 dapat diticketkan setelah D-07 dan persetujuan skema/ERD pengguna, M7-P01 tetap menunggu D-04, dan tidak ada klaim akses lintas perangkat sebelum bukti nyata.
 
 ## Kontrak bukti M1
 
@@ -56,19 +56,19 @@ Jika akses LAN, kebijakan sesi, atau perubahan Stack Context membuat kontrak M1 
 
 | Area | Status | Bukti/gate |
 | --- | --- | --- |
-| Project/Stack dan produk akhir | `documented`, selaras | Project v4, Stack v4; OUT-01–04, REQ-01–09/12, SC-01–06/09–12 tercakup M1–M5. |
+| Project/Stack dan produk akhir | `documented`, selaras | Project v4, Stack v4; outcome produk akhir tercakup oleh M1–M4.1 dan M7. M5/M6 belum memiliki scope. |
 | Repo pada refresh Implementation Context v2 | snapshot historis, hybrid | Baseline `3808dcbed881e5029e764fca60479b4723c9b9dd` mendahului implementasi tugas. Gate M2 final dinilai pada `1ce6543e850039f25a804cb5d5e99bf90859b2ad`; M2 closeout: [close-001](../../checkpoints/DAILY-M2/close-001.md). |
 | M2 | `achieved` | DAILY-M2-05 GO-002 CK-001 `PASS`; closeout DAILY-M2 close-001 mencatat seluruh ticket approved dan handoff M3/M4. |
 | M3 | `achieved` | [Closeout](../../checkpoints/DAILY-M3/close-001.md): ticket 01–04 approved, CK `PASS`; gate API/DB, Chromium desktop/mobile, regresi M2 dan kualitas pada commit terintegrasi. |
 | M3.1 | `achieved` | [Closeout](../../checkpoints/DAILY-M3-1/close-001.md): ticket 01–03 approved, CK `PASS`; kalender/descriptor bersama dan gate terintegrasi pada commit M3.1. |
 | M4 | `achieved` | [Closeout](../../checkpoints/DAILY-M4/close-001.md): tickets 01–03 approved, CK `PASS`; integrated API/DB, Chromium desktop/mobile, source comparison, account isolation and quality gates. |
-| M4.1 | `achieved` | [Closeout](../../checkpoints/DAILY-M4-1/close-001.md): ticket 01–03 approved, CK `PASS`; gate integrasi lint, format, Chromium desktop/mobile, API/DB disposable, source comparison dan handoff owner M5 pada commit final. |
-| M5 | `planned/not-ready` | D-04, trusted second-device, backup/restore and final integrated delivery remain downstream gates. |
+| M4.1 | `achieved` | [Closeout](../../checkpoints/DAILY-M4-1/close-001.md): ticket 01–03 approved, CK `PASS`; gate integrasi lint, format, Chromium desktop/mobile, API/DB disposable, source comparison dan handoff owner M7 pada commit final. |
+| M7 | `planned/not-ready` | D-04, trusted second-device, backup/restore and final integrated delivery remain downstream gates; dependensi M5/M6 dinilai setelah scope keduanya dibuat. |
 | Aturan hari M3 | `confirmed` untuk acuan perangkat | D-07; batas hari dan matriks query tetap menjadi bukti M3-P01/P02. |
 | Quill M2 | bounded path verified | M2-05 GO-002/CK-001 membuktikan validasi Delta, pemuatan lokal dan kegagalan aset pada scope M2; D-09 tetap perlu penilaian ulang untuk rilis/perangkat kedua. |
 | M2.1 sentralisasi | achieved | [Closeout](../../checkpoints/DAILY-M2-1/close-001.md) pada commit `7e511fc6b3c062bcab434b1cd126508446bb634d`, seluruh ticket 01–05 CK `PASS`; audit C-01–07 di [laporan audit](../../evidence/DAILY-M2-1-audit/audit-report.md). |
-| Jaringan M5 | `blocked` | D-04; TLS tepercaya, secure cookie dan perangkat kedua belum dibuktikan. |
-| Operasi M5 | `planned` | Backup/restore, startup, health, versi paket aktual dan penanganan DB gagal perlu bukti. |
+| Jaringan M7 | `blocked` | D-04; TLS tepercaya, secure cookie dan perangkat kedua belum dibuktikan. |
+| Operasi M7 | `planned` | Backup/restore, startup, health, versi paket aktual dan penanganan DB gagal perlu bukti. |
 
 | Batas | Verifikasi minimum dan kegagalan gate |
 | --- | --- |
@@ -77,9 +77,9 @@ Jika akses LAN, kebijakan sesi, atau perubahan Stack Context membuat kontrak M1 
 | Discovery | Matriks Today/Upcoming/To Do/Completed/Overdue, batas hari, tanggal kosong, search, filter, sort, count dan paging deterministik pada akun aktif. |
 | Settings | Profil, email, tema dan persistensinya sesuai D-08, Delete All batal/terima semua status akun aktif, keluar; akun lain utuh. |
 | UI sumber | Untuk setiap bagian yang masuk scope ticket: bagian HTML → pemilik → kriteria → Playwright Chromium desktop/mobile; state kosong/berisi/error/dialog/tema yang relevan; catat viewport, data, expected/actual dan beda sengaja. M1 hanya membuktikan bagian M1. |
-| Kualitas/operasi | `npm run lint`, `npm run format:check`, `npm test`, `npm run test:db` sesuai D-10; advisory versi terpasang, backup/restore dan health pada M5. |
-| Lintas perangkat | Perangkat kedua nyata melalui HTTPS yang dipercaya, sesi aman, profil/tugas tersedia setelah masuk; jika gagal atau tidak tersedia, SC-09 belum terbukti dan M5 tidak ditutup tanpa keputusan peminta. |
+| Kualitas/operasi | `npm run lint`, `npm run format:check`, `npm test`, `npm run test:db` sesuai D-10; advisory versi terpasang, backup/restore dan health pada M7. |
+| Lintas perangkat | Perangkat kedua nyata melalui HTTPS yang dipercaya, sesi aman, profil/tugas tersedia setelah masuk; jika gagal atau tidak tersedia, SC-09 belum terbukti dan M7 tidak ditutup tanpa keputusan peminta. |
 
-Riset lanjutan: `R-05` (`answered`, confidence tinggi untuk batas repo): inspeksi `src/app.js`, migrasi akun/sesi, `src/ui/*`, `tests/*` dan package metadata menunjukkan M1 telah diimplementasi tetapi belum ada tugas/Settings; dampak klasifikasi hybrid dan preservasi M1. `R-06` (`planned`): keputusan kalender D-07, dibuktikan dengan kasus hari batas dan zona dua perangkat sebelum M3-P01. `R-07` (`planned`): advisory, distribusi dan validasi Quill D-09 sebelum editor produksi. `R-08` (`planned`): lingkungan TLS/sertifikat D-04 dan pemulihan MySQL sebelum M5. Klaim versi atau keamanan yang dapat berubah harus diperiksa ulang pada versi yang benar-benar dipasang saat ticket/gate, bukan diturunkan dari prototipe.
+Riset lanjutan: `R-05` (`answered`, confidence tinggi untuk batas repo): inspeksi `src/app.js`, migrasi akun/sesi, `src/ui/*`, `tests/*` dan package metadata menunjukkan M1 telah diimplementasi tetapi belum ada tugas/Settings; dampak klasifikasi hybrid dan preservasi M1. `R-06` (`planned`): keputusan kalender D-07, dibuktikan dengan kasus hari batas dan zona dua perangkat sebelum M3-P01. `R-07` (`planned`): advisory, distribusi dan validasi Quill D-09 sebelum editor produksi. `R-08` (`planned`): lingkungan TLS/sertifikat D-04 dan pemulihan MySQL sebelum M7. Klaim versi atau keamanan yang dapat berubah harus diperiksa ulang pada versi yang benar-benar dipasang saat ticket/gate, bukan diturunkan dari prototipe.
 
-Readiness ticket generation per milestone: M2, M2.1, M3, M3.1, M4 and M4.1 are `achieved` through [M2 closeout](../../checkpoints/DAILY-M2/close-001.md), [M2.1 closeout](../../checkpoints/DAILY-M2-1/close-001.md), [M3 closeout](../../checkpoints/DAILY-M3/close-001.md), [M3.1 closeout](../../checkpoints/DAILY-M3-1/close-001.md), [M4 closeout](../../checkpoints/DAILY-M4/close-001.md), and [M4.1 closeout](../../checkpoints/DAILY-M4-1/close-001.md). M5 remains `not-ready` for D-04 and delivery evidence. Implementation Context remains `ready` as the map and decision route; this does not claim downstream M5 acceptance. Changes to source context, prototype, session, schema, or day/TLS decisions require reconciliation before the affected downstream work.
+Readiness ticket generation per milestone: M2, M2.1, M3, M3.1, M4 and M4.1 are `achieved` through [M2 closeout](../../checkpoints/DAILY-M2/close-001.md), [M2.1 closeout](../../checkpoints/DAILY-M2-1/close-001.md), [M3 closeout](../../checkpoints/DAILY-M3/close-001.md), [M3.1 closeout](../../checkpoints/DAILY-M3-1/close-001.md), [M4 closeout](../../checkpoints/DAILY-M4/close-001.md), and [M4.1 closeout](../../checkpoints/DAILY-M4-1/close-001.md). M5/M6 are reserved and undefined. M7 remains `not-ready` for D-04, delivery evidence, and reconciliation after M5/M6 are defined. Implementation Context v5 is `needs-review` for the new milestone sequence; this does not change completed milestone evidence. Changes to source context, prototype, session, schema, or day/TLS decisions require reconciliation before the affected downstream work.

@@ -6,7 +6,7 @@ Status: `achieved`. Closeout: [DAILY-M3 close-001](../../../checkpoints/DAILY-M3
 
 ## Outcome dan gate
 
-Pengguna menemukan tugas miliknya lewat Today, Upcoming, To Do, Completed, Overdue, pencarian judul, filter prioritas/tanggal, pengurutan dan halaman daftar. Hasil dan hitungan mengikuti status serta tanggal tugas tersimpan, termasuk saat daftar kosong. Tanpa M3, tugas M2 hanya dapat dilihat pada daftar dasar. Settings dan serah lintas perangkat tetap M4/M5.
+Pengguna menemukan tugas miliknya lewat Today, Upcoming, To Do, Completed, Overdue, pencarian judul, filter prioritas/tanggal, pengurutan dan halaman daftar. Hasil dan hitungan mengikuti status serta tanggal tugas tersimpan, termasuk saat daftar kosong. Tanpa M3, tugas M2 hanya dapat dilihat pada daftar dasar. Settings dan serah lintas perangkat tetap M4/M7.
 
 Entry: M2-P05 dan M2.1 closeout lulus; kontrak data/status/tanggal tugas stabil. M3 menggunakan transport JSON browser `src/ui/json-transport.js` melalui `task-client.js`, kontrak rincian `src/ui/task-rich-content.js` melalui daftar M2, dan token scrim `daily.css` untuk popup/backdrop yang memerlukannya; pemilik shell dan row dasar tidak berpindah. Pengguna telah memilih tanggal lokal setiap perangkat pada D-07 dan menyetujui skema/ERD M3 tanpa perubahan struktur. M3-P01 merinci batas `Today`/`Upcoming`/`Overdue`, konversi timestamp filter dari hari lokal menjadi batas UTC, tanggal kosong, count, sort dan paging. Dua perangkat dengan acuan lokal sama harus menghasilkan hasil yang sama; perangkat di zona berbeda boleh berbeda. Perubahan material rancangan skema/query mengulang gerbang `AGENTS.md`.
 
