@@ -1,0 +1,32 @@
+# DAILY-M5-03B — task routes, form, detail and shared confirmation
+
+- State: `planned`; batch 2; M5-P03B; code repository `https://github.com/mission-fsd-22/to-do-list`, baseline `703343e3e552ed944153b86adeb163430e388c3b`.
+- Authority: [set](README.md), [M5](../../contexts/implementation/milestones/M5-task-cards-routes.md), [P01 route/modal matrix](../../evidence/M5-P01-preview-fit/closure.md), D-11/12, Project/Stack v4, source HTML and AGENTS.md. Dependencies: accepted 02 card seam and P01; successors: 03C deletion consumer, 04 gate.
+- Activation: `active-in-this-ticket` for routes/create/edit/detail/status/dirty modal; delete variant is shared handoff to 03C. RD-M5-01/02/03/06. Legacy: `forbidden`. SQL: `not-applicable` (existing account-owned single-task APIs). Empty: ES-M5-03B.
+
+## Outcome and exact scope
+
+Provide browser `/`, `/new`, `/:id`, `/:id/edit` with direct load/refresh and history; `/new` matches before task ID. `daily.js` owns shared shell/nav/header; `task-client.js` owns route composition and existing API orchestration; refactor `task-editor.js/.css` into one new/edit form contract and read-only detail surface. Preserve title, priority, start/due, Quill Delta, metadata, validation and error semantics. New defaults TODO; edit has no status selector. Detail has full inert/read-only rich content, Back to tasks, Edit and status action (`Done` for TODO, `Move to To Do` for DONE) through existing single-task status API. 03C adds Delete control. Card click navigates to detail without nested checkbox link behavior. Retire editor dialog. One confirmation modal owner handles dirty departure now and supplies delete variant to 03C; do not expose unwired delete.
+
+## Entrypoint, endpoint, handoff and use path
+
+Entrypoint: browser URL/history or New/card/Edit/Cancel/nav click and current authenticated profile; route ID is untrusted, existing GET `/api/tasks/:id` establishes ownership. Draft input `{title,priority,startDate,dueDate,content}` is untrusted; existing server validator remains authoritative. Invalid/foreign/missing ID gives same unavailable UI. Endpoint: correct route heading/content, server-confirmed create/edit/status result, or preserved route/form on error; after create/edit replace form history with detail. `H-M5-03B`: route state `{kind,id?,returnListContext}` and modal request `{kind:'dirty'|'delete',count?,trigger,intent}` → outcome `confirmed|cancelled` to route handler/03C; modal never writes. 03C owns deletion call. `UP-M5-03B`: server HTML fallback/direct URL → session check → shared shell → route controller → single-task API/form/detail → user; dirty navigation → modal → stay/leave exact original intent.
+
+True path: dedicated route surfaces, one shared form/confirmation owner; remove old task editor dialog, old direct list editor callback and old single-delete confirm from active path. Do not keep shadow route/form state. `ES-M5-03B`: `/new` on empty account shows initial form and current local start day; no task is created until valid save. Missing/invalid/foreign detail/edit shows same unavailable state, no task fields or deletion action. 401 clears protected form/task state and returns to signed-out UI. Quill unavailable shows explicit failure and blocks save.
+
+Dirty means title, priority, dates or Delta differs from initial draft. Clean Cancel targets `/` from new or `/:id` from edit; history follows requested direction. Dirty in-app nav/Back/Forward prompts, Stay/Escape preserves URL, values, Delta and history; Leave follows original destination once, no duplicate entry. Reload/tab close uses native warning where supported. Save in flight cannot cause duplicate submit. Returning to list restores view/search/filter/sort/page and scroll where feasible, then reloads current data.
+
+## Acceptance criteria and Review Contract
+
+| AC / RC | Authority and PASS iff | Harness, evidence, forbidden substitute and regression |
+| --- | --- | --- |
+| AC-01 / RC-01 | D-11/P01: all four URLs direct-load/refresh and Back/Forward with correct shell, focus and list context; `/new` precedence, missing/invalid/foreign unavailable | Live Chromium with server/API, clean history, 401/404/foreign, list filters/page/scroll, desktop/mobile both themes and source/route-preview captures. Query-param-only preview forbidden. Shell, Settings and drawer regressions. |
+| AC-02 / RC-02 | D-11/Project v4: new/edit preserve fields and Delta, validation, default TODO/no status selector; success replaces form history with detail; failure retains values | Chromium valid/invalid title/date/priority/Delta, 503, create/edit/reload/reopen, no duplicate save; inspect API/DB result. Static form alone forbidden. |
+| AC-03 / RC-03 | D-11/D-12: detail shows full safe read-only content/metadata and Done or Move to To Do via existing scoped single-ID status API; no checklist mutation from reading | Chromium two-account, TODO/DONE, status reversal, rich content with checklist/unsafe text, focus and missing ID; API state and UI refreshed. Recreated status query forbidden. |
+| AC-04 / RC-04 | P01: dirty form uses one shared modal, correct text, intent, Stay/Leave, focus trap/return, pending behavior; clean exit immediate | Chromium new/edit Back/Forward, nav/Cancel, Stay/Escape/Leave, repeat history, reload warning where supported, light/dark desktop/mobile modal capture. `confirm()` or discarded Delta on Stay forbidden. |
+| AC-05 / RC-05 | P01: route layout follows approved new/view/edit study and source editor fields; mobile editor/toolbar/metadata and header New variants fit without overflow | Chromium 320/390/1280, both themes, long title/Delta, focus and screenshot comparison; record deliberate modal→route and status-selector differences. Sample study alone forbidden. |
+| AC-06 / RC-06 | D-10: affected lint/format and Chromium tests pass; actual route/use path and source→owner→AC→evidence ledger recorded | `npm run lint`, `npm run format:check`, focused `npm test`, GO SHA/log/screenshot locations. Component unit test alone forbidden. |
+
+## Security and UI readiness; stop
+
+SR-M5-02 (`implement-now`, RC-03) safe rich-content rendering; SR-M5-03 (`preserve-seam`, RC-01/04) 401 reset/no localStorage; SR-M5-04 (`preserve-seam`, RC-01) keep existing session and same-origin API path; SR-M5-05 (`implement-now`, RC-04) shared confirmation semantics. Shared shell varies only in active route and mobile header New visibility; Settings remains M4-owned. Stop if account-owned single-task read/status requires changed query or route behavior beyond D-11/12.
