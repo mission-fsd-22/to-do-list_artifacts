@@ -1,8 +1,8 @@
 # M3 — penemuan dan tampilan tugas
 
-Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit rekonsiliasi: `7e511fc6b3c062bcab434b1cd126508446bb634d`.
+Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit baseline perencanaan: `7e511fc6b3c062bcab434b1cd126508446bb634d`.
 
-Status: `planned`; D-07 dan skema/ERD M3 telah dikonfirmasi pengguna untuk ticket set. Trace: OUT-02/OUT-04, REQ-03/08/12, SC-02/05/06/11. Dasar: [Project v4](../../project/project-v4.md), [Stack v4](../../stack/stack-v4.md), [M2.1 closeout](../../../checkpoints/DAILY-M2-1/close-001.md), [keputusan](../decisions.md), [verifikasi](../verification.md).
+Status: `achieved`. Closeout: [DAILY-M3 close-001](../../../checkpoints/DAILY-M3/close-001.md), based on DAILY-M3-01–04 CK-001 `PASS` and the integrated M3-P04 gate at code commit `7b23f962f5433f7557a08aeaa7e66779ab4e2ca6`. D-07 dan skema/ERD M3 telah dikonfirmasi pengguna untuk ticket set. Trace: OUT-02/OUT-04, REQ-03/08/12, SC-02/05/06/11. Dasar: [Project v4](../../project/project-v4.md), [Stack v4](../../stack/stack-v4.md), [M2.1 closeout](../../../checkpoints/DAILY-M2-1/close-001.md), [keputusan](../decisions.md), [verifikasi](../verification.md).
 
 ## Outcome dan gate
 
