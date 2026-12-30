@@ -1,6 +1,6 @@
 # DAILY-M3-1-02 — descriptor discovery server bersama
 
-- State: awaiting_review; batch 2; milestone M3.1-P02 / audit C-02. Otoritas: [set](README.md), [M3.1](../../contexts/implementation/milestones/M3.1-code-centralization.md), D-01/06/07/10, AGENTS.md, M3 closeout.
+- State: approved after [CK-001 PASS](../../feedback/DAILY-M3-1-02-ck-001.md); batch 2; milestone M3.1-P02 / audit C-02. Otoritas: [set](README.md), [M3.1](../../contexts/implementation/milestones/M3.1-code-centralization.md), D-01/06/07/10, AGENTS.md, M3 closeout.
 - Dependensi: M3 closeout dan persetujuan skema/ERD/query tercatat. Penerus: 03 menerima H-02 dan bukti owner. Aktivasi: `active-in-this-ticket`. Reuse: RD-02 `extract-shared`, RD-03/04 `keep-local`. Legacy: forbidden. SQL: kode query yang ada direfaktor; tidak ada `intended-migration` atau `production-data`; fixture hanya `ephemeral-test-setup`. Empty: GET discovery akun tanpa tugas mengembalikan `tasks:[]`, hitungan/total nol dan page valid; GET default tetap `{tasks:[]}`.
 
 ## Outcome, scope dan jalur nyata
