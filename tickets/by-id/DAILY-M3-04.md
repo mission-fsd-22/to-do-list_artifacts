@@ -6,3 +6,4 @@ Effective ticket: [ticket](../M3-task-discovery/DAILY-M3-04.md)
 | Latest record kind | Artifact |
 | --- | --- |
 | GO checkpoint | [record](../../checkpoints/DAILY-M3-04/go-001.md) |
+| CK review | [record](../../feedback/DAILY-M3-04-ck-001.md) |
