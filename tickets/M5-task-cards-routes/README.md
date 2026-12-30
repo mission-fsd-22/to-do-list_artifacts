@@ -66,3 +66,11 @@ Common shell contract on `/`, `/new`, `/:id`, `/:id/edit`: same sidebar/mobile b
 Bounded candidate discovery inspected `task-list`, `task-client`, `task-editor`, `task-discovery-ui`, `daily`, `task-rich-content`, `local-calendar`, `json-transport`, `app`, `task-repository`, migrations and source DOM/CSS/JS; P01 closure and component boundary record variants. Existing SQL/session authority, Quill validation, discovery calendar, shared shell and quality commands are reused. Security readiness IDs: SR-M5-01 `implement-now` session-owned multi-ID mutations (03A/03C); SR-M5-02 `implement-now` safe inert Delta excerpt/full read-only content (02/03B); SR-M5-03 `preserve-seam` 401/session reset and no production browser storage (02/03B/03C); SR-M5-04 `preserve-seam` existing same-origin/cookie boundary and M7 TLS decision (03A/03B); SR-M5-05 `implement-now` confirmation before deletion and failure without false success (03B/03C). Scoped lens: OWASP ASVS 5.0.0 authorization/input/output and browser topics, OWASP Top 10 2025 access/injection, NIST CSF 2.0 Protect and SP 800-53 AC/SC/SI. D-04 TLS/LAN is deferred to M7, not a blocker for M5 localhost routes.
 
 Methods probe: 02 UI state is ephemeral and reset with discovery/session; 03A server ownership and changed/skipped responses address stale mixed selections; 03B history and dirty draft are one route transition owner; 03C confirms before mutation and refreshes after success; 04 validates the composed path. No new provider, event bus, generic state store, seed migration or speculative fallback. Hard stop if a ticket requires changed query projection, task schema, session authority, or route semantics beyond D-11/12/13. M7 consumes the reviewed M5 gate; M6 remains undefined.
+
+## Date presentation follow-up
+
+| Ticket | Owner and outcome | State | Dependency |
+| --- | --- | --- | --- |
+| [DAILY-M5-02-01](DAILY-M5-02-01.md) | task-list date formatting and alignment, focused visual regression | awaiting_review (GO-001) | approved 02 |
+
+User-requested follow-up after CK-002. The parent remains approved with its original frozen contract. The follow-up owns the date presentation repair and live visual proof. Downstream card consumers retain their existing contracts.
