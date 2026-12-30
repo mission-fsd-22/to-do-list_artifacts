@@ -1,0 +1,14 @@
+
+> test
+> playwright test --project=chromium --grep Settings
+
+
+Running 3 tests using 1 worker
+
+(node:13660) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › tests\ui-live.spec.js:173:3 › Settings profile, theme, source comparison and delete all desktop (7.4s)
+  ok 2 [chromium] › tests\ui-live.spec.js:173:3 › Settings profile, theme, source comparison and delete all mobile (7.4s)
+  ok 3 [chromium] › tests\ui-live.spec.js:297:1 › Settings cancel, database failures, account isolation and logout use live sessions (7.9s)
+
+  3 passed (35.6s)
