@@ -1,6 +1,6 @@
 # DAILY-M4-1-02 — jenis hasil Settings dan role danger bersama
 
-- State: `approved` after [CK-001 PASS](../../../to-do-list_artifacts/feedback/DAILY-M4-1-02/ck-001.md) on code commit `703343e3e552ed944153b86adeb163430e388c3b`; batch 2; M4.1-P02, audit C-08/C-03. Otoritas: [set](README.md), [milestone](../../contexts/implementation/milestones/M4.1-code-centralization.md), [audit ulang](../../evidence/DAILY-M4-1-audit/audit-redo-001.md), D-02/08/10, M4 closeout dan `AGENTS.md`.
+- State: `approved` after [CK-001 PASS](../../feedback/DAILY-M4-1-02/ck-001.md) on code commit `703343e3e552ed944153b86adeb163430e388c3b`; batch 2; M4.1-P02, audit C-08/C-03. Otoritas: [set](README.md), [milestone](../../contexts/implementation/milestones/M4.1-code-centralization.md), [audit ulang](../../evidence/DAILY-M4-1-audit/audit-redo-001.md), D-02/08/10, M4 closeout dan `AGENTS.md`.
 - Dependensi: M4 closeout dan API profil/tema/Delete All yang sudah aktif. P01 paralel aman; P03 menerima H-02/H-03 sesudah CK. Aktivasi: `active-in-this-ticket`. Reuse: RD-03/04 `extract-shared`, RD-05 `keep-local`, RD-06 `reuse-existing`. Legacy: `forbidden`. SQL: `not-applicable`; API/DB fixture regresi disposable, tanpa query/migrasi baru. Empty: profil akun baru/theme light dan nol tugas, Settings tetap bisa dipakai; Delete All nol tugas tetap sukses idempoten.
 
 ## Outcome dan scope

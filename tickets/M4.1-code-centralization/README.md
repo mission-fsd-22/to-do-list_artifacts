@@ -1,6 +1,6 @@
 # DAILY-TS-M4-1 — sentralisasi terarah M4.1
 
-- Status: `ready`, revisi v1; milestone [M4.1](../../contexts/implementation/milestones/M4.1-code-centralization.md), kode dasar `411fa099eef129d9b40b977c81850f062d8c60cb`. Parent [M4 closeout](../../checkpoints/DAILY-M4/close-001.md). [Audit ulang efektif](../../evidence/DAILY-M4-1-audit/audit-redo-001.md) dan [output discovery](../../evidence/DAILY-M4-1-audit/discovery-redo-001.json) adalah ledger kandidat; audit awal tetap historis.
+- Status: `achieved` setelah [M4.1 closeout](../../checkpoints/DAILY-M4-1/close-001.md); ketiga ticket `approved` dengan CK-001 `PASS` pada code commit terintegrasi `703343e3e552ed944153b86adeb163430e388c3b`; revisi v1. Milestone [M4.1](../../contexts/implementation/milestones/M4.1-code-centralization.md), kode dasar `411fa099eef129d9b40b977c81850f062d8c60cb`. Parent [M4 closeout](../../checkpoints/DAILY-M4/close-001.md). [Audit ulang efektif](../../evidence/DAILY-M4-1-audit/audit-redo-001.md) dan [output discovery](../../evidence/DAILY-M4-1-audit/discovery-redo-001.json) adalah ledger kandidat; audit awal tetap historis.
 - Otoritas: [Project v4](../../contexts/project/project-v4.md), [Stack v4](../../contexts/stack/stack-v4.md), [Implementation Context](../../contexts/implementation/index.md), D-01/02/06/08/10, `AGENTS.md`. Pengguna mengonfirmasi skema/ERD dan rancangan query C-01 tanpa perubahan struktur pada percakapan audit ulang. Perubahan material harus ditampilkan dan dikonfirmasi kembali sebelum ticket/kode terkait berubah. Baseline UI `requirements/UI/daily-workspace-quill-v12.html` SHA-256 `FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4`.
 - Kualitas: D-10 dan konfigurasi yang ada memiliki `npm run lint`, `npm run format:check`, `npm test` (Chromium), `npm run test:db`. Tidak ada setup alat baru. Log gate menyebut commit kode, command, exit code, fixture, dan path bukti.
 
@@ -8,7 +8,7 @@
 
 | Ticket | Outcome pemilik | State | Dependensi | Batch |
 | --- | --- | --- | --- | --- |
-| [DAILY-M4-1-01](DAILY-M4-1-01.md) | Mapper profil row dan transaksi internal repository akun, C-01/C-02 | awaiting_review | M4 closeout; konfirmasi skema/ERD/query | 1 |
+| [DAILY-M4-1-01](DAILY-M4-1-01.md) | Mapper profil row dan transaksi internal repository akun, C-01/C-02 | approved (CK-001 PASS) | M4 closeout; konfirmasi skema/ERD/query | 1 |
 | [DAILY-M4-1-02](DAILY-M4-1-02.md) | Kontrak jenis hasil Settings dan token danger, C-08/C-03 | approved (CK-001 PASS) | M4 closeout; API M4 stabil | 2 |
 | [DAILY-M4-1-03](DAILY-M4-1-03.md) | Gate integrasi dan audit owner akhir | approved (CK-001 PASS) | 01 dan 02 CK PASS | 3 |
 
