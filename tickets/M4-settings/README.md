@@ -11,7 +11,7 @@
 | --- | --- | --- | --- | --- |
 | [DAILY-M4-01](DAILY-M4-01.md) | Persistensi profil/tema dan Delete All akun sesi; batas skema, query, API, otorisasi dan migrasi | approved | predecessor M1/M2/M2.1; persetujuan D-08 + data | 1 |
 | [DAILY-M4-02](DAILY-M4-02.md) | Settings, navigasi, tema dan dialog Delete All memakai API 01; batas visual/interaksi | approved | 01; preservasi M3/M3.1 | 2 |
-| [DAILY-M4-03](DAILY-M4-03.md) | Gate integrasi Settings pada commit akhir; bukti lintas owner tanpa mengambil implementasi 01/02 | planned | 02 dan output 01 | 3 |
+| [DAILY-M4-03](DAILY-M4-03.md) | Gate integrasi Settings pada commit akhir; bukti lintas owner tanpa mengambil implementasi 01/02 | awaiting_review after [GO-001](../../checkpoints/DAILY-M4-03/go-001.md) | 02 dan output 01 | 3 |
 
 Graf `predecessor + keputusan pengguna → 01 → 02 → 03 → M5`. Tidak ada kerja paralel aman di dalam set. Ticket 01 menambah biaya migrasi dan uji MySQL/API dua akun; 02 menambah Playwright serta perbandingan desktop/mobile dua tema; 03 menambah gate lint/format/API/DB/Chromium pada commit terintegrasi. Bila 03 menemukan gap, perbaikan kembali ke owner 01/02; 03 tidak mensyaratkan `PASS` dirinya sendiri.
 
