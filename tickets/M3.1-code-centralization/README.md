@@ -9,7 +9,7 @@
 
 | Ticket | Outcome pemilik | State | Dependensi | Batch |
 | --- | --- | --- | --- | --- |
-| [DAILY-M3-1-01](DAILY-M3-1-01.md) | Satu kalender browser untuk editor dan discovery | awaiting_review | M3 closeout; gate skema/ERD/query | 1 |
+| [DAILY-M3-1-01](DAILY-M3-1-01.md) | Satu kalender browser untuk editor dan discovery | approved | M3 closeout; gate skema/ERD/query | 1 |
 | [DAILY-M3-1-02](DAILY-M3-1-02.md) | Satu descriptor field discovery server | ready | M3 closeout; gate skema/ERD/query | 2 |
 | [DAILY-M3-1-03](DAILY-M3-1-03.md) | Audit ulang dan keputusan integrasi | planned | 01 dan 02 CK PASS pada commit terintegrasi | 3 |
 

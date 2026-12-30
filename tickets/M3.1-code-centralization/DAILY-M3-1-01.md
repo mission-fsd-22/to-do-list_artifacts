@@ -1,6 +1,6 @@
 # DAILY-M3-1-01 — kalender lokal bersama di browser
 
-- State: awaiting_review; batch 1; milestone M3.1-P01 / audit C-01. GO: [checkpoint](../../checkpoints/DAILY-M3-1-01/go-001.md). Otoritas: [set](README.md), [M3.1](../../contexts/implementation/milestones/M3.1-code-centralization.md), D-02/07/10, AGENTS.md, M3 closeout.
+- State: approved after [CK-001 PASS](../../feedback/DAILY-M3-1-01-ck-001.md); batch 1; milestone M3.1-P01 / audit C-01. GO: [checkpoint](../../checkpoints/DAILY-M3-1-01/go-001.md). Otoritas: [set](README.md), [M3.1](../../contexts/implementation/milestones/M3.1-code-centralization.md), D-02/07/10, AGENTS.md, M3 closeout.
 - Dependensi: M3 closeout dan persetujuan skema/ERD/query yang dicatat set. Penerus: 03 menerima H-01 dan bukti owner. Aktivasi: `active-in-this-ticket`. Reuse: RD-01 `extract-shared`, RD-03/05 dipertahankan. Legacy: forbidden. SQL: `not-applicable` untuk perubahan SQL; fixture DB bila dipakai `ephemeral-test-setup`. Empty: akun tanpa tugas menampilkan kartu/daftar kosong dan editor create tetap mendapat hari lokal.
 
 ## Outcome, scope dan jalur nyata
