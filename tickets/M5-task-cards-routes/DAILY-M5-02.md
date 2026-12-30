@@ -1,7 +1,7 @@
 # DAILY-M5-02 — compact cards and visible-page selection
 
-- State: `awaiting_review`; batch 1; M5-P02; code repository `https://github.com/mission-fsd-22/to-do-list`, baseline `703343e3e552ed944153b86adeb163430e388c3b`.
-- Workflow status sync: [GO-001](../../checkpoints/DAILY-M5-02/go-001.md) targets code commit `13841063290291ad0b1323576e3466c6ad265d4c`. This metadata update leaves the frozen scope and acceptance criteria unchanged.
+- State: `approved` after [CK-002 PASS](../../feedback/DAILY-M5-02-ck-002.md) on code commit `039e768f69185114e56058e42fcff485e3fbc91d`; batch 1; M5-P02; code repository `https://github.com/mission-fsd-22/to-do-list`, baseline `703343e3e552ed944153b86adeb163430e388c3b`.
+- Workflow status sync: [GO-001](../../checkpoints/DAILY-M5-02/go-001.md) and [CFC-001](../../checkpoints/DAILY-M5-02/cfc-001.md) culminated in [CK-002 PASS](../../feedback/DAILY-M5-02-ck-002.md) at code commit `039e768f69185114e56058e42fcff485e3fbc91d`. This metadata update leaves the frozen scope and acceptance criteria unchanged.
 - Authority: [set](README.md), [M5](../../contexts/implementation/milestones/M5-task-cards-routes.md), D-11, P01 closure, Project v4, Stack v4, source HTML and AGENTS.md. Dependencies: M4.1 closeout/P01. Successors: 03B card navigation; 03C selection actions; 04 gate.
 - Activation: `active-in-this-ticket` for cards/check state. RD-M5-01/03/05/06. Legacy: `forbidden`. SQL: `not-applicable` (existing list read only). Empty: ES-M5-02.
 
