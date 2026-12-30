@@ -23,3 +23,7 @@ M5 consumes H-01 (`src/account-repository.js` profile mapper and account transac
 | Source → owner → acceptance → evidence and deliberate differences | [Ticket-set UI ledger](../../tickets/M4.1-code-centralization/README.md) and [03 GO](../DAILY-M4-1-03/go-001.md) |
 
 This closeout synchronizes ticket, milestone, readiness, and M5 handoff status. It changes no application code, database structure, query, or runtime behavior.
+
+## Downstream routing clarification — Implementation Context v17
+
+The M4.1 result and its reviewed evidence above remain unchanged. The earlier sentence assigning D-04 LAN/TLS, second-device use, backup/restore and final delivery acceptance to M5 described the handoff at closeout time. The active [Implementation Context index](../../contexts/implementation/index.md) now assigns those delivery concerns to M7-P01/P02/P03; M5 owns only the compact task cards, routes and selected-task actions described in its [needs-review draft](../../contexts/implementation/milestones/M5-task-cards-routes.md). This clarification changes no M4.1 `PASS` or application behavior.
