@@ -6,3 +6,4 @@
 | Latest record kind | Artifact |
 | --- | --- |
 | GO checkpoint | [record](../../checkpoints/DAILY-M4-1-02/go-001.md) |
+| CK review | [record](../../feedback/DAILY-M4-1-02/ck-001.md) |
