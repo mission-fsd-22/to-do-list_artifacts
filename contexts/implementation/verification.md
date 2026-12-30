@@ -58,6 +58,7 @@ Jika akses LAN, kebijakan sesi, atau perubahan Stack Context membuat kontrak M1 
 | M3 | `achieved` | [Closeout](../../checkpoints/DAILY-M3/close-001.md): ticket 01–04 approved, CK `PASS`; gate API/DB, Chromium desktop/mobile, regresi M2 dan kualitas pada commit terintegrasi. |
 | M3.1 | `achieved` | [Closeout](../../checkpoints/DAILY-M3-1/close-001.md): ticket 01–03 approved, CK `PASS`; kalender/descriptor bersama dan gate terintegrasi pada commit M3.1. |
 | M4 | `achieved` | [Closeout](../../checkpoints/DAILY-M4/close-001.md): tickets 01–03 approved, CK `PASS`; integrated API/DB, Chromium desktop/mobile, source comparison, account isolation and quality gates. |
+| M4.1 | `planned` | [Audit ulang](../../evidence/DAILY-M4-1-audit/audit-redo-001.md) dan [ticket set](../../tickets/M4.1-code-centralization/README.md) menetapkan owner profil/transaksi akun, hasil Settings, token danger, dan gate integrasi; belum ada klaim implementasi/CK. |
 | M5 | `planned/not-ready` | D-04, trusted second-device, backup/restore and final integrated delivery remain downstream gates. |
 | Aturan hari M3 | `confirmed` untuk acuan perangkat | D-07; batas hari dan matriks query tetap menjadi bukti M3-P01/P02. |
 | Quill M2 | bounded path verified | M2-05 GO-002/CK-001 membuktikan validasi Delta, pemuatan lokal dan kegagalan aset pada scope M2; D-09 tetap perlu penilaian ulang untuk rilis/perangkat kedua. |
