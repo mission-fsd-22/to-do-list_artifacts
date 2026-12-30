@@ -1,0 +1,46 @@
+{
+  "audit": "DAILY-M4-1",
+  "codeCommit": "411fa099eef129d9b40b977c81850f062d8c60cb",
+  "baselineCommit": "9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f",
+  "method": {
+    "script": "../DAILY-M3-1-audit/discover.mjs",
+    "node": "v24.19.0",
+    "espree": "11.2.0",
+    "scope": "src"
+  },
+  "inventory": {
+    "productionUnits": 29,
+    "javascript": 21,
+    "css": 4,
+    "html": 1,
+    "sql": 3,
+    "changedSinceM3_1": [
+      "src/account-contract.js",
+      "src/account-repository.js",
+      "src/app.js",
+      "src/migrate.js",
+      "src/migrations/003_account_theme.sql",
+      "src/task-repository.js",
+      "src/ui/account-client.js",
+      "src/ui/daily.css",
+      "src/ui/daily.js",
+      "src/ui/task-client.js",
+      "src/ui/task-editor.css"
+    ]
+  },
+  "machineSignals": {
+    "fourLineCloneWindows": 8,
+    "repeatedCssColors": 2,
+    "productionBrowserStorageMatches": 0,
+    "duplicateSettingsShells": 0,
+    "legacyFallbacksFound": 0
+  },
+  "manualDisposition": {
+    "extractShared": ["C-01", "C-02", "C-03"],
+    "keepLocal": ["C-04", "C-05", "C-06"],
+    "reuseExisting": ["C-07"]
+  },
+  "schemaChange": false,
+  "querySemanticsChange": false,
+  "sourceHash": "FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4"
+}
