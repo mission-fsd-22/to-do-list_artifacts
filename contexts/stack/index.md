@@ -1,6 +1,6 @@
 # Stack Context
 
-Current revision: v4 · Format: `create-stack-context@v5` · Status: `ready` · Source-code commit: `7e511fc6b3c062bcab434b1cd126508446bb634d`
+Current revision: v4 · Format: `create-stack-context@v5` · Status: `ready` · Source-code commit: `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f`
 
 - [Stack Context](stack-v4.md)
 - [Supporting review record](supporting-stack-v4.md)
@@ -17,5 +17,6 @@ Current revision: v4 · Format: `create-stack-context@v5` · Status: `ready` · 
 - [Deferred decisions and Implementation Context handoff](stack-v4.md#deferred-decisions-and-implementation-handoff)
 - [Metode audit sentralisasi](stack-v4.md#metode-audit-sentralisasi-kode-pasca-milestone)
 - [Source-to-case coverage and evidence](supporting-stack-v4.md#source-to-case-coverage-ledger)
+- [M3.1 execution reconciliation](supporting-stack-v4.md#m31-execution-reconciliation)
 
 Earlier revisions: [revision history](history.md).

@@ -2,6 +2,10 @@
 
 Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit rekonsiliasi M2.1: `7e511fc6b3c062bcab434b1cd126508446bb634d`. Bagian M1 dan perencanaan sesudah M1 di bawah mempertahankan dasar historis `3808dcbed881e5029e764fca60479b4723c9b9dd`.
 
+## Keadaan setelah M3.1
+
+`observed`: [closeout M3.1](../../checkpoints/DAILY-M3-1/close-001.md) pada commit `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f` menempatkan hari/batas tengah malam perangkat di `src/ui/local-calendar.js`, dipakai editor dan discovery. Descriptor field discovery di `src/task-discovery-fields.js` dipakai validator dan repository server. Skema, semantik query, API, dan hasil UI M1–M3 tetap; M4 mempertahankan owner tersebut pada jalur yang tersentuh Settings/tema/Delete All, M5 memeriksanya bersama seluruh produk. D-08 dan D-04 tetap terbuka.
+
 ## Keadaan setelah M2.1
 
 `observed`: [closeout M2.1](../../checkpoints/DAILY-M2-1/close-001.md) dan kode pada commit rekonsiliasi menunjukkan M1 akun/sesi/shell serta M2 tugas telah berjalan pada localhost. Transport JSON browser dimiliki `src/ui/json-transport.js` dan dipakai klien akun/tugas; kontrak rincian Delta browser dimiliki `src/ui/task-rich-content.js` dan dipakai editor/daftar; ekspresi transisi `completed_at` memiliki satu owner di `src/task-repository.js`; scrim memiliki satu token di `src/ui/daily.css` yang dipakai drawer/editor/dialog hapus. M2.1 tidak menambah skema, route atau kemampuan M3/M4. Pemilik modul akun, tugas, shell dan kebijakan error lokal tetap pada batasnya.

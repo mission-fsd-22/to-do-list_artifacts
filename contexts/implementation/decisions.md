@@ -2,6 +2,10 @@
 
 Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit rekonsiliasi M2.1: `7e511fc6b3c062bcab434b1cd126508446bb634d`. Keputusan D-01–D-10 di bawah mempertahankan asal dan status masing-masing; rujukan commit M1/M2 di dalamnya adalah bukti historis.
 
+## Handoff keputusan setelah M3.1
+
+[Closeout M3.1](../../checkpoints/DAILY-M3-1/close-001.md) pada commit `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f` membuktikan satu owner kalender lokal perangkat pada editor/discovery dan satu owner descriptor discovery server pada validator/repository. D-07 tetap berlaku tanpa perubahan aturan hari atau struktur/query; M4/M5 mempertahankan owner tersebut jika jalurnya tersentuh. D-08 untuk M4 dan D-04 untuk M5 masih terbuka.
+
 ## Handoff keputusan setelah M2.1
 
 [Closeout M2.1](../../checkpoints/DAILY-M2-1/close-001.md) menyelesaikan owner transport JSON browser (D-01/D-10), rincian Delta browser (D-06/D-09), ekspresi transisi `completed_at` repository (D-06), dan token scrim UI (D-02). Tidak ada keputusan produk, stack, skema atau query baru dari closeout itu. M3 dan M4 merekonsiliasi owner tersebut pada ticket yang mengonsumsinya. Sesudah closeout, pengguna menetapkan tanggal lokal setiap perangkat untuk M3 dan menyetujui skema/ERD M3 tanpa perubahan struktur; D-07 diperbarui di bawah. D-08 (`proposed` untuk persistensi tema M4) dan D-04 (`deferred` untuk M5) tetap terbuka.

@@ -2,16 +2,16 @@
 
 - ID: `DAILY-IC`; revisi: `v4`; format: `implementation-context-creation@v1`; status: `ready` untuk peta implementasi lanjutan.
 - Klasifikasi sekarang: `hybrid` — akun/sesi, MySQL, shell M1, siklus tugas M2 dan discovery M3 adalah batas nyata localhost; Settings dan jaringan perangkat kedua belum selesai.
-- Kesiapan ticket: M2, M2.1, M3 dan M3.1 `achieved`; [closeout M3](../../checkpoints/DAILY-M3/close-001.md) mencatat gate terintegrasi. M4–M5 tetap mengikuti keputusan dan dependency masing-masing. Lihat [readiness dan bukti](verification.md).
-- Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit rekonsiliasi setelah M2.1: `7e511fc6b3c062bcab434b1cd126508446bb634d` (worktree kode bersih). Audit awal M2.1 terikat `1ce6543e850039f25a804cb5d5e99bf90859b2ad`. Dasar produk/stack: [Project v4](../project/project-v4.md), [rekam Project](../project/supporting-project-v4.md), [Stack v4](../stack/stack-v4.md), [rekam Stack](../stack/supporting-stack-v4.md). Baseline historis Implementation Context v2 terikat commit `3808dcbed881e5029e764fca60479b4723c9b9dd`; SHA-256 prototipe `FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4`.
+- Kesiapan ticket: M2, M2.1, M3 dan M3.1 `achieved`; [closeout M3.1](../../checkpoints/DAILY-M3-1/close-001.md) mencatat gate terintegrasi terbaru. M4–M5 tetap mengikuti keputusan dan dependensi masing-masing. Lihat [readiness dan bukti](verification.md).
+- Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit rekonsiliasi setelah M3.1: `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f` (worktree kode bersih). Audit awal M2.1 terikat `1ce6543e850039f25a804cb5d5e99bf90859b2ad`. Dasar produk/stack: [Project v4](../project/project-v4.md), [rekam Project](../project/supporting-project-v4.md), [Stack v4](../stack/stack-v4.md), [rekam Stack](../stack/supporting-stack-v4.md). Baseline historis Implementation Context v2 terikat commit `3808dcbed881e5029e764fca60479b4723c9b9dd`; SHA-256 prototipe `FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4`.
 
 ## Read first
 
-Untuk audit/refactor M2.1, baca [M2.1](milestones/M2.1-code-centralization.md), handoff [M2](milestones/M2-task-lifecycle.md), [metode Stack v4](../stack/stack-v4.md#metode-audit-sentralisasi-kode-pasca-milestone), [keputusan](decisions.md) D-01/D-02/D-06/D-09/D-10, dan [verifikasi](verification.md). Untuk milestone lain, buka baris registry dan dependensi langsungnya saja.
+Untuk pekerjaan berikutnya, baca [M4](milestones/M4-settings.md) atau [M5](milestones/M5-delivery.md), [closeout M3.1](../../checkpoints/DAILY-M3-1/close-001.md) untuk owner yang dikonsumsi, [keputusan](decisions.md) D-04/D-07/D-08, dan [verifikasi](verification.md). Audit M2.1/M3.1 sudah selesai; buka artefak historisnya hanya untuk jejak owner atau regresi terkait.
 
 ## Eksekusi saat ini
 
-M1 selesai untuk localhost; gate RC-05 lintas perangkat pada checkpoint M1 tetap `BLOCKED` dan ditunda oleh keputusan penutupan, bukan terbukti. M2 selesai pada [closeout](../../checkpoints/DAILY-M2/close-001.md), M2.1 pada [closeout](../../checkpoints/DAILY-M2-1/close-001.md), dan M3 pada [closeout](../../checkpoints/DAILY-M3/close-001.md). M4-P01 menunggu D-08 dan gerbang skema/ERD untuk pekerjaan datanya; M5-P01 menunggu D-04. M3.1 selesai pada [closeout](../../checkpoints/DAILY-M3-1/close-001.md); status M3 tetap terpisah.
+M1 selesai untuk localhost; gate RC-05 lintas perangkat pada checkpoint M1 tetap `BLOCKED` dan ditunda oleh keputusan penutupan, bukan terbukti. M2, M2.1, M3, dan M3.1 selesai pada closeout masing-masing; [M3.1](../../checkpoints/DAILY-M3-1/close-001.md) adalah commit terintegrasi terbaru. M4-P01 menunggu D-08 dan gerbang skema/ERD untuk pekerjaan datanya; M5-P01 menunggu D-04.
 
 ## Registry milestone
 
@@ -22,10 +22,10 @@ M1 selesai untuk localhost; gate RC-05 lintas perangkat pada checkpoint M1 tetap
 | M2.1 — sentralisasi terarah | achieved | [M2.1](milestones/M2.1-code-centralization.md) · [closeout](../../checkpoints/DAILY-M2-1/close-001.md) | M2 closeout | Rekonsiliasi seam ketika dikonsumsi downstream |
 | M3 — penemuan tugas | achieved | [M3](milestones/M3-task-discovery.md) · [closeout](../../checkpoints/DAILY-M3/close-001.md) | M2, M2.1 seam yang dikonsumsi | Handoff discovery untuk M5; parent M3.1 |
 | M3.1 — sentralisasi terarah | achieved | [M3.1](milestones/M3.1-code-centralization.md) · [closeout](../../checkpoints/DAILY-M3-1/close-001.md) · [audit](../../evidence/DAILY-M3-1-audit/audit-report.md) · [audit CK](../../evidence/DAILY-M3-1-audit/ck-process-review.md) | M3 closeout | Handoff owner kalender dan descriptor untuk M4/M5 bila dikonsumsi |
-| M4 — Settings | planned; D-08 dan gate data terbuka | [M4](milestones/M4-settings.md) | M1, M2, M2.1 seam yang dikonsumsi | Setelah kontrak tugas dan keputusan tema; paralel dengan M3 |
-| M5 — penerimaan dan perangkat kedua | planned; D-04 blocked | [M5](milestones/M5-delivery.md) | M1, M2, M2.1 seam yang dikonsumsi, M3, M4 | Operasi LAN dan gate produk akhir |
+| M4 — Settings | planned; D-08 dan gate data terbuka | [M4](milestones/M4-settings.md) | M1, M2, M2.1; preservasi M3/M3.1 bila UI/data tugas dikonsumsi | Keputusan tema dan persetujuan skema/ERD/query sebelum ticket data final |
+| M5 — penerimaan dan perangkat kedua | planned; D-04 blocked | [M5](milestones/M5-delivery.md) | M1, M2, M2.1, M3, M3.1, M4 | Operasi LAN dan gate produk akhir |
 
-Graf produk: `M1 → M2 → {M3, M4} → M5`; `M1 → M5` untuk handoff jaringan D-04. Child maintenance `M2 → M2.1` sudah achieved dan menyediakan owner yang dikonsumsi M3/M4/M5; ia tidak retroaktif mengubah ticket M2. M3.1 adalah maintenance child M3 yang sudah achieved; owner kalender dan descriptor dipertahankan pada handoff. M3 sudah achieved dengan D-07 dan bukti gate terintegrasi; D-08/D-04 tetap terbuka. Paket dan edge rinci ada pada tiap dokumen milestone; tidak ada fixture produksi yang menunggu migrasi. Fixture visual M2-P03 diganti M2-P04, sedangkan fixture visual M1-P02 sudah diganti M1-P04.
+Graf keadaan sekarang: `M1 → M2 → M2.1 → M3 → M3.1` sudah achieved; `M4 → M5` tersisa, dengan M5 juga mengonsumsi seluruh hasil terdahulu dan handoff jaringan M1/D-04. M4 mempertahankan owner M2.1/M3.1 pada jalur yang disentuh; M5 memeriksa enam owner tersebut pada integrasi. Maintenance child tidak retroaktif mengubah ticket parent. D-07 sudah confirmed; D-08/D-04 tetap terbuka. Paket dan edge rinci ada pada tiap dokumen milestone; tidak ada fixture produksi yang menunggu migrasi. Fixture visual M2-P03 diganti M2-P04, sedangkan fixture visual M1-P02 sudah diganti M1-P04.
 
 ## Registry keputusan
 
