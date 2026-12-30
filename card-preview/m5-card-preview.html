@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily — M5 card layout preview</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font: 14px system-ui, sans-serif;
+        background: #f6f5f0;
+        color: #30332e;
+        --bg: #f6f5f0;
+        --side: #edece6;
+        --surface: #fcfbf8;
+        --line: #dadcd4;
+        --text: #30332e;
+        --muted: #6c7067;
+        --accent: #496b59;
+      }
+      body.dark {
+        --bg: #262824;
+        --side: #20221f;
+        --surface: #30332e;
+        --line: #454941;
+        --text: #e8e8df;
+        --muted: #aeb3a8;
+        --accent: #71977e;
+      }
+      body { background: var(--bg); color: var(--text); }
+      .mobile-bar {
+        height: 56px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 0 14px;
+        background: var(--side);
+        border-bottom: 1px solid var(--line);
+      }
+      .mobile-bar strong { font-size: 19px; }
+      .menu { font-size: 22px; line-height: 1; }
+      main { padding: 22px 14px 26px; max-width: 620px; margin: auto; }
+      .eyebrow { color: var(--muted); font-size: 12px; }
+      h1 { margin: 5px 0 3px; font-size: 29px; line-height: 1.15; }
+      .subtitle { color: var(--muted); font-size: 13px; }
+      .actions { display: flex; gap: 9px; margin: 19px 0 22px; }
+      .actions span { display: inline-flex; align-items: center; justify-content: center; height: 38px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); }
+      .actions .search { flex: 1; justify-content: flex-start; padding: 0 12px; color: var(--muted); }
+      .actions .icon { width: 40px; font-size: 17px; }
+      .actions .new { padding: 0 12px; background: var(--accent); color: white; border-color: var(--accent); white-space: nowrap; }
+      .section-title { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 11px; }
+      .section-title strong { font-size: 15px; }
+      .section-title small { color: var(--muted); }
+      .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .card {
+        height: 244px;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        padding: 12px;
+        border-radius: 16px;
+        box-shadow: 0 5px 16px #171d1810;
+        overflow: hidden;
+      }
+      .card.low { background: #dceec8; color: #29362a; }
+      .card.medium { background: #f4e7ae; color: #363126; }
+      .card.high { background: #f5c9c5; color: #332a2b; }
+      .dark .card.low { background: #354b3b; color: #e5f1e3; }
+      .dark .card.medium { background: #4a4535; color: #f3edda; }
+      .dark .card.high { background: #513b3b; color: #f4e8e5; }
+      .card-top { display: flex; justify-content: space-between; align-items: center; gap: 4px; }
+      .select { width: 16px; height: 16px; margin: 0; accent-color: var(--accent); }
+      .priority { padding: 4px 7px; border-radius: 6px; background: #ffffff75; font-size: 10px; font-weight: 750; letter-spacing: .04em; }
+      .dark .priority { background: #00000038; }
+      h2 { font-size: 16px; line-height: 1.22; margin: 11px 0 9px; font-weight: 700; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; min-height: 39px; }
+      .done h2 { text-decoration: line-through; opacity: .7; }
+      .labels { min-height: 25px; display: flex; align-items: flex-start; gap: 4px; white-space: nowrap; }
+      .label { border: 1px solid currentColor; border-radius: 5px; padding: 3px 5px; font-size: 10px; font-weight: 650; line-height: 1.1; }
+      .label.overdue { background: #9f3535; border-color: #9f3535; color: white; }
+      .dark .label.overdue { background: #ef9999; border-color: #ef9999; color: #2c1d1d; }
+      .dates { margin-top: 10px; display: grid; gap: 7px; }
+      .date { display: grid; grid-template-columns: 42px minmax(0,1fr); align-items: baseline; gap: 3px; font-size: 11px; }
+      .date dt { opacity: .73; }
+      .date dd { margin: 0; text-align: right; font-weight: 650; white-space: nowrap; }
+      .modified { margin-top: auto; padding-top: 9px; border-top: 1px solid currentColor; border-color: color-mix(in srgb, currentColor 20%, transparent); font-size: 10px; display: flex; justify-content: space-between; gap: 4px; opacity: .77; }
+      .modified time { white-space: nowrap; }
+      @media (max-width: 350px) { .grid { grid-template-columns: 1fr; } .card { height: 220px; } }
+    </style>
+  </head>
+  <body>
+    <div class="mobile-bar"><span class="menu" aria-hidden="true">☰</span><strong>◈ Daily</strong></div>
+    <main>
+      <div class="eyebrow">Wednesday, December 30, 2026</div>
+      <h1>My Tasks</h1>
+      <div class="subtitle">A little progress every day.</div>
+      <div class="actions" aria-hidden="true"><span class="search">Search tasks…</span><span class="icon">☷</span><span class="new">＋ New</span></div>
+      <div class="section-title"><strong>Tasks</strong><small>6 tasks</small></div>
+      <div class="grid">
+        <article class="card high">
+          <div class="card-top"><input class="select" type="checkbox" aria-label="Select Prepare presentation" /><span class="priority">HIGH</span></div>
+          <h2>Prepare presentation</h2>
+          <div class="labels"><span class="label overdue">Overdue</span><span class="label">To Do</span></div>
+          <dl class="dates"><div class="date"><dt>Start</dt><dd>28 Dec 2026</dd></div><div class="date"><dt>Due</dt><dd>29 Dec 2026</dd></div></dl>
+          <div class="modified"><span>Modified</span><time>30 Dec 2026</time></div>
+        </article>
+        <article class="card medium">
+          <div class="card-top"><input class="select" type="checkbox" aria-label="Select Grocery list" /><span class="priority">MEDIUM</span></div>
+          <h2>Grocery list for the weekend</h2>
+          <div class="labels"><span class="label">To Do</span></div>
+          <dl class="dates"><div class="date"><dt>Start</dt><dd>30 Dec 2026</dd></div><div class="date"><dt>Due</dt><dd>02 Jan 2027</dd></div></dl>
+          <div class="modified"><span>Modified</span><time>30 Dec 2026</time></div>
+        </article>
+        <article class="card low done">
+          <div class="card-top"><input class="select" type="checkbox" aria-label="Select Read chapter four" /><span class="priority">LOW</span></div>
+          <h2>Read chapter four</h2>
+          <div class="labels"><span class="label">Done</span></div>
+          <dl class="dates"><div class="date"><dt>Start</dt><dd>27 Dec 2026</dd></div><div class="date"><dt>Due</dt><dd>29 Dec 2026</dd></div></dl>
+          <div class="modified"><span>Modified</span><time>30 Dec 2026</time></div>
+        </article>
+        <article class="card high">
+          <div class="card-top"><input class="select" type="checkbox" aria-label="Select Send project notes" /><span class="priority">HIGH</span></div>
+          <h2>Send project notes</h2>
+          <div class="labels"><span class="label">To Do</span></div>
+          <dl class="dates"><div class="date"><dt>Start</dt><dd>30 Dec 2026</dd></div><div class="date"><dt>Due</dt><dd>30 Dec 2026</dd></div></dl>
+          <div class="modified"><span>Modified</span><time>29 Dec 2026</time></div>
+        </article>
+        <article class="card medium">
+          <div class="card-top"><input class="select" type="checkbox" aria-label="Select Plan spring trip" /><span class="priority">MEDIUM</span></div>
+          <h2>Plan spring trip</h2>
+          <div class="labels"><span class="label">To Do</span></div>
+          <dl class="dates"><div class="date"><dt>Start</dt><dd>—</dd></div><div class="date"><dt>Due</dt><dd>—</dd></div></dl>
+          <div class="modified"><span>Modified</span><time>28 Dec 2026</time></div>
+        </article>
+        <article class="card low">
+          <div class="card-top"><input class="select" type="checkbox" aria-label="Select Organize files" /><span class="priority">LOW</span></div>
+          <h2>Organize files</h2>
+          <div class="labels"><span class="label">To Do</span></div>
+          <dl class="dates"><div class="date"><dt>Start</dt><dd>02 Jan 2027</dd></div><div class="date"><dt>Due</dt><dd>—</dd></div></dl>
+          <div class="modified"><span>Modified</span><time>27 Dec 2026</time></div>
+        </article>
+      </div>
+    </main>
+  </body>
+</html>
