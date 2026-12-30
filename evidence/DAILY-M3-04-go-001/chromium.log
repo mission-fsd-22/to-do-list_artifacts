@@ -1,0 +1,70 @@
+
+> test
+> playwright test --project=chromium
+
+
+Running 32 tests using 4 workers
+
+(node:3692) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:15364) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:31972) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:12960) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chromium] › tests\health.spec.js:4:1 › Chromium sees unavailable health when MySQL is unreachable (6.1s)
+  ok  4 [chromium] › tests\ui.spec.js:59:1 › shell changes at the 700px breakpoint (4.3s)
+  ok  3 [chromium] › tests\task-editor.spec.js:91:3 › create and edit dialog desktop (12.2s)
+  ok  5 [chromium] › tests\ui.spec.js:94:3 › shared overlay scrim desktop (8.7s)
+  ok  6 [chromium] › tests\task-editor.spec.js:91:3 › create and edit dialog mobile (7.3s)
+  ok  7 [chromium] › tests\ui.spec.js:94:3 › shared overlay scrim mobile (7.9s)
+  ok  8 [chromium] › tests\task-editor.spec.js:177:1 › Delta formats and malicious content stay bounded (2.4s)
+  ok 10 [chromium] › tests\task-editor.spec.js:236:1 › checklist and divider produce accepted Delta (2.4s)
+  ok  9 [chromium] › tests\ui.spec.js:236:1 › source list reference at desktop and mobile widths (5.6s)
+  ok 11 [chromium] › tests\task-editor.spec.js:255:1 › save failure preserves draft and blocked asset disables save (3.2s)
+  ok 12 [chromium] › tests\ui.spec.js:299:1 › profile and auth errors render as text (1.8s)
+  x   2 [chromium] › tests\ui-live.spec.js:169:1 › discovery cards, criteria, paging and account reset use the live API (6ms)
+  -  15 [chromium] › tests\ui-live.spec.js:450:1 › discovery rejects failed and stale responses without replacing current results
+  -  16 [chromium] › tests\ui-live.spec.js:517:1 › registration, login, reload, two accounts and sign-out use MySQL
+  -  17 [chromium] › tests\ui-live.spec.js:577:3 › desktop live auth and empty shell
+  -  18 [chromium] › tests\ui-live.spec.js:577:3 › mobile live auth and empty shell
+  -  19 [chromium] › tests\ui-live.spec.js:636:1 › shared transport keeps account and task failure policy in Chromium
+  -  20 [chromium] › tests\ui-live.spec.js:719:1 › task list, editor, persistence and account isolation in Chromium
+  -  21 [chromium] › tests\ui-live.spec.js:875:1 › task failures preserve draft and server-backed list
+  -  22 [chromium] › tests\ui-live.spec.js:950:1 › hostile task text remains text and session expiry hides task data
+  -  23 [chromium] › tests\ui-live.spec.js:992:1 › duplicate, invalid and expired sessions, and database outage stay signed out
+  ok 13 [chromium] › tests\task-editor.spec.js:282:5 › shared rich content quill.js failure and retry desktop (2.7s)
+  ok 24 [chromium] › tests\task-editor.spec.js:282:5 › shared rich content quill.js failure and retry mobile (1.9s)
+  ok 14 [chromium] › tests\ui.spec.js:317:5 › desktop › source and implementation auth states (5.6s)
+  ok 25 [chromium] › tests\task-editor.spec.js:282:5 › shared rich content quill.snow.css failure and retry desktop (2.7s)
+  ok 26 [chromium] › tests\ui.spec.js:381:5 › desktop › empty shell and responsive navigation (3.1s)
+  ok 27 [chromium] › tests\task-editor.spec.js:282:5 › shared rich content quill.snow.css failure and retry mobile (2.6s)
+  ok 29 [chromium] › tests\task-editor.spec.js:321:1 › list refuses hostile Delta before Quill rendering (976ms)
+  ok 28 [chromium] › tests\ui.spec.js:317:5 › mobile › source and implementation auth states (4.1s)
+  ok 30 [chromium] › tests\task-editor.spec.js:343:3 › source and current task detail desktop (2.9s)
+  ok 31 [chromium] › tests\ui.spec.js:381:5 › mobile › empty shell and responsive navigation (3.2s)
+  ok 32 [chromium] › tests\task-editor.spec.js:343:3 › source and current task detail mobile (2.9s)
+
+
+  1) [chromium] › tests\ui-live.spec.js:169:1 › discovery cards, criteria, paging and account reset use the live API 
+
+    "beforeAll" hook timeout of 30000ms exceeded.
+
+      82 | }
+      83 |
+    > 84 | test.beforeAll(async () => {
+         |      ^
+      85 |   dataDir = await mkdtemp(join(tmpdir(), "daily-m1-04-mysql-"));
+      86 |   const init = spawnSync(
+      87 |     mysqld,
+        at C:\Workspace\to-do-list\tests\ui-live.spec.js:84:6
+
+    Error Context: test-results\ui-live-discovery-cards-cr-45a3c-ount-reset-use-the-live-API-chromium\error-context.md
+
+    Error Context: test-results\ui-live-discovery-cards-cr-45a3c-ount-reset-use-the-live-API-chromium\error-context.md
+
+  1 failed
+    [chromium] › tests\ui-live.spec.js:169:1 › discovery cards, criteria, paging and account reset use the live API 
+  9 did not run
+  22 passed (54.0s)

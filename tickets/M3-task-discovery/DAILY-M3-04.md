@@ -1,6 +1,6 @@
 # DAILY-M3-04 — gate integrasi penemuan tugas M3
 
-- State: `planned`; batch 4; milestone M3-P04; trace DEL-01, SC-02/05/06/11. Code baseline `7e511fc6b3c062bcab434b1cd126508446bb634d` di `https://github.com/mission-fsd-22/to-do-list`.
+- State: `awaiting_review` after [GO-001](../../checkpoints/DAILY-M3-04/go-001.md); batch 4; milestone M3-P04; trace DEL-01, SC-02/05/06/11. Code baseline `7e511fc6b3c062bcab434b1cd126508446bb634d` di `https://github.com/mission-fsd-22/to-do-list`.
 - Authority: [M3 exit](../../contexts/implementation/milestones/M3-task-discovery.md), [verification](../../contexts/implementation/verification.md), [D-01/02/07/10](../../contexts/implementation/decisions.md), [set](README.md), owner tickets [02](DAILY-M3-02.md)/[03](DAILY-M3-03.md), `AGENTS.md` kode.
 - Dependencies: 03 integrated output and 02 API/DB output accepted; 01 calendar contract. Successor: M5 consumes M3 evidence after closeout; M4 can run independently. Activation: `not-applicable` (review gate only). Reuse: RD-M3-01–06 verification, no extraction. Legacy: forbidden. SQL: `ephemeral-test-setup` only; no migration/data production. Empty: zero-task account is required gate case.
 
