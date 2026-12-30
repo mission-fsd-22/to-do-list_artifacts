@@ -1,6 +1,6 @@
 # DAILY-M5-03A — authenticated selected-task mutations
 
-- State: `planned`; batch 1; M5-P03A; code repository `https://github.com/mission-fsd-22/to-do-list`, baseline `703343e3e552ed944153b86adeb163430e388c3b`.
+- State: `awaiting_review` ([GO-001](../../checkpoints/DAILY-M5-03A/go-001.md) at code commit `8494afc6e7d557e93fc79fab9f0f075215c04324`); batch 1; M5-P03A; code repository `https://github.com/mission-fsd-22/to-do-list`, baseline `703343e3e552ed944153b86adeb163430e388c3b`.
 - Authority: [set and confirmed schema/ERD](README.md#existing-schema-erd-and-confirmed-query-boundary), [D-12/13](../../contexts/implementation/decisions.md), M5, Project v4, Stack v4, AGENTS.md. Dependencies: M4.1/P01; parallel-safe with 02. Successor: 03C only activation consumer; 04 gate.
 - Activation: `preparation-only` as user capability; API itself reachable now and immediately consumed by 03C. RD-M5-04/05. Legacy: `forbidden`. SQL: selected runtime statements under confirmed query scope, no intended migration or production data seed. Empty: ES-M5-03A.
 

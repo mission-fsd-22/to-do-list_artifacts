@@ -9,12 +9,12 @@
 | Ticket | Owner and distinct outcome | State | Direct dependency | Batch |
 | --- | --- | --- | --- | --- |
 | [DAILY-M5-02](DAILY-M5-02.md) | `task-list`/discovery: cards and visible-page selection | approved (CK-002 PASS) | P01 closure; M4.1 | 1, parallel-safe with 03A |
-| [DAILY-M5-03A](DAILY-M5-03A.md) | `app`/task repository: bounded selected Delete and Done | planned | P01 closure; D-12/13; M4.1 | 1, parallel-safe with 02 |
+| [DAILY-M5-03A](DAILY-M5-03A.md) | `app`/task repository: bounded selected Delete and Done | awaiting_review (GO-001) | P01 closure; D-12/13; M4.1 | 1, parallel-safe with 02 |
 | [DAILY-M5-03B](DAILY-M5-03B.md) | task routes/form/detail and one confirmation modal | planned | 02 card/selection seam; P01 | 2 |
 | [DAILY-M5-03C](DAILY-M5-03C.md) | activate selected actions and single/bulk deletion | planned | 02, 03A, 03B accepted outputs | 3 |
 | [DAILY-M5-04](DAILY-M5-04.md) | integrated M5 acceptance gate | planned | 02, 03A, 03B, 03C | 4 |
 
-Workflow status sync: 02 is `approved` after [CK-002 PASS](../../feedback/DAILY-M5-02-ck-002.md) at source-code commit `039e768f69185114e56058e42fcff485e3fbc91d`; this changes status metadata only, not the frozen ticket contract. Next GO-eligible in batch 1: 03A after the existing P01/M4.1 decision and interface gates. 03B still requires accepted 02 output. `planned` is not GO authorization or CK approval. 03A is distinct because its authenticated SQL/API authority and two-account proof differ from UI activation; 03B is distinct because routing, editing and the modal have a separate history/focus proof; 03C consumes both to produce visible mutation; 04 owns only integration evidence, not repairs. Additional validation cost: separate 02 Chromium card/state evidence, 03A disposable MySQL/API isolation, 03B Chromium route/form history, 03C combined browser/API action checks, and 04 full current-commit regression.
+Workflow status sync: 02 is `approved` after [CK-002 PASS](../../feedback/DAILY-M5-02-ck-002.md) at source-code commit `039e768f69185114e56058e42fcff485e3fbc91d`; this changes status metadata only, not the frozen ticket contract. 03A is `awaiting_review` after [GO-001](../../checkpoints/DAILY-M5-03A/go-001.md) at code commit `8494afc6e7d557e93fc79fab9f0f075215c04324`, not yet CK approved. 03B still requires accepted 02 output. `planned` is not GO authorization or CK approval. 03A is distinct because its authenticated SQL/API authority and two-account proof differ from UI activation; 03B is distinct because routing, editing and the modal have a separate history/focus proof; 03C consumes both to produce visible mutation; 04 owns only integration evidence, not repairs. Additional validation cost: separate 02 Chromium card/state evidence, 03A disposable MySQL/API isolation, 03B Chromium route/form history, 03C combined browser/API action checks, and 04 full current-commit regression.
 
 ## Entrypoint → endpoint → handoff and activation
 
