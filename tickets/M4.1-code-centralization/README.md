@@ -8,7 +8,7 @@
 
 | Ticket | Outcome pemilik | State | Dependensi | Batch |
 | --- | --- | --- | --- | --- |
-| [DAILY-M4-1-01](DAILY-M4-1-01.md) | Mapper profil row dan transaksi internal repository akun, C-01/C-02 | ready | M4 closeout; konfirmasi skema/ERD/query | 1 |
+| [DAILY-M4-1-01](DAILY-M4-1-01.md) | Mapper profil row dan transaksi internal repository akun, C-01/C-02 | awaiting_review | M4 closeout; konfirmasi skema/ERD/query | 1 |
 | [DAILY-M4-1-02](DAILY-M4-1-02.md) | Kontrak jenis hasil Settings dan token danger, C-08/C-03 | ready | M4 closeout; API M4 stabil | 2 |
 | [DAILY-M4-1-03](DAILY-M4-1-03.md) | Gate integrasi dan audit owner akhir | planned | 01 dan 02 CK PASS | 3 |
 

@@ -1,6 +1,6 @@
 # DAILY-M4-1-01 — profil dan transaksi lokal repository akun
 
-- State: `ready`; batch 1; M4.1-P01, audit C-01/C-02. Otoritas: [set](README.md), [milestone](../../contexts/implementation/milestones/M4.1-code-centralization.md), [audit ulang](../../evidence/DAILY-M4-1-audit/audit-redo-001.md), D-01/08/10, M4 closeout dan `AGENTS.md`.
+- State: `awaiting_review` pada [GO-001](../../checkpoints/DAILY-M4-1-01/go-001.md); batch 1; M4.1-P01, audit C-01/C-02. Otoritas: [set](README.md), [milestone](../../contexts/implementation/milestones/M4.1-code-centralization.md), [audit ulang](../../evidence/DAILY-M4-1-audit/audit-redo-001.md), D-01/08/10, M4 closeout dan `AGENTS.md`.
 - Dependensi: M4 closeout pada kode `411fa099eef129d9b40b977c81850f062d8c60cb` dan konfirmasi pengguna atas skema/ERD/query C-01 tercatat pada audit ulang. Penerus: 03 mengonsumsi H-01 dan bukti owner; 02 mengonsumsi API M4 yang sama tanpa menunggu implementasi 01.
 - Aktivasi: `active-in-this-ticket`. Reuse: RD-01/02 `extract-shared`, RD-05 `keep-local`. Legacy: `forbidden`. SQL: tidak ada `intended-migration`/`production-data`; fixture `ephemeral-test-setup`. Empty: tidak ada sesi valid → GET 401 dan tidak ada profil; akun baru → theme `light` dan profil tersaji; akun hilang saat update tetap gagal dan rollback.
 
