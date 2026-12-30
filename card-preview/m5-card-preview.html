@@ -54,7 +54,7 @@
       .section-title small { color: var(--muted); }
       .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
       .card {
-        height: 244px;
+        height: 276px;
         min-width: 0;
         display: flex;
         flex-direction: column;
@@ -79,13 +79,14 @@
       .label { border: 1px solid currentColor; border-radius: 5px; padding: 3px 5px; font-size: 10px; font-weight: 650; line-height: 1.1; }
       .label.overdue { background: #9f3535; border-color: #9f3535; color: white; }
       .dark .label.overdue { background: #ef9999; border-color: #ef9999; color: #2c1d1d; }
+      .excerpt { margin: 9px 0 0; height: 51px; overflow: hidden; font-size: 12px; line-height: 17px; opacity: .83; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow-wrap: anywhere; }
       .dates { margin-top: 10px; display: grid; gap: 7px; }
       .date { display: grid; grid-template-columns: 42px minmax(0,1fr); align-items: baseline; gap: 3px; font-size: 11px; }
       .date dt { opacity: .73; }
       .date dd { margin: 0; text-align: right; font-weight: 650; white-space: nowrap; }
       .modified { margin-top: auto; padding-top: 9px; border-top: 1px solid currentColor; border-color: color-mix(in srgb, currentColor 20%, transparent); font-size: 10px; display: flex; justify-content: space-between; gap: 4px; opacity: .77; }
       .modified time { white-space: nowrap; }
-      @media (max-width: 350px) { .grid { grid-template-columns: 1fr; } .card { height: 220px; } }
+      @media (max-width: 350px) { .grid { grid-template-columns: 1fr; } .card { height: 276px; } }
     </style>
   </head>
   <body>
@@ -101,6 +102,7 @@
           <div class="card-top"><input class="select" type="checkbox" aria-label="Select Prepare presentation" /><span class="priority">HIGH</span></div>
           <h2>Prepare presentation</h2>
           <div class="labels"><span class="label overdue">Overdue</span><span class="label">To Do</span></div>
+          <p class="excerpt">Finish the opening slides, check the figures, and send the deck to the team for review.</p>
           <dl class="dates"><div class="date"><dt>Start</dt><dd>28 Dec 2026</dd></div><div class="date"><dt>Due</dt><dd>29 Dec 2026</dd></div></dl>
           <div class="modified"><span>Modified</span><time>30 Dec 2026</time></div>
         </article>
@@ -108,6 +110,7 @@
           <div class="card-top"><input class="select" type="checkbox" aria-label="Select Grocery list" /><span class="priority">MEDIUM</span></div>
           <h2>Grocery list for the weekend</h2>
           <div class="labels"><span class="label">To Do</span></div>
+          <p class="excerpt">Bread, fresh vegetables, fruit, and ingredients for dinner.</p>
           <dl class="dates"><div class="date"><dt>Start</dt><dd>30 Dec 2026</dd></div><div class="date"><dt>Due</dt><dd>02 Jan 2027</dd></div></dl>
           <div class="modified"><span>Modified</span><time>30 Dec 2026</time></div>
         </article>
@@ -115,6 +118,7 @@
           <div class="card-top"><input class="select" type="checkbox" aria-label="Select Read chapter four" /><span class="priority">LOW</span></div>
           <h2>Read chapter four</h2>
           <div class="labels"><span class="label">Done</span></div>
+          <p class="excerpt">Read the chapter and note three useful ideas for the next discussion.</p>
           <dl class="dates"><div class="date"><dt>Start</dt><dd>27 Dec 2026</dd></div><div class="date"><dt>Due</dt><dd>29 Dec 2026</dd></div></dl>
           <div class="modified"><span>Modified</span><time>30 Dec 2026</time></div>
         </article>
@@ -122,6 +126,7 @@
           <div class="card-top"><input class="select" type="checkbox" aria-label="Select Send project notes" /><span class="priority">HIGH</span></div>
           <h2>Send project notes</h2>
           <div class="labels"><span class="label">To Do</span></div>
+          <p class="excerpt">Summarize the decisions, open questions, and next steps from the meeting.</p>
           <dl class="dates"><div class="date"><dt>Start</dt><dd>30 Dec 2026</dd></div><div class="date"><dt>Due</dt><dd>30 Dec 2026</dd></div></dl>
           <div class="modified"><span>Modified</span><time>29 Dec 2026</time></div>
         </article>
@@ -129,6 +134,7 @@
           <div class="card-top"><input class="select" type="checkbox" aria-label="Select Plan spring trip" /><span class="priority">MEDIUM</span></div>
           <h2>Plan spring trip</h2>
           <div class="labels"><span class="label">To Do</span></div>
+          <p class="excerpt">Compare travel dates, set a budget, and list places to visit.</p>
           <dl class="dates"><div class="date"><dt>Start</dt><dd>—</dd></div><div class="date"><dt>Due</dt><dd>—</dd></div></dl>
           <div class="modified"><span>Modified</span><time>28 Dec 2026</time></div>
         </article>
@@ -136,6 +142,7 @@
           <div class="card-top"><input class="select" type="checkbox" aria-label="Select Organize files" /><span class="priority">LOW</span></div>
           <h2>Organize files</h2>
           <div class="labels"><span class="label">To Do</span></div>
+          <p class="excerpt">Sort the shared folder and archive documents that are no longer active.</p>
           <dl class="dates"><div class="date"><dt>Start</dt><dd>02 Jan 2027</dd></div><div class="date"><dt>Due</dt><dd>—</dd></div></dl>
           <div class="modified"><span>Modified</span><time>27 Dec 2026</time></div>
         </article>
