@@ -7,4 +7,4 @@ Effective ticket: [ticket](../M5-task-cards-routes/DAILY-M5-02.md)
 | --- | --- |
 | GO checkpoint | [record](../../checkpoints/DAILY-M5-02/go-001.md) |
 | CFC checkpoint | [record](../../checkpoints/DAILY-M5-02/cfc-001.md) |
-| CK review | [record](../../feedback/DAILY-M5-02-ck-001.md) |
+| CK review | [record](../../feedback/DAILY-M5-02-ck-002.md) |
