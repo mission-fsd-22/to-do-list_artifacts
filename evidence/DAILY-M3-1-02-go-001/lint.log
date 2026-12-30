@@ -1,0 +1,9 @@
+code_commit=9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f
+command=npm run lint
+scope=src tests playwright.config.js eslint.config.js
+versions=ESLint 10.17.0
+
+> lint
+> eslint src tests playwright.config.js eslint.config.js
+
+exit_code=0
