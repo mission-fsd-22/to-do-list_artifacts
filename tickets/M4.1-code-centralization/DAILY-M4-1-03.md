@@ -1,6 +1,6 @@
 # DAILY-M4-1-03 — gate integrasi sentralisasi M4.1
 
-- State: `awaiting_review` pada [GO-001](../../checkpoints/DAILY-M4-1-03/go-001.md); batch 3; M4.1-P03. Otoritas: [set](README.md), [milestone](../../contexts/implementation/milestones/M4.1-code-centralization.md), audit ulang C-01/02/03/08, D-01/02/08/10, `AGENTS.md` dan M4 closeout.
+- State: `approved` setelah [CK-001 PASS](../../../to-do-list_artifacts/feedback/DAILY-M4-1-03/ck-001.md) pada code commit `703343e3e552ed944153b86adeb163430e388c3b`; batch 3; M4.1-P03. Otoritas: [set](README.md), [milestone](../../contexts/implementation/milestones/M4.1-code-centralization.md), audit ulang C-01/02/03/08, D-01/02/08/10, `AGENTS.md` dan M4 closeout.
 - Dependensi: 01 dan 02 CK `PASS` pada commit terintegrasi yang diinventarisasi. Penerus: closeout M4.1 dan handoff owner final ke M5. Aktivasi: `not-applicable`, karena ticket ini menilai hasil dan tidak menambah jalur runtime. Reuse: verifikasi RD-01–06; tidak mengambil ownership implementasi. Legacy: `forbidden`. SQL: `not-applicable`; pengujian DB disposable dan dibersihkan. Empty: akun baru/nol tugas serta sesi invalid diperiksa sebagai regresi, tanpa seed produksi.
 
 ## Outcome, scope dan jalur operator
