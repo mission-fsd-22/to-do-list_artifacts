@@ -2,9 +2,9 @@
 
 Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit rekonsiliasi: `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f`.
 
-Status: `planned`; jalur jaringan `blocked` oleh D-04 sampai keputusan lingkungan nyata. M5 now has a needs-review card/route draft; M6 remains undefined. Peta paket M7 perlu direkonsiliasi setelah M5/M6 ditetapkan, sebelum ticket M7. Trace: DEL-01, OUT-01–04, REQ-01–09/12, SC-01–06/09–12. Dasar: [Project v4](../../project/project-v4.md), [Stack v4](../../stack/stack-v4.md), [M2.1 closeout](../../../checkpoints/DAILY-M2-1/close-001.md), [M3.1 closeout](../../../checkpoints/DAILY-M3-1/close-001.md), [keputusan](../decisions.md), [verifikasi](../verification.md).
+Status: `planned`; jalur jaringan `blocked` oleh D-04 sampai keputusan lingkungan nyata. M5 has a ticket-ready card/route context; M6 remains undefined. Peta paket M7 perlu direkonsiliasi setelah M5/M6 ditetapkan, sebelum ticket M7. Trace: DEL-01, OUT-01–04, REQ-01–09/12, SC-01–06/09–12. Dasar: [Project v4](../../project/project-v4.md), [Stack v4](../../stack/stack-v4.md), [M2.1 closeout](../../../checkpoints/DAILY-M2-1/close-001.md), [M3.1 closeout](../../../checkpoints/DAILY-M3-1/close-001.md), [keputusan](../decisions.md), [verifikasi](../verification.md).
 
-M5 has a [needs-review draft](M5-task-cards-routes.md): if approved and achieved, M7-P03 additionally consumes its compact-card, list/new/view/edit/delete routes, bulk deletion and regression evidence. This proposed verification dependency does not mark M5 complete or unblock D-04. M6 remains undefined; reconcile M7's package map before M7 tickets are finalized.
+M5 has a [ticket-ready context](M5-task-cards-routes.md): if tickets are approved and the milestone is achieved, M7-P03 additionally consumes its compact-card, list/new/view/edit routes and deletion modal, bulk deletion and regression evidence. This proposed verification dependency does not mark M5 complete or unblock D-04. M6 remains undefined; reconcile M7's package map before M7 tickets are finalized.
 
 ## Outcome dan gate
 

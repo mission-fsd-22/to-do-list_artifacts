@@ -12,3 +12,18 @@
 | 1280 px | 4 | 238.5 × 252 px | 0 px | Fits in light/dark | Not measured |
 
 The long title and excerpt were visibly clamped, with the footer remaining inside the card. Captures: [390 light](long-390-light.png), [390 dark](long-390-dark.png), [320 light](long-320-light.png). The badge text in the two-column mobile cards is very small in this preview (CSS 9 px); visual fit alone does not establish readable type or contrast. No exact contrast measurement, long validated Delta, real MySQL record, empty/filtered state, route behavior, or production UI is proved here. The selected preview remains a candidate; complete the [P01 matrix](../../contexts/implementation/milestones/M5-task-cards-routes.md#p01-card-fit-review-before-ticket-generation) before freezing its dimensions or creating final M5 tickets.
+
+## Follow-up measurement on contract-valid content
+
+[Repeatable Chromium script](measure-valid-content.mjs) and [raw measurements](valid-content-results.json) use six draft fixtures checked by `validateTaskDraft`, including a 255-code-point title and a validated 30,000-code-point, five-operation Quill Delta with formatted text and checklist lines. The script extracts the Delta's text into the standalone preview as inert text. It tests Low/Medium/High, To Do/Done/Overdue, null and boundary dates, both themes, all selected action controls, and 320/390/700/1280 px widths. This remains a preview measurement: no API, MySQL, production Delta rendering, or application UI is exercised.
+
+| Width | Columns | Card width × height | Page/action overflow | Badge/date/title/excerpt/footer collision |
+| --- | --- | --- | --- | --- |
+| 320 px | 1 | 292 × 252 px | none | none |
+| 390 px | 2 | 176 × 252 px | none | none |
+| 700 px | 2 | 291 × 252 px | none | none |
+| 1280 px | 4 | 238.5 × 252 px | none | none |
+
+Results are the same in light/dark. The long title and Delta excerpt clip at their intended two- and three-line limits; the footer remains visible. Computed contrast ratios: card foreground on the six priority surfaces ≥8.11:1, priority text on its translucent badge ≥10.30:1, Overdue text/background 6.92:1 light and 7.45:1 dark, and New button 7.06:1 light and 7.66:1 dark. These are computed CSS color comparisons, not a full accessibility audit of every state.
+
+The baseline badges are 9 px. Simply raising them to 11 px at 390 px shrinks the 16 px checkbox to 14.41 px and visibly clips it: [11 px light](valid-390-light-11px.png). A 10 px variant with 1 px badge gap, 2 px label/priority horizontal padding, and `flex-shrink: 0` on the checkbox fits the full three-badge row and preserves the 16 px checkbox in both themes: [10 px light](valid-390-light-10px-tight.png), [10 px dark](valid-390-dark-10px-tight.png). Direct 11 px with tightened spacing still overlaps the checkbox. The 10 px adjustment was selected after visual review against the chosen captures; see the [P01 closure](closure.md). The source study remains unchanged. Baseline captures: [390 light](valid-390-light.png), [390 dark](valid-390-dark.png), [320 light](valid-320-light.png), [320 dark](valid-320-dark.png).
