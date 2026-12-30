@@ -2,7 +2,7 @@
 
 ## M5 draft gate
 
-[M5 draft](milestones/M5-task-cards-routes.md) is `needs-review`; ticket generation is `not-ready` pending measurable two-across card dimensions and selection behavior, dirty checkout reconciliation, and explicit existing-schema/ERD/query confirmation including proposed bulk deletion. Once accepted, Chromium checks compare empty/filled/Done/Overdue cards and `/`, `/new`, `/:id`, `/:id/edit`, `/:id/delete` routes on mobile and desktop in both themes, including direct URL refresh, Back/Forward, validation, single/bulk deletion, missing/foreign ID, session expiry, and source-departure ledger. Preserve discovery, account isolation, Delta, checklist, and existing quality gates. This draft records no M5 implementation evidence.
+[M5 draft](milestones/M5-task-cards-routes.md) is `needs-review`; ticket generation is `not-ready` pending measurable two-across card dimensions and selection behavior and dirty checkout reconciliation. The user explicitly confirmed the displayed existing schema/ERD/query boundary, including account-scoped bulk deletion; see D-12. Once accepted, Chromium checks compare empty/filled/Done/Overdue cards and `/`, `/new`, `/:id`, `/:id/edit`, `/:id/delete` routes on mobile and desktop in both themes, including direct URL refresh, Back/Forward, validation, single/bulk deletion, missing/foreign ID, session expiry, and source-departure ledger. Preserve discovery, account isolation, Delta, checklist, and existing quality gates. This draft records no M5 implementation evidence.
 
 Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit rekonsiliasi M2.1: `7e511fc6b3c062bcab434b1cd126508446bb634d`. Bagian bukti M1/v2 di bawah adalah snapshot historis.
 

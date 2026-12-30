@@ -3,10 +3,17 @@
 ## D-11
 
 - Question: What compact card/grid and browser-route contract replaces the task table and task modals in M5?
-- Status: `proposed / blocked`; claim `user-intent` for compact cards with title, start/due dates, priority header, modified footer, fixed summary size, a two-across multirow mobile grid, `/`, `/new`, `/:id`, `/:id/edit`, `/:id/delete`, and list bulk selection/deletion. Preserve the rest of the task UI. Numeric sizing and final completion/selection placement need acceptance detail.
+- Status: `proposed`; claim `user-intent` for compact cards with title, start/due dates, priority header, modified footer, fixed summary size, a two-across multirow mobile grid, `/`, `/new`, `/:id`, `/:id/edit`, `/:id/delete`, and list bulk selection/deletion. Preserve the rest of the task UI. Numeric sizing and final completion/selection placement need acceptance detail.
 - Evidence: [M5 draft](milestones/M5-task-cards-routes.md), the user's attached photograph, the current dirty `src/ui/task-list.js`/`.css` and `task-editor.js`, and the standalone UI source. The photo inspires density but does not supply task data or workflow requirements.
-- Effect: M5-P01 freezes the UX contract before M5-P02/P03 tickets; M5-P03 also requires the AGENTS.md schema/ERD/query confirmation for existing reads and proposed bulk deletion. Existing task APIs, owner isolation, Delta and discovery are preserved. M7-P03 must test the agreed departures from the source.
+- Effect: M5-P01 freezes the UX contract before M5-P02/P03 tickets; M5-P03 consumes confirmed D-12 for existing reads and bulk deletion. Existing task APIs, owner isolation, Delta and discovery are preserved. M7-P03 must test the agreed departures from the source.
 - Revisit trigger: responsive sizing/readability, completion and bulk-selection behavior, route transition, or data/query design changes materially.
+
+## D-12
+
+- Question: May M5 use the existing schema and account-scoped task reads and add an account-scoped multi-ID delete query?
+- Status: `confirmed`; claim `user-intent` from the user's explicit confirmation after the existing `accounts`/`sessions`/`tasks` tables, their ERD/cardinality, the no-schema-change proposal, affected list/detail reads, and the proposed selected-task deletion boundary were displayed in chat.
+- Decision: retain the existing structure and discovery query semantics. Card data comes from the account-owned list read; detail/edit data comes from the account-owned single-task read. Delete selected is a validated, bounded multi-ID operation restricted by authenticated `account_id` and submitted task IDs, with explicit stale/partial outcome handling. No client-supplied account ID is trusted. Exact endpoint and SQL shape remain ticket-level design within this boundary.
+- Effect: the `AGENTS.md` schema/ERD/query gate is satisfied for M5-P03 and later tickets within this scope. A material change to structure, relationships, reads, or deletion scope requires a revised display and fresh explicit confirmation.
 
 Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit rekonsiliasi M2.1: `7e511fc6b3c062bcab434b1cd126508446bb634d`. Keputusan D-01–D-10 di bawah mempertahankan asal dan status masing-masing; rujukan commit M1/M2 di dalamnya adalah bukti historis.
 
