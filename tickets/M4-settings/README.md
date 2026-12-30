@@ -1,6 +1,6 @@
 # DAILY-TS-M4 — Settings dan data akun
 
-- Status set: ticket 01 `awaiting_review` after [GO-001](../../checkpoints/DAILY-M4-01/go-001.md); revisi `v1`; paket M4-P01–P03. Ticket set ini bukan klaim M4 selesai.
+- Status set: ticket 01 `approved` after [CK-001](../../feedback/DAILY-M4-01/ck-001.md); revisi `v1`; paket M4-P01–P03. Ticket set ini bukan klaim M4 selesai.
 - Repository kode: `https://github.com/mission-fsd-22/to-do-list`; baseline commit `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f`. Baseline UI: `requirements/UI/daily-workspace-quill-v12.html`, SHA-256 `FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4`.
 - Otoritas: [Project v4](../../contexts/project/project-v4.md), [Stack v4](../../contexts/stack/stack-v4.md), [Implementation Context v4](../../contexts/implementation/index.md), [M4](../../contexts/implementation/milestones/M4-settings.md), [D-01/02/06/08/10](../../contexts/implementation/decisions.md), [verifikasi](../../contexts/implementation/verification.md), dan `AGENTS.md` kode. Dalam percakapan pembuatan set ini pengguna secara eksplisit menyetujui D-08: tema per akun tersimpan di MySQL, serta skema/ERD/query di bawah. Persetujuan perlu diulang bila rancangan material berubah; status `proposed` pada snapshot Decision Register lama dibaca bersama persetujuan eksplisit ini, bukan sebagai penolakan.
 - Predecessor: [M2 closeout](../../checkpoints/DAILY-M2/close-001.md), [M2.1 closeout](../../checkpoints/DAILY-M2-1/close-001.md), [M3 closeout](../../checkpoints/DAILY-M3/close-001.md), [M3.1 closeout](../../checkpoints/DAILY-M3-1/close-001.md) achieved. Handoff: sesi/profil/shell M1, task repository/list/editor M2, JSON transport dan scrim M2.1, discovery M3, kalender/descriptor M3.1. D-04 jaringan milik M5.
@@ -9,7 +9,7 @@
 
 | ID | Outcome dan alasan batas | State | Dependensi | Batch |
 | --- | --- | --- | --- | --- |
-| [DAILY-M4-01](DAILY-M4-01.md) | Persistensi profil/tema dan Delete All akun sesi; batas skema, query, API, otorisasi dan migrasi | awaiting_review | predecessor M1/M2/M2.1; persetujuan D-08 + data | 1 |
+| [DAILY-M4-01](DAILY-M4-01.md) | Persistensi profil/tema dan Delete All akun sesi; batas skema, query, API, otorisasi dan migrasi | approved | predecessor M1/M2/M2.1; persetujuan D-08 + data | 1 |
 | [DAILY-M4-02](DAILY-M4-02.md) | Settings, navigasi, tema dan dialog Delete All memakai API 01; batas visual/interaksi | planned | 01; preservasi M3/M3.1 | 2 |
 | [DAILY-M4-03](DAILY-M4-03.md) | Gate integrasi Settings pada commit akhir; bukti lintas owner tanpa mengambil implementasi 01/02 | planned | 02 dan output 01 | 3 |
 
