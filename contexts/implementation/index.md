@@ -1,6 +1,6 @@
 # Implementation Context — Daily
 
-- ID: `DAILY-IC`; revisi: `v12`; format: `implementation-context-creation@v1`; status: `needs-review` sampai ukuran final UI M5, cakupan M6, dan dependensinya terhadap M7 ditetapkan. Urutan badge berdekatan di baris atas adalah Overdue (bila berlaku), To Do/Done, lalu Low/Medium/High; checkbox seleksi di footer kiri, baris tanggal ringkas di header, waktu Modified relatif di footer, cuplikan rincian terbatas, warna per prioritas/tema, dan gate skema/ERD/query M5 D-12 sudah dikonfirmasi.
+- ID: `DAILY-IC`; revisi: `v12`; format: `implementation-context-creation@v1`; status: `needs-review` sampai ukuran final UI M5, cakupan M6, dan dependensinya terhadap M7 ditetapkan. Checkbox seleksi di kiri baris atas; badge rata kanan berurutan Overdue (bila berlaku), To Do/Done, lalu Low/Medium/High; baris tanggal ringkas di header, waktu Modified relatif di footer, cuplikan rincian terbatas, warna per prioritas/tema, dan gate skema/ERD/query M5 D-12 sudah dikonfirmasi.
 - Klasifikasi sekarang: `hybrid` — akun/sesi, MySQL, shell M1, siklus tugas M2, discovery M3 dan Settings M4 adalah batas nyata localhost; jaringan perangkat kedua belum selesai.
 - Kesiapan ticket: M2, M2.1, M3, M3.1, M4 dan M4.1 `achieved`; [M5 draft](milestones/M5-task-cards-routes.md) `not-ready` untuk ticket karena ukuran kartu/cuplikan akhir dan baseline checkout yang belum stabil; gate skema/ERD/query D-12 sudah dikonfirmasi. [Preview mobile](../../card-preview/m5-card-preview.md) menguji ukuran kandidat 252 px, baris tanggal tunggal dan waktu relatif. M6 belum ditentukan. M7 tetap mengikuti D-04 dan dependensi delivery-nya. Lihat [readiness dan bukti](verification.md).
 - Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit sumber tetap commit terintegrasi M4.1 `703343e3e552ed944153b86adeb163430e388c3b`. Perubahan UI yang belum dikomit di checkout kode tidak masuk baseline revisi penomoran ini. Baseline rekonsiliasi M3.1: `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f`; audit awal M2.1 terikat `1ce6543e850039f25a804cb5d5e99bf90859b2ad`. Dasar produk/stack: [Project v4](../project/project-v4.md), [rekam Project](../project/supporting-project-v4.md), [Stack v4](../stack/stack-v4.md), [rekam Stack](../stack/supporting-stack-v4.md). Baseline historis Implementation Context v2 terikat commit `3808dcbed881e5029e764fca60479b4723c9b9dd`; SHA-256 prototipe `FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4`.
@@ -43,7 +43,7 @@ Graf keadaan sekarang: `M1 → M2 → M2.1 → M3 → M3.1 → M4 → M4.1` suda
 | D-08 | confirmed | [tema](decisions.md#d-08) | M4, M7 |
 | D-09 | proposed | [Quill](decisions.md#d-09) | M2, M7 |
 | D-10 | confirmed | [quality](decisions.md#d-10) | Semua paket kode M2–M4.1 dan M7; M5/M6 dinilai saat dibuat |
-| D-11 | proposed final sizing; confirmed adjacent Overdue → status → priority order, footer selection, date row, relative time and excerpt | [M5 card and route contract](decisions.md#d-11) | M5-P01–P04, M7-P03 |
+| D-11 | proposed final sizing; confirmed top-left selection and right-aligned Overdue → status → priority order, date row, relative time and excerpt | [M5 card and route contract](decisions.md#d-11) | M5-P01–P04, M7-P03 |
 | D-12 | confirmed | [M5 schema/ERD/query boundary](decisions.md#d-12) | M5-P03, query-dependent M5 tickets |
 
 ## Rute perubahan

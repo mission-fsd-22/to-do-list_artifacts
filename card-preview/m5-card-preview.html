@@ -69,20 +69,20 @@
       .dark .card.low { background: #354b3b; color: #e5f1e3; }
       .dark .card.medium { background: #4a4535; color: #f3edda; }
       .dark .card.high { background: #513b3b; color: #f4e8e5; }
-      .card-top { display: flex; justify-content: flex-start; align-items: center; gap: 3px; min-height: 24px; }
+      .card-top { display: flex; justify-content: space-between; align-items: center; gap: 4px; min-height: 24px; }
       .select { width: 16px; height: 16px; margin: 0; accent-color: var(--accent); }
-      .priority { padding: 4px 5px; border-radius: 6px; background: #ffffff75; font-size: 9px; font-weight: 750; letter-spacing: .02em; white-space: nowrap; }
+      .priority { padding: 4px 4px; border-radius: 6px; background: #ffffff75; font-size: 9px; font-weight: 750; letter-spacing: 0; white-space: nowrap; }
       .dark .priority { background: #00000038; }
       h2 { font-size: 16px; line-height: 1.22; margin: 11px 0 9px; font-weight: 700; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; min-height: 39px; }
       .done h2 { text-decoration: line-through; opacity: .7; }
-      .labels { display: flex; align-items: center; gap: 3px; white-space: nowrap; min-width: 0; }
-      .label { border: 1px solid currentColor; border-radius: 5px; padding: 3px 4px; font-size: 9px; font-weight: 650; line-height: 1.1; }
+      .labels { display: flex; align-items: center; justify-content: flex-end; gap: 2px; white-space: nowrap; min-width: 0; }
+      .label { border: 1px solid currentColor; border-radius: 5px; padding: 3px 3px; font-size: 9px; font-weight: 650; line-height: 1.1; }
       .label.overdue { background: #9f3535; border-color: #9f3535; color: white; }
       .dark .label.overdue { background: #ef9999; border-color: #ef9999; color: #2c1d1d; }
       .excerpt { margin: 9px 0 0; height: 51px; overflow: hidden; font-size: 12px; line-height: 17px; opacity: .83; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow-wrap: anywhere; }
       .dates { margin-top: 10px; display: flex; align-items: center; justify-content: space-between; gap: 4px; font-size: 11px; font-weight: 700; white-space: nowrap; }
       .dates .arrow { opacity: .55; font-weight: 400; }
-      .modified { margin-top: auto; padding-top: 9px; border-top: 1px solid currentColor; border-color: color-mix(in srgb, currentColor 20%, transparent); font-size: 10px; display: flex; align-items: center; justify-content: space-between; gap: 4px; }
+      .modified { margin-top: auto; padding-top: 9px; border-top: 1px solid currentColor; border-color: color-mix(in srgb, currentColor 20%, transparent); font-size: 10px; text-align: right; }
       .modified time { white-space: nowrap; }
       @media (max-width: 350px) { .grid { grid-template-columns: 1fr; } .card { height: 252px; } }
     </style>
@@ -96,47 +96,47 @@
       <div class="actions" aria-hidden="true"><span class="search">Search tasks…</span><span class="icon">☷</span><span class="new">＋ New</span></div>
       <div class="section-title"><strong>Tasks</strong><small>6 tasks</small></div>
       <div class="grid">
-        <article class="card high">
-          <div class="card-top"><div class="labels"><span class="label overdue">Overdue</span><span class="label">To Do</span></div><span class="priority">HIGH</span></div>
+        <article class="card medium">
+          <div class="card-top"><input class="select" type="checkbox" aria-label="Select Prepare presentation" /><div class="labels"><span class="label overdue">Overdue</span><span class="label">To Do</span><span class="priority">MEDIUM</span></div></div>
           <div class="dates"><time datetime="2026-12-28" aria-label="Start date 28 December 2026">28 Dec</time><span class="arrow" aria-hidden="true">→</span><time datetime="2026-12-29" aria-label="Due date 29 December 2026">29 Dec</time></div>
           <h2>Prepare presentation</h2>
           <p class="excerpt">Finish the opening slides, check the figures, and send the deck to the team for review.</p>
-          <div class="modified"><input class="select" type="checkbox" aria-label="Select Prepare presentation" /><time datetime="2026-12-30T11:59:00Z" data-updated-at="2026-12-30T11:59:00Z" aria-label="Modified 30 December 2026 at 11:59 UTC"></time></div>
+          <div class="modified"><time datetime="2026-12-30T11:59:00Z" data-updated-at="2026-12-30T11:59:00Z" aria-label="Modified 30 December 2026 at 11:59 UTC"></time></div>
         </article>
         <article class="card medium">
-          <div class="card-top"><div class="labels"><span class="label">To Do</span></div><span class="priority">MEDIUM</span></div>
+          <div class="card-top"><input class="select" type="checkbox" aria-label="Select Grocery list" /><div class="labels"><span class="label">To Do</span><span class="priority">MEDIUM</span></div></div>
           <div class="dates"><time datetime="2026-12-30" aria-label="Start date 30 December 2026">30 Dec</time><span class="arrow" aria-hidden="true">→</span><time datetime="2027-01-02" aria-label="Due date 2 January 2027">02 Jan</time></div>
           <h2>Grocery list for the weekend</h2>
           <p class="excerpt">Bread, fresh vegetables, fruit, and ingredients for dinner.</p>
-          <div class="modified"><input class="select" type="checkbox" aria-label="Select Grocery list" /><time datetime="2026-12-30T11:48:00Z" data-updated-at="2026-12-30T11:48:00Z" aria-label="Modified 30 December 2026 at 11:48 UTC"></time></div>
+          <div class="modified"><time datetime="2026-12-30T11:48:00Z" data-updated-at="2026-12-30T11:48:00Z" aria-label="Modified 30 December 2026 at 11:48 UTC"></time></div>
         </article>
         <article class="card low done">
-          <div class="card-top"><div class="labels"><span class="label">Done</span></div><span class="priority">LOW</span></div>
+          <div class="card-top"><input class="select" type="checkbox" aria-label="Select Read chapter four" /><div class="labels"><span class="label">Done</span><span class="priority">LOW</span></div></div>
           <div class="dates"><time datetime="2026-12-27" aria-label="Start date 27 December 2026">27 Dec</time><span class="arrow" aria-hidden="true">→</span><time datetime="2026-12-29" aria-label="Due date 29 December 2026">29 Dec</time></div>
           <h2>Read chapter four</h2>
           <p class="excerpt">Read the chapter and note three useful ideas for the next discussion.</p>
-          <div class="modified"><input class="select" type="checkbox" aria-label="Select Read chapter four" /><time datetime="2026-12-30T09:00:00Z" data-updated-at="2026-12-30T09:00:00Z" aria-label="Modified 30 December 2026 at 09:00 UTC"></time></div>
+          <div class="modified"><time datetime="2026-12-30T09:00:00Z" data-updated-at="2026-12-30T09:00:00Z" aria-label="Modified 30 December 2026 at 09:00 UTC"></time></div>
         </article>
         <article class="card high">
-          <div class="card-top"><div class="labels"><span class="label">To Do</span></div><span class="priority">HIGH</span></div>
+          <div class="card-top"><input class="select" type="checkbox" aria-label="Select Send project notes" /><div class="labels"><span class="label">To Do</span><span class="priority">HIGH</span></div></div>
           <div class="dates"><time datetime="2026-12-30" aria-label="Start date 30 December 2026">30 Dec</time><span class="arrow" aria-hidden="true">→</span><time datetime="2026-12-30" aria-label="Due date 30 December 2026">30 Dec</time></div>
           <h2>Send project notes</h2>
           <p class="excerpt">Summarize the decisions, open questions, and next steps from the meeting.</p>
-          <div class="modified"><input class="select" type="checkbox" aria-label="Select Send project notes" /><time datetime="2026-12-29T12:00:00Z" data-updated-at="2026-12-29T12:00:00Z" aria-label="Modified 29 December 2026 at 12:00 UTC"></time></div>
+          <div class="modified"><time datetime="2026-12-29T12:00:00Z" data-updated-at="2026-12-29T12:00:00Z" aria-label="Modified 29 December 2026 at 12:00 UTC"></time></div>
         </article>
         <article class="card medium">
-          <div class="card-top"><div class="labels"><span class="label">To Do</span></div><span class="priority">MEDIUM</span></div>
+          <div class="card-top"><input class="select" type="checkbox" aria-label="Select Plan spring trip" /><div class="labels"><span class="label">To Do</span><span class="priority">MEDIUM</span></div></div>
           <div class="dates"><span aria-label="No start date">—</span><span class="arrow" aria-hidden="true">→</span><span aria-label="No due date">—</span></div>
           <h2>Plan spring trip</h2>
           <p class="excerpt">Compare travel dates, set a budget, and list places to visit.</p>
-          <div class="modified"><input class="select" type="checkbox" aria-label="Select Plan spring trip" /><time datetime="2026-12-28T12:00:00Z" data-updated-at="2026-12-28T12:00:00Z" aria-label="Modified 28 December 2026 at 12:00 UTC"></time></div>
+          <div class="modified"><time datetime="2026-12-28T12:00:00Z" data-updated-at="2026-12-28T12:00:00Z" aria-label="Modified 28 December 2026 at 12:00 UTC"></time></div>
         </article>
         <article class="card low">
-          <div class="card-top"><div class="labels"><span class="label">To Do</span></div><span class="priority">LOW</span></div>
+          <div class="card-top"><input class="select" type="checkbox" aria-label="Select Organize files" /><div class="labels"><span class="label">To Do</span><span class="priority">LOW</span></div></div>
           <div class="dates"><time datetime="2027-01-02" aria-label="Start date 2 January 2027">02 Jan</time><span class="arrow" aria-hidden="true">→</span><span aria-label="No due date">—</span></div>
           <h2>Organize files</h2>
           <p class="excerpt">Sort the shared folder and archive documents that are no longer active.</p>
-          <div class="modified"><input class="select" type="checkbox" aria-label="Select Organize files" /><time datetime="2026-12-27T12:00:00Z" data-updated-at="2026-12-27T12:00:00Z" aria-label="Modified 27 December 2026 at 12:00 UTC"></time></div>
+          <div class="modified"><time datetime="2026-12-27T12:00:00Z" data-updated-at="2026-12-27T12:00:00Z" aria-label="Modified 27 December 2026 at 12:00 UTC"></time></div>
         </article>
       </div>
     </main>
