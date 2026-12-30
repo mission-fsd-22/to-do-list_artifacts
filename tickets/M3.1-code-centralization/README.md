@@ -1,6 +1,6 @@
 # DAILY-TS-M3-1 — sentralisasi terarah M3.1
 
-- Status: batch 3 `awaiting_review`; revisi v1; milestone `DAILY-IC-M3.1`. Repository kode: `https://github.com/mission-fsd-22/to-do-list`, commit sumber `7b23f962f5433f7557a08aeaa7e66779ab4e2ca6`. Ini ticket set perencanaan, bukan CK PASS untuk batch 3.
+- Status: batch 3 `approved`; revisi v1; milestone `DAILY-IC-M3.1`. Repository kode: `https://github.com/mission-fsd-22/to-do-list`, commit sumber `7b23f962f5433f7557a08aeaa7e66779ab4e2ca6`. Batch 3 disetujui melalui [CK-001 PASS](../../feedback/DAILY-M3-1-03-ck-001.md).
 - Otoritas: [Project v4](../../contexts/project/project-v4.md), [Stack v4](../../contexts/stack/stack-v4.md), [Implementation Context](../../contexts/implementation/index.md), [M3.1](../../contexts/implementation/milestones/M3.1-code-centralization.md), [D-01/02/06/07/10](../../contexts/implementation/decisions.md), [M3 closeout](../../checkpoints/DAILY-M3/close-001.md), [audit C-01–05](../../evidence/DAILY-M3-1-audit/audit-report.md) dan [kajian gate CK](../../evidence/DAILY-M3-1-audit/ck-process-review.md). Baseline kode audit `7b23f962f5433f7557a08aeaa7e66779ab4e2ca6`; hash sumber UI `FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4`.
 - Gerbang database: pengguna telah mengonfirmasi skema/ERD yang ada dan rancangan query C-01/C-02 pada percakapan audit M3.1; rekamannya ada pada milestone dan audit di atas. Persetujuan mencakup pemusatan pembentukan parameter tanggal dan descriptor pemilihan kolom/operator tanpa perubahan semantik atau struktur. Perubahan material memerlukan tampilan rancangan baru dan konfirmasi ulang sebelum ticket/kode terkait dilanjutkan.
 - Kualitas: D-10 memakai `npm run lint`, `npm run format:check`, `npm test` (Playwright Chromium), `npm run test:db`. Konfigurasi yang sudah ada tetap owner; tidak ada ticket setup baru.
@@ -11,7 +11,7 @@
 | --- | --- | --- | --- | --- |
 | [DAILY-M3-1-01](DAILY-M3-1-01.md) | Satu kalender browser untuk editor dan discovery | approved | M3 closeout; gate skema/ERD/query | 1 |
 | [DAILY-M3-1-02](DAILY-M3-1-02.md) | Satu descriptor field discovery server | approved | M3 closeout; gate skema/ERD/query | 2 |
-| [DAILY-M3-1-03](DAILY-M3-1-03.md) | Audit ulang dan keputusan integrasi | awaiting_review | 01 dan 02 CK PASS pada commit terintegrasi | 3 |
+| [DAILY-M3-1-03](DAILY-M3-1-03.md) | Audit ulang dan keputusan integrasi | approved | 01 dan 02 CK PASS pada commit terintegrasi | 3 |
 
 01 dan 02 aman dikerjakan paralel dari segi kode dan kontrak; batch berurutan mengurangi benturan fixture dan bukti. Keduanya independen karena batas browser dan server berbeda. 03 layak terpisah karena keputusan agregat terhadap hasil dua owner, tanpa mengulang implementasi. Tidak ada ticket untuk C-03/04 `keep-local` atau C-05 `reuse-existing`.
 
