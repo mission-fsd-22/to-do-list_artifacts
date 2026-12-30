@@ -1,6 +1,6 @@
 # DAILY-M4-03 — gate terintegrasi Settings M4
 
-- State: `awaiting_review` after [GO-001](../../checkpoints/DAILY-M4-03/go-001.md) on code commit `411fa099eef129d9b40b977c81850f062d8c60cb`; batch 3; milestone M4-P03; baseline kode `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f` di `https://github.com/mission-fsd-22/to-do-list`.
+- State: `approved` after [CK-001](../../feedback/DAILY-M4-03/ck-001.md) on code commit `411fa099eef129d9b40b977c81850f062d8c60cb`; batch 3; milestone M4-P03; baseline kode `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f` di `https://github.com/mission-fsd-22/to-do-list`.
 - Authority: [M4](../../contexts/implementation/milestones/M4-settings.md), [set](README.md), [verifikasi](../../contexts/implementation/verification.md), D-10 dan `AGENTS.md`. Dependencies: output 01 H-M4-01 dan 02 H-M4-02; M3/M3.1 preservasi. Successor: M5 memakai ledger M4 dan current-code baseline.
 - Activation: `not-applicable` (gate bukti, tanpa capability runtime baru). Reuse: RD-M4-01..06 sebagai pemeriksaan, tidak membuat owner baru. Legacy: `forbidden` untuk workaround/fallback. SQL: `ephemeral-test-setup` hanya untuk gate DB; tidak mengubah migrasi. Empty: akun/tugas kosong harus tetap dibuktikan.
 
