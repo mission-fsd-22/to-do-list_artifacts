@@ -26,4 +26,3 @@ The set index displays the **existing, previously confirmed** accounts/sessions/
 ## Validation, evidence and hard stop
 
 Record a compact route/status table, SQL diff/inventory, changed-file map, focused test exits and SHA. 06 owns broad browser integration. If an SQL, fixture SQL, transaction, projection or query semantic change is needed, do not proceed under this ticket: present revised schema/ERD/query and obtain fresh explicit user confirmation, then refresh planning.
-
