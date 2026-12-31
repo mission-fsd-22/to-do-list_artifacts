@@ -1,6 +1,6 @@
 # DAILY-M7 — delivery dan penerimaan
 
-- Status: `planned`, revisi 1; sumber kode `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`.
+- Status: `planned`, revisi 2 (`DAILY-M7-04` AM-M7-04-01); sumber kode `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`.
 - Authority: [Project v4](../../contexts/project/project-v4.md), [Stack v5](../../contexts/stack/stack-v5.md), [Implementation v26](../../contexts/implementation/index.md), [M7](../../contexts/implementation/milestones/M7-delivery.md), [D-04/D-07/D-08/D-10/D-11/D-15/D-16/D-17](../../contexts/implementation/decisions.md), [M5](../../checkpoints/DAILY-M5/close-001.md) dan [M6](../../checkpoints/DAILY-M6/close-001.md) closeout, `AGENTS.md`, `requirements/UI/daily-workspace-quill-v12.html`.
 - Quality authority: D-10 dan konfigurasi repo (`npm run lint`, `npm run format:check`, `npm test`, `npm run test:db`). Tidak ada ticket setup tooling. Lint dan format adalah dua hasil terpisah untuk ticket kode yang mengubah file cakupannya; dokumentasi saja tidak perlu menjalankannya.
 
@@ -8,7 +8,7 @@
 
 | Ticket | Outcome/pemilik tunggal | State | Dependensi langsung | Urutan |
 | --- | --- | --- | --- | --- |
-| [DAILY-M7-04](DAILY-M7-04.md) | Route dokumen error, registry dan halaman | ready | M6 closeout | 1; paralel aman dengan 01/05 |
+| [DAILY-M7-04](DAILY-M7-04.md) | Route dokumen error, registry status referensi dan halaman | ready · revisi 2 | M6 closeout | 1; paralel aman dengan 01/05 |
 | [DAILY-M7-05](DAILY-M7-05.md) | UUID awal untuk akun, sesi, tugas dan seluruh konsumennya | ready | D-17, M6 closeout | 2; paralel aman dengan 01/04 |
 | [DAILY-M7-01](DAILY-M7-01.md) | Jalur HTTP IPv4 LAN dan sesi perangkat kedua | ready | D-04, M1-P05 | paralel aman dengan 04/05; perubahan file bersama diserialkan |
 | [DAILY-M7-02](DAILY-M7-02.md) | Petunjuk operasi dan latihan backup/restore UUID | planned | 05, M2.1/M4.1 closeout | 3; paralel dengan 01 |
