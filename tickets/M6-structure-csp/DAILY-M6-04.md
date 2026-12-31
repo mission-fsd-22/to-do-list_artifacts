@@ -1,6 +1,6 @@
 # DAILY-M6-04 — browser ownership and route continuity
 
-- State: approved; GO-001 [handoff](../../checkpoints/DAILY-M6-04/go-001.md); batch 3; M6-P04. Source: set [index](README.md), audit A-00/01/03–05, M5 D-11/14, source UI, D-10. Dependencies: approved 01 and 03; consume 02 CSS handoff before shared CSS edits. Successor: 06 via H-M6-04. Activation: `active-in-this-ticket`. SQL: not applicable; browser does not query DB. Reuse: R-M6-02/03 `reuse-existing`, R-M6-04 `keep-local`.
+- State: approved; GO-001 [handoff](../../checkpoints/DAILY-M6-04/go-001.md), CFC-001 [correction](../../checkpoints/DAILY-M6-04/cfc-001.md), CK-002 [PASS](../../feedback/DAILY-M6-04-ck-002.md); batch 3; M6-P04. Source: set [index](README.md), audit A-00/01/03–05, M5 D-11/14, source UI, D-10. Dependencies: approved 01 and 03; consume 02 CSS handoff before shared CSS edits. Successor: 06 via H-M6-04. Activation: `active-in-this-ticket`. SQL: not applicable; browser does not query DB. Reuse: R-M6-02/03 `reuse-existing`, R-M6-04 `keep-local`.
 
 ## Outcome and exact scope
 

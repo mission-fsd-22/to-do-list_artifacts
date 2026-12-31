@@ -1,6 +1,6 @@
 # M6 — batas modul dan Content Security Policy
 
-Status: `planned`; Implementation Context `ready` sebagai sumber ticket M6. Pengguna telah mengonfirmasi skema, ERD dan invariansi query P05 yang ditampilkan setelah context v21; lihat D-15. Ini peta kandidat, bukan ticket set atau izin mengubah kode. Baseline kode `3e449d01d4c63d622acabe5e1617ec33c0473584`; sumber utama [audit M6](../../../evidence/DAILY-M6-audit/baseline.md), [M5 closeout](../../../checkpoints/DAILY-M5/close-001.md), [Project v4](../../project/project-v4.md), [Stack v4](../../stack/stack-v4.md), [keputusan](../decisions.md), [verifikasi](../verification.md), dan `C:/Workspace/to-do-list/AGENTS.md`.
+Status: `achieved` pada commit kode `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`; lihat [M6 closeout](../../../checkpoints/DAILY-M6/close-001.md), [ticket set](../../../tickets/M6-structure-csp/README.md), dan [06 CK PASS](../../../feedback/DAILY-M6-06-ck-001.md). Peta kandidat di bawah adalah rekam perencanaan pada baseline kode `3e449d01d4c63d622acabe5e1617ec33c0473584`, bukan status pelaksanaan saat ini. D-15 telah dikonfirmasi untuk P05 tanpa perubahan query. Sumber perencanaan: [audit M6](../../../evidence/DAILY-M6-audit/baseline.md), [M5 closeout](../../../checkpoints/DAILY-M5/close-001.md), [Project v4](../../project/project-v4.md), [Stack v4](../../stack/stack-v4.md), [keputusan](../decisions.md), [verifikasi](../verification.md), dan `C:/Workspace/to-do-list/AGENTS.md`.
 
 ## Hasil yang dituju
 

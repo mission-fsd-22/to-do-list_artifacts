@@ -8,9 +8,10 @@
 
 ## D-16 — CSP M6
 
-- Status: `proposed`; basis `observed` tiga pelanggaran inline style, header CSP belum ada, dan probe Quill terbatas dalam [audit M6](../../evidence/DAILY-M6-audit/baseline.md#audit-csp).
+- Status: `confirmed` untuk policy CSP enforced M6 pada commit kode `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`; [02 CK PASS](../../feedback/DAILY-M6-02-ck-001.md) menerima Report-Only, [06 CK PASS](../../feedback/DAILY-M6-06-ck-001.md) menerima enforcement dan alur nyata. Basis historis `observed`: tiga pelanggaran inline style, header CSP belum ada, dan probe Quill terbatas dalam [audit M6](../../evidence/DAILY-M6-audit/baseline.md#audit-csp).
 - Pertanyaan: bagaimana mengaktifkan policy tanpa merusak UI/Quill? Usulan: pindahkan inline style ke CSS class, uji policy same-origin melalui Report-Only pada alur nyata, lalu enforce setelah violation relevan bersih. Kandidat directive audit adalah titik awal untuk diuji, bukan policy final. Jangan gunakan `unsafe-inline`/`unsafe-eval` untuk menyembunyikan kegagalan. Trusted Types enforcement di luar M6.
 - Dampak: M6-P02/P06, header HTTP dan asset browser; verifikasi Chromium meliputi auth, Settings, list, editor, dialog, semua mode Quill terpakai, dan event `securitypolicyviolation`. Jika policy memblokir alur, tahan enforce dan revisi rancangan.
+- Hasil: policy yang ditegakkan adalah `default-src 'none'; script-src 'self'; style-src-elem 'self'; style-src-attr 'none'; connect-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'`. [Ledger M6-06](../../evidence/DAILY-M6-06-go-001/README.md) mencatat nol violation relevan pada alur sah dan dua probe terlarang yang diblokir. Trusted Types enforcement tetap di luar M6.
 
 ## D-14 — M5 03B/03C confirmation handoff correction
 

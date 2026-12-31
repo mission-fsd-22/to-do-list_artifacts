@@ -1,8 +1,8 @@
 # Verifikasi dan readiness — Daily
 
-## Gate M6 — rencana, belum bukti PASS
+## Gate M6 — achieved
 
-[Audit M6](../../evidence/DAILY-M6-audit/baseline.md) pada commit `3e449d01d4c63d622acabe5e1617ec33c0473584` adalah baseline baca saja. [M6 context](milestones/M6-structure-csp.md) merencanakan peta source→owner→penerimaan→bukti per area UI terdampak, path lama→baru dan URL asset, regresi auth/session/task/Settings dua akun, Chromium source/current desktop/mobile dan tema, Quill, Report-Only→enforced CSP, serta `npm run lint`, `npm run format:check`, `npm test`, `npm run test:db` sesuai D-10. Probe CSP awal tidak membuktikan policy produksi. D-15 telah dikonfirmasi untuk P05 tanpa perubahan query; M7-P03 menerima handoff M6 hanya setelah gate integrasi pada satu commit lulus. D-04 tetap memblokir M7-P01.
+[M6 closeout](../../checkpoints/DAILY-M6/close-001.md) mengikat enam ticket approved dan final CK `PASS` pada commit kode `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`. [06 CK-001](../../feedback/DAILY-M6-06-ck-001.md) membuktikan CSP enforced pada alur nyata, tanpa violation relevan; probe inline dan off-origin diblokir. [Bukti integrasi](../../evidence/DAILY-M6-06-go-001/README.md) mencatat peta source→owner→AC→observasi dan beda M5 yang disengaja, capture desktop/mobile light/dark, serta lint, format, HTTP, Chromium (37 passed, lima skip URL lama), dan MySQL/API disposable lulus pada SHA yang sama. D-15 dipertahankan tanpa perubahan skema atau query. [Audit awal](../../evidence/DAILY-M6-audit/baseline.md) tetap baseline historis. M7-P03 menerima handoff M6; D-04 tetap memblokir M7-P01.
 
 ## M5 ticket-source gate — planning record
 
@@ -72,7 +72,7 @@ Jika akses LAN, kebijakan sesi, atau perubahan Stack Context membuat kontrak M1 
 
 | Area | Status | Bukti/gate |
 | --- | --- | --- |
-| Project/Stack dan produk akhir | `documented`, selaras | Project v4, Stack v4; M5 achieved, M6 planned dari audit, M7 tetap delivery akhir. |
+| Project/Stack dan produk akhir | `documented`, selaras | Project v4, Stack v4; M5 dan M6 achieved, M7 tetap delivery akhir. |
 | Repo pada refresh Implementation Context v2 | snapshot historis, hybrid | Baseline `3808dcbed881e5029e764fca60479b4723c9b9dd` mendahului implementasi tugas. Gate M2 final dinilai pada `1ce6543e850039f25a804cb5d5e99bf90859b2ad`; M2 closeout: [close-001](../../checkpoints/DAILY-M2/close-001.md). |
 | M2 | `achieved` | DAILY-M2-05 GO-002 CK-001 `PASS`; closeout DAILY-M2 close-001 mencatat seluruh ticket approved dan handoff M3/M4. |
 | M3 | `achieved` | [Closeout](../../checkpoints/DAILY-M3/close-001.md): ticket 01–04 approved, CK `PASS`; gate API/DB, Chromium desktop/mobile, regresi M2 dan kualitas pada commit terintegrasi. |
@@ -80,7 +80,8 @@ Jika akses LAN, kebijakan sesi, atau perubahan Stack Context membuat kontrak M1 
 | M4 | `achieved` | [Closeout](../../checkpoints/DAILY-M4/close-001.md): tickets 01–03 approved, CK `PASS`; integrated API/DB, Chromium desktop/mobile, source comparison, account isolation and quality gates. |
 | M4.1 | `achieved` | [Closeout](../../checkpoints/DAILY-M4-1/close-001.md): ticket 01–03 approved, CK `PASS`; gate integrasi lint, format, Chromium desktop/mobile, API/DB disposable, source comparison dan handoff owner M7 pada commit final. |
 | M5 | `achieved` | [Closeout](../../checkpoints/DAILY-M5/close-001.md): enam ticket approved, CK `PASS`; gate integrasi source/route/action, lint, format, Chromium desktop/mobile dan API/DB disposable pada commit `3e449d01d4c63d622acabe5e1617ec33c0473584`. |
-| M7 | `planned/not-ready` | D-04, trusted second-device, backup/restore and final integrated delivery remain downstream gates; handoff M5 diterima untuk P03, dependensi M6 masih perlu rekonsiliasi. |
+| M6 | `achieved` | [Closeout](../../checkpoints/DAILY-M6/close-001.md): enam ticket approved, final CK `PASS`; enforced CSP dan gate kualitas/API/DB/UI pada commit `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`. |
+| M7 | `planned/not-ready` | D-04, trusted second-device, backup/restore and final integrated delivery remain downstream gates; handoff M5/M6 diterima untuk P03, peta paket M7 masih perlu direkonsiliasi. |
 | Aturan hari M3 | `confirmed` untuk acuan perangkat | D-07; batas hari dan matriks query tetap menjadi bukti M3-P01/P02. |
 | Quill M2 | bounded path verified | M2-05 GO-002/CK-001 membuktikan validasi Delta, pemuatan lokal dan kegagalan aset pada scope M2; D-09 tetap perlu penilaian ulang untuk rilis/perangkat kedua. |
 | M2.1 sentralisasi | achieved | [Closeout](../../checkpoints/DAILY-M2-1/close-001.md) pada commit `7e511fc6b3c062bcab434b1cd126508446bb634d`, seluruh ticket 01–05 CK `PASS`; audit C-01–07 di [laporan audit](../../evidence/DAILY-M2-1-audit/audit-report.md). |
@@ -99,4 +100,4 @@ Jika akses LAN, kebijakan sesi, atau perubahan Stack Context membuat kontrak M1 
 
 Riset lanjutan: `R-05` (`answered`, confidence tinggi untuk batas repo): inspeksi `src/app.js`, migrasi akun/sesi, `src/ui/*`, `tests/*` dan package metadata menunjukkan M1 telah diimplementasi tetapi belum ada tugas/Settings; dampak klasifikasi hybrid dan preservasi M1. `R-06` (`planned`): keputusan kalender D-07, dibuktikan dengan kasus hari batas dan zona dua perangkat sebelum M3-P01. `R-07` (`planned`): advisory, distribusi dan validasi Quill D-09 sebelum editor produksi. `R-08` (`planned`): lingkungan TLS/sertifikat D-04 dan pemulihan MySQL sebelum M7. Klaim versi atau keamanan yang dapat berubah harus diperiksa ulang pada versi yang benar-benar dipasang saat ticket/gate, bukan diturunkan dari prototipe.
 
-Readiness per milestone: M2, M2.1, M3, M3.1, M4, M4.1 and M5 are `achieved` through their linked closeouts above. M6 `planned` dan peta kandidat P01–P06 siap menjadi sumber ticket dalam batas D-15 yang dikonfirmasi. M7 remains `not-ready` for D-04, delivery evidence, and reconciliation of its package map after M6 closeout. Implementation Context v22 `ready` untuk ticket M6; penyusunan konteks tidak mengubah kode atau kontrak M5. Changes to source context, prototype, session, schema, or day/TLS decisions require reconciliation before the affected downstream work.
+Readiness per milestone: M2, M2.1, M3, M3.1, M4, M4.1, M5 and M6 are `achieved` through their linked closeouts above. M7 remains `not-ready` for D-04, delivery evidence, and reconciliation of its package map using the accepted M5/M6 handoffs. Implementation Context v23 records M6 closeout without changing code or the M5 contract. Changes to source context, prototype, session, schema, or day/TLS decisions require reconciliation before the affected downstream work.

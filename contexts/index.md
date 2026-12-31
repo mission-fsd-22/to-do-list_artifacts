@@ -4,4 +4,4 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Project | v4 | [Project Context](project/project-v4.md) | [Review record](project/supporting-project-v4.md) | [Project index](project/index.md) | `create-project-context@v3` | `ready` | `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f` |
 | Stack | v4 | [Stack Context](stack/stack-v4.md) | [Review record](stack/supporting-stack-v4.md) | [Stack index](stack/index.md) | `create-stack-context@v5` | `ready` | `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f` |
-| Implementation | v22 | [Implementation Context](implementation/index.md) | — | [Implementation index](implementation/index.md) | `implementation-context-creation@v1` | `ready` | `3e449d01d4c63d622acabe5e1617ec33c0473584` |
+| Implementation | v23 | [Implementation Context](implementation/index.md) | [M6 closeout](../checkpoints/DAILY-M6/close-001.md) | [Implementation index](implementation/index.md) | `implementation-context-creation@v1` | `ready` for M7 reconciliation | `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645` |

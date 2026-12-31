@@ -2,6 +2,8 @@
 
 ## Arah M6 setelah M5
 
+Status pelaksanaan: [M6 achieved](../../checkpoints/DAILY-M6/close-001.md) pada commit kode `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`. Peta owner browser/HTTP/test dan CSP enforced yang telah ditinjau ada pada [06 GO](../../checkpoints/DAILY-M6-06/go-001.md) dan [06 CK PASS](../../feedback/DAILY-M6-06-ck-001.md); paragraf berikut mempertahankan arah perencanaan pada baseline M5.
+
 `observed` pada [audit M6](../../evidence/DAILY-M6-audit/baseline.md), kode commit `3e449d01d4c63d622acabe5e1617ec33c0473584`: browser, HTTP dan test telah memiliki kontrak hidup M1–M5 tetapi beberapa entry/coordinator mencampur owner. `proposed` pada [M6](milestones/M6-structure-csp.md): pisahkan batas akun/sesi, task/discovery, shell dan infrastruktur HTTP; pertahankan browser→Express→MySQL dengan `account_id` dari sesi server. Repository tetap owner data domain dan pemindahannya menunggu gate D-15. Test fixture disposable menjadi batas verifikasi bersama tanpa mengubah perilaku data. Policy CSP dimiliki batas HTTP, sedangkan CSS class menghilangkan tiga inline style UI; Report-Only mendahului enforce sesuai D-16. Ini tidak mengubah stack atau produk. M7-P03 mengonsumsi hasil regresi M6; M7-P01/P02 tetap menangani HTTPS dan operasi.
 
 ## M5 planning contract — compact list and routable task lifecycle
