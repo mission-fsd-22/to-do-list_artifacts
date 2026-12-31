@@ -1,6 +1,6 @@
 # DAILY-M6-01 — freeze M6 ownership and proof map
 
-- State: ready; batch 1; M6-P01. Source: set [index](README.md), M6 audit A-00–06/C-01–07/CSP-01–04, M5 closeout, D-15/D-16. Dependency: M5 closeout. Successors: 02–06 via H-M6-01. Activation: `not-applicable` (planning artifact). Reuse: R-M6-01–06 are decisions to freeze. Legacy/SQL/empty state: not applicable; no runtime or data changes.
+- State: approved; CK-001 [PASS](../../feedback/DAILY-M6-01-ck-001.md); batch 1; M6-P01. Source: set [index](README.md), M6 audit A-00–06/C-01–07/CSP-01–04, M5 closeout, D-15/D-16. Dependency: M5 closeout. Successors: 02–06 via H-M6-01. Activation: `not-applicable` (planning artifact). Reuse: R-M6-01–06 are decisions to freeze. Legacy/SQL/empty state: not applicable; no runtime or data changes.
 
 ## Outcome and exact scope
 

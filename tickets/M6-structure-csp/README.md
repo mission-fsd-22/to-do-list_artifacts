@@ -8,7 +8,7 @@
 
 | Ticket | Single owner and outcome | State | Direct dependency | Batch |
 | --- | --- | --- | --- | --- |
-| [DAILY-M6-01](DAILY-M6-01.md) | Planning: freeze owner/path/UI/CSP probe map | ready | M5 closeout, audit | 1 |
+| [DAILY-M6-01](DAILY-M6-01.md) | Planning: freeze owner/path/UI/CSP probe map | approved | M5 closeout, audit | 1 |
 | [DAILY-M6-02](DAILY-M6-02.md) | Auth/shell style owner + HTTP Report-Only CSP | planned | 01 | 2; parallel-safe with 03 |
 | [DAILY-M6-03](DAILY-M6-03.md) | Test fixture/spec owner: disposable gate by flow | planned | 01 | 2; parallel-safe with 02, serial DB execution |
 | [DAILY-M6-04](DAILY-M6-04.md) | Browser composition/route/action owner | planned | 01, 03, 02 CSS handoff if shared files touched | 3; parallel-safe with 05 after interface map |
