@@ -2,9 +2,9 @@
 
 ## D-15 — owner M6 dan batas data
 
-- Status: `proposed`; basis `observed` [audit M6](../../evidence/DAILY-M6-audit/baseline.md) pada kode `3e449d01d4c63d622acabe5e1617ec33c0473584`, dan `documented` Project/Stack v4 serta M5 closeout.
+- Status: `confirmed` untuk skema/ERD yang ada dan invariansi query M6; basis `observed` [audit M6](../../evidence/DAILY-M6-audit/baseline.md) pada kode `3e449d01d4c63d622acabe5e1617ec33c0473584`, `documented` Project/Stack v4 serta M5 closeout, dan `user-intent` dari konfirmasi eksplisit pengguna setelah skema, ERD/kardinalitas, serta usulan tanpa perubahan struktur atau SQL ditampilkan dalam percakapan.
 - Pertanyaan: dapatkah modul browser, HTTP, akun, tugas dan test diatur menurut owner tanpa mengubah alur atau query? Usulan: gunakan peta owner pada [M6](milestones/M6-structure-csp.md), ekstraksi hanya pada seam berkonsumen nyata, pertahankan sesi server dan perilaku M5. Pemindahan repository tidak boleh mengubah SQL, transaksi, filter, sort, paging atau hasilnya.
-- Dampak: M6-P01/P03/P04/P05/P06 dan M7-P03; import, static path, API, UI dan gate DB. Gate `AGENTS.md`: P05/ticket final yang menyentuh repository menunggu konfirmasi eksplisit skema/ERD/query [M6](milestones/M6-structure-csp.md#gate-data-yang-perlu-konfirmasi). Revisi material memerlukan konfirmasi baru.
+- Dampak: M6-P01/P03/P04/P05/P06 dan M7-P03; import, static path, API, UI dan gate DB. Gate `AGENTS.md` terpenuhi untuk pemindahan repository P05 yang mempertahankan skema, relasi, SQL dan semantik query pada [M6](milestones/M6-structure-csp.md#gate-data-yang-perlu-konfirmasi). Ini tidak menyetujui perubahan fixture SQL, proyeksi, filter, sort, transaksi atau cakupan data; revisi material memerlukan skema/ERD/query yang ditampilkan lagi dan konfirmasi baru.
 
 ## D-16 — CSP M6
 
