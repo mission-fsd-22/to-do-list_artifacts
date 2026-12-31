@@ -1,0 +1,19 @@
+
+Running 1 test using 1 worker
+
+(node:11756) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › tests\ui-live-auth-settings.spec.js:23:3 › Settings profile, theme, source comparison and delete all desktop (10.1s)
+
+  1 passed (29.7s)
+settings-desktop-dark-editor.png
+settings-desktop-dark-empty-list.png
+settings-desktop-dark-filled-list.png
+settings-desktop-dark-validation.png
+settings-desktop-dark.png
+settings-desktop-light-editor.png
+settings-desktop-light-empty-list.png
+settings-desktop-light-filled-list.png
+settings-desktop-light-validation.png
+settings-desktop-light.png
+capture count=10; baseline count=0
