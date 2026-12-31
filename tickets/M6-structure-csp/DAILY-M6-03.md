@@ -1,6 +1,6 @@
 # DAILY-M6-03 — disposable test fixture and flow gates
 
-- State: planned; batch 2; M6-P03. Source: set [index](README.md), M6 A-06/C-01, D-15, D-10. Dependency: approved 01. Successors: 04/05/06 via H-M6-03. Activation: `active-in-this-ticket` in test composition. Reuse: R-M6-01 `extract-shared`; R-M6-03 `reuse-existing` for production contracts. SQL classification: `ephemeral-test-setup` only, with **unchanged existing SQL**; no intended migration or production data.
+- State: approved; CK-001 [PASS](../../feedback/DAILY-M6-03-ck-001.md); batch 2; M6-P03. Source: set [index](README.md), M6 A-06/C-01, D-15, D-10. Dependency: approved 01. Successors: 04/05/06 via H-M6-03. Activation: `active-in-this-ticket` in test composition. Reuse: R-M6-01 `extract-shared`; R-M6-03 `reuse-existing` for production contracts. SQL classification: `ephemeral-test-setup` only, with **unchanged existing SQL**; no intended migration or production data.
 
 ## Outcome and exact scope
 
