@@ -1,6 +1,6 @@
 # DAILY-M5-03B — task routes, form, detail and shared confirmation
 
-- State: `planned`; batch 2; M5-P03B; code repository `https://github.com/mission-fsd-22/to-do-list`, baseline `703343e3e552ed944153b86adeb163430e388c3b`.
+- State: `awaiting_review`; batch 2; M5-P03B; code repository `https://github.com/mission-fsd-22/to-do-list`, baseline `703343e3e552ed944153b86adeb163430e388c3b`. [GO checkpoint](../../checkpoints/DAILY-M5-03B/go-001.md) at code commit `c925e18ebfc7b9e6f2dde7c77cef9736f25a7418`.
 - Authority: [set](README.md), [M5](../../contexts/implementation/milestones/M5-task-cards-routes.md), [P01 route/modal matrix](../../evidence/M5-P01-preview-fit/closure.md), D-11/12, Project/Stack v4, source HTML and AGENTS.md. Dependencies: accepted 02 card seam and P01; successors: 03C deletion consumer, 04 gate.
 - Activation: `active-in-this-ticket` for routes/create/edit/detail/status/dirty modal; delete variant is shared handoff to 03C. RD-M5-01/02/03/06. Legacy: `forbidden`. SQL: `not-applicable` (existing account-owned single-task APIs). Empty: ES-M5-03B.
 
