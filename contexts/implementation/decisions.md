@@ -1,5 +1,13 @@
 # Decision Register — Daily
 
+## D-14 — M5 03B/03C confirmation handoff correction
+
+- Source binding: code repository `https://github.com/mission-fsd-22/to-do-list`, commit `3e449d01d4c63d622acabe5e1617ec33c0473584`.
+- Status: `confirmed`; claim `user-intent` from the user's “yasudah perbaiki” direction recorded with the [03C implementation evidence](../../evidence/DAILY-M5-03C-go-001/README.md). This is a planning correction to the consumed handoff, not a retroactive change to [03B CK-001 PASS](../../feedback/DAILY-M5-03B-ck-001.md).
+- Decision: the 03B-owned shared modal accepts `{kind:'dirty'|'delete',count?,trigger,intent}` and returns only `confirmed|cancelled`. The modal owns copy, focus and dismissal; it receives no task IDs and performs no mutation. For deletion, the 03C caller freezes distinct selected IDs and count before opening the modal, keeps the IDs within its action handler, sends the original array once to the confirmed 03A `POST /delete` endpoint only after `confirmed`, and discards it on cancellation or session reset. The detail Delete control remains in the 03B route action row. The approved 03B full-width/viewport-height route sizing, bottom action row, mobile detail metadata block and list-only header New remain the presentation boundary consumed by 03C.
+- Supersession: this decision replaces only the earlier wording in 03C that said the confirmation request carries task IDs. It clarifies the existing 03B `H-M5-03B` request/outcome interface and 03C `AC-02` consumer proof; the 03B accepted route/form/detail/dirty-modal behavior and 03A ownership, endpoint and query scope remain in force. The historical GO-002 and CK-001 records remain unchanged. 03C's effective ticket must identify this decision before a GO checkpoint claims the revised AC-02 review contract.
+- Evidence and effect: [03B effective ticket and amendment](../../tickets/M5-task-cards-routes/DAILY-M5-03B.md#am-m5-03b-01--user-authorized-route-ui-refinement), [03B GO-002](../../checkpoints/DAILY-M5-03B/go-002.md), [03C current-commit proof](../../evidence/DAILY-M5-03C-go-001/README.md). 03C owns deletion activation, selected toolbar and frozen-ID lifecycle; 03B remains the shared confirmation and route presentation owner. No database structure, query, endpoint, or storage decision changes.
+
 ## D-11
 
 - Question: What compact card/grid and browser-route contract replaces the task table and task modals in M5?
