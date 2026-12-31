@@ -1,6 +1,6 @@
 # DAILY-M7-05 — UUID sebagai identitas akhir
 
-- State: `ready`; batch M7-P05; sumber kode `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`.
+- State: `awaiting_review`; batch M7-P05; sumber kode `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`; implementasi `b3e8dbf69bac6567e25a6e29948c13736de33b9e` pada [GO-001](../../checkpoints/DAILY-M7-05/go-001.md).
 - Authority: [D-17](../../contexts/implementation/decisions.md#d-17--uuid-ids-for-m7), [M7](../../contexts/implementation/milestones/M7-delivery.md), M6 closeout, D-10, AGENTS.md. Dependencies: D-17/M6. H-M7-05 → 02/03.
 - Activation: `active-in-this-ticket`; R-M7-01 `extract-shared` kontrak ID UUID, tanpa menggabungkan otoritas validator browser/server. Legacy ID numerik: forbidden. SQL: `intended-migration` untuk edit migrasi awal; `ephemeral-test-setup` untuk DB disposable. Empty state: database baru tanpa akun/tugas; registrasi membuat UUID pertama, daftar kosong.
 
