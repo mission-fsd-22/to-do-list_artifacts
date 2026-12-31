@@ -1,6 +1,6 @@
 # DAILY-M7-04 — dokumen error HTTP
 
-- State: `ready`; revisi 2 (`AM-M7-04-01`); batch M7-P04; sumber kode `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`.
+- State: `awaiting_review` (GO-001 at code commit `76740491304fbce268f98402eb9cfd5f1394dd04`); revisi 2 (`AM-M7-04-01`); batch M7-P04; sumber perencanaan `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`.
 - Authority: [M7](../../contexts/implementation/milestones/M7-delivery.md), [M6 closeout](../../checkpoints/DAILY-M6/close-001.md), D-16, AGENTS.md. Dependencies: M6. Successor: 03 melalui H-M7-04.
 - Activation: `active-in-this-ticket`. Reuse: R-M7-03 `keep-local` untuk halaman error; gunakan token/style Daily yang sudah ada bila semantiknya cocok. Legacy: forbidden. SQL: not-applicable. Empty state: not-applicable.
 
