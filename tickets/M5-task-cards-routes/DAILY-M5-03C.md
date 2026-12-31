@@ -1,6 +1,6 @@
 # DAILY-M5-03C — activate selected actions and confirmed deletion
 
-- State: `awaiting_review` ([GO-001](../../checkpoints/DAILY-M5-03C/go-001.md) at code commit `3e449d01d4c63d622acabe5e1617ec33c0473584`); batch 3; M5-P03C; code repository `https://github.com/mission-fsd-22/to-do-list`, baseline `703343e3e552ed944153b86adeb163430e388c3b`.
+- State: `approved` ([CK-001 PASS](../../feedback/DAILY-M5-03C-ck-001.md); [GO-001](../../checkpoints/DAILY-M5-03C/go-001.md) at code commit `3e449d01d4c63d622acabe5e1617ec33c0473584`); batch 3; M5-P03C; code repository `https://github.com/mission-fsd-22/to-do-list`, baseline `703343e3e552ed944153b86adeb163430e388c3b`.
 - Authority: [set](README.md), M5, [D-11/12/13 and D-14](../../contexts/implementation/decisions.md#d-14--m5-03b03c-confirmation-handoff-correction), P01 closure, Project/Stack v4, source HTML and AGENTS.md. Dependencies: accepted 02 selection, 03A API/result, and approved 03B route/modal contract including [AM-M5-03B-01](DAILY-M5-03B.md#am-m5-03b-01--user-authorized-route-ui-refinement). D-14 formally supersedes only the former wording that sent IDs into the modal. Successor: 04 gate.
 - Activation: `active-in-this-ticket`; RD-M5-02/04/05/06. Legacy: `forbidden`. SQL: `not-applicable` in this ticket; consume confirmed 03A API. Empty: ES-M5-03C.
 
