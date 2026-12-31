@@ -1,5 +1,7 @@
 # Architecture Overview — Daily
 
+Keputusan transport terkini untuk M7: [D-04](decisions.md#d-04) dan Stack v5 memilih HTTP pada LAN yang sama melalui IPv4 laptop. M7-P01 memiliki bind/firewall dan bukti perangkat kedua; P03 memeriksa integrasi. Rujukan HTTPS di handoff M1–M6 di bawah adalah historis.
+
 ## Arah M6 setelah M5
 
 Status pelaksanaan: [M6 achieved](../../checkpoints/DAILY-M6/close-001.md) pada commit kode `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`. Peta owner browser/HTTP/test dan CSP enforced yang telah ditinjau ada pada [06 GO](../../checkpoints/DAILY-M6-06/go-001.md) dan [06 CK PASS](../../feedback/DAILY-M6-06-ck-001.md); paragraf berikut mempertahankan arah perencanaan pada baseline M5.

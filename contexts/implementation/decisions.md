@@ -112,11 +112,11 @@ Keputusan berikut membatasi bentuk implementasi, bukan menentukan endpoint, tabe
 
 ## D-04
 
-- Pertanyaan: Bagaimana HTTPS dan kepercayaan sertifikat disediakan bagi perangkat kedua?
-- Status: `deferred`; klaim: `documented` bahwa HTTPS diperlukan, `unknown` untuk pengaturan LAN/sertifikat nyata.
-- Bukti: [Stack v3](../stack/stack-v3.md#deferred-decisions-and-implementation-handoff).
-- Batas sementara: M1 ditutup untuk scope localhost berdasarkan bukti DAILY-M1-05. Akses lintas perangkat tetap deferred dan tidak diklaim selesai. Sebelum membuka server ke perangkat lain atau menerima gate produk lintas perangkat, pekerjaan lanjutan menetapkan konfigurasi jaringan dan bukti koneksi HTTPS tepercaya, termasuk cookie aman. Checkpoint DAILY-M1-05 tetap mencatat RC-05 `BLOCKED` dan hasil gate pada saat checkpoint `needs-review`; keputusan penutupan milestone localhost tidak mengubah catatan tersebut.
-- Dampak: M1-P01/P03/P05 dan delivery berikutnya. Pemicu: uji perangkat kedua atau operasi LAN.
+- Pertanyaan: Bagaimana Daily diakses perangkat kedua dalam scope delivery?
+- Status: `confirmed` untuk HTTP LAN menurut instruksi langsung peminta; implementasi dan bukti perangkat kedua belum ada.
+- Bukti: peminta menetapkan laptop menjalankan `npm start`, perangkat kedua pada jaringan yang sama membuka IPv4 laptop, dan scope Daily hanya sampai HTTP. [Stack v5](../stack/stack-v5.md) menggantikan pilihan HTTPS v4 untuk delivery M7. Checkpoint M1 dan dokumen historis tetap merekam batas localhost/HTTPS saat dibuat.
+- Keputusan: M7-P01 menyediakan jalur `http://<IPv4-laptop>:<port>` di LAN yang sama, dengan bind ke antarmuka jaringan dan akses firewall yang sesuai. Tidak ada terminasi TLS atau sertifikat. Cookie sesi pada HTTP tidak memakai atribut `Secure`; pertahankan `HttpOnly`, `SameSite`, validasi Origin, masa sesi dan otorisasi akun yang ada. Trafik login, cookie dan tugas tidak terenkripsi; batasi penggunaan ke LAN yang dipercaya dan jangan membuka port ke internet. `npm start` menjadi perintah harian setelah konfigurasi awal. Ini bukan klaim bahwa akses perangkat kedua sudah berfungsi.
+- Dampak: M7-P01 dapat diticketkan berdasarkan keputusan transport ini; P03 tetap menunggu bukti perangkat kedua nyata. M1 tetap ditutup untuk localhost dan RC-05 historis tetap `BLOCKED`. Revisit bila scope berubah ke jaringan publik atau HTTPS.
 
 ## D-05
 
