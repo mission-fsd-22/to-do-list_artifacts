@@ -1,21 +1,21 @@
 # Implementation Context — Daily
 
-- ID: `DAILY-IC`; revisi: `v23`; format: `implementation-context-creation@v1`; status: `ready` untuk rekonsiliasi ticket M7. [M5 closeout](../../checkpoints/DAILY-M5/close-001.md) dan [M6 closeout](../../checkpoints/DAILY-M6/close-001.md) menetapkan keduanya `achieved`; M6 terikat commit kode `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`. M7-P03 menerima handoff M5/M6; D-04 tetap memblokir M7-P01.
+- ID: `DAILY-IC`; revisi: `v25`; format: `implementation-context-creation@v1`; status: `ready` untuk ticket paket pertama M7. [M5 closeout](../../checkpoints/DAILY-M5/close-001.md) dan [M6 closeout](../../checkpoints/DAILY-M6/close-001.md) menetapkan keduanya `achieved`; M6 terikat commit kode `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`. M7-P04 (dokumen error) menjadi paket awal; M7-P05 memegang perubahan UUID D-17; M7-P03 memegang penerimaan akhir. D-04 tetap memblokir M7-P01.
 - Klasifikasi sekarang: `hybrid` — akun/sesi, MySQL, shell M1, siklus tugas M2, discovery M3 dan Settings M4 adalah batas nyata localhost; jaringan perangkat kedua belum selesai.
-- Kesiapan ticket: M1–M6 tercatat `achieved`; P01–P06 M6 seluruhnya approved dengan final CK `PASS`. D-15 dipertahankan dan policy D-16 telah dibuktikan melalui Report-Only lalu enforced CSP. Checkout kode pada commit `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`. D-04, jaringan, backup/restore dan delivery tetap dimiliki M7; lihat [readiness dan bukti](verification.md).
+- Kesiapan ticket: M1–M6 tercatat `achieved`; P01–P06 M6 seluruhnya approved dengan final CK `PASS`. D-15 dipertahankan dan policy D-16 telah dibuktikan melalui Report-Only lalu enforced CSP. Checkout kode pada commit `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`. P04 layak menjadi ticket berikutnya; P05 memakai keputusan D-17 yang sudah dikonfirmasi; P01 tetap blocked oleh D-04. Jaringan, backup/restore dan delivery tetap dimiliki M7; lihat [readiness dan bukti](verification.md).
 - Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit terintegrasi M6 `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`; M5 `3e449d01d4c63d622acabe5e1617ec33c0473584`; baseline perencanaan M5 adalah commit M4.1 `703343e3e552ed944153b86adeb163430e388c3b`. Baseline rekonsiliasi M3.1: `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f`; audit awal M2.1 terikat `1ce6543e850039f25a804cb5d5e99bf90859b2ad`. Dasar produk/stack: [Project v4](../project/project-v4.md), [rekam Project](../project/supporting-project-v4.md), [Stack v4](../stack/stack-v4.md), [rekam Stack](../stack/supporting-stack-v4.md). Baseline historis Implementation Context v2 terikat commit `3808dcbed881e5029e764fca60479b4723c9b9dd`; SHA-256 prototipe `FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4`.
 
 ## Read first
 
-Untuk handoff M6 ke M7, baca [closeout](../../checkpoints/DAILY-M6/close-001.md), [06 CK](../../feedback/DAILY-M6-06-ck-001.md), [milestone dan peta paket](milestones/M6-structure-csp.md), [ticket set](../../tickets/M6-structure-csp/README.md), [D-15/D-16](decisions.md), [arsitektur](architecture.md) dan [verifikasi](verification.md). Kode/HTML sumber tetap pada SHA yang tercatat. D-15 berlaku hanya untuk query dan struktur yang tidak berubah; revisi material memerlukan konfirmasi baru.
+Untuk handoff M6 ke M7, baca [closeout](../../checkpoints/DAILY-M6/close-001.md), [06 CK](../../feedback/DAILY-M6-06-ck-001.md), [milestone dan peta paket](milestones/M6-structure-csp.md), [ticket set](../../tickets/M6-structure-csp/README.md), [D-15/D-16/D-17](decisions.md), [arsitektur](architecture.md) dan [verifikasi](verification.md). Kode/HTML sumber tetap pada SHA yang tercatat. D-15 berlaku hanya untuk query dan struktur yang tidak berubah; perubahan UUID M7 tercatat secara terpisah pada D-17.
 
 Untuk handoff M5, baca [closeout](../../checkpoints/DAILY-M5/close-001.md), [04 GO](../../checkpoints/DAILY-M5-04/go-001.md), [04 CK](../../feedback/DAILY-M5-04-ck-001.md), [ticket set](../../tickets/M5-task-cards-routes/README.md), dan [verifikasi](verification.md). [M7](milestones/M7-delivery.md) menerima baseline UI M5 dan owner/CSP M6; untuk pekerjaan M7 baca juga D-04/D-07/D-08. Audit M2.1/M3.1 sudah selesai; buka artefak historisnya hanya untuk jejak owner atau regresi terkait.
 
 ## Eksekusi saat ini
 
-M6 `achieved` sesudah M5; [closeout](../../checkpoints/DAILY-M6/close-001.md) mengikat P01–P06 dan gate P06 pada commit kode yang sama. M7-P03 mengonsumsi handoff owner/CSP dan bukti regresi M6. Peta paket M7 perlu direkonsiliasi sebelum ticket final; D-04 tetap memblokir M7-P01.
+M6 `achieved` sesudah M5; [closeout](../../checkpoints/DAILY-M6/close-001.md) mengikat P01–P06 dan gate P06 pada commit kode yang sama. Peta M7 sekarang menempatkan P04 dokumen error lebih dulu, P05 UUID berikutnya, P02 operasi setelah skema akhir, dan P03 gate akhir. P01 dapat berjalan paralel setelah D-04 diputuskan. Hanya P04 yang dinyatakan siap menjadi ticket berikutnya; belum ada ticket M7 final atau implementasi M7.
 
-M1 selesai untuk localhost; gate RC-05 lintas perangkat pada checkpoint M1 tetap `BLOCKED` dan ditunda oleh keputusan penutupan, bukan terbukti. M2, M2.1, M3, M3.1, M4, M4.1, M5 dan M6 selesai pada closeout masing-masing. M7-P01 tetap menunggu D-04; M7-P03 menerima gate UI M5 dan owner/CSP M6.
+M1 selesai untuk localhost; gate RC-05 lintas perangkat pada checkpoint M1 tetap `BLOCKED` dan ditunda oleh keputusan penutupan, bukan terbukti. M2, M2.1, M3, M3.1, M4, M4.1, M5 dan M6 selesai pada closeout masing-masing. M7-P01 tetap menunggu D-04; M7-P03 menerima gate UI M5 dan owner/CSP M6 setelah P01/P02/P04/P05.
 
 ## Registry milestone
 
@@ -30,9 +30,9 @@ M1 selesai untuk localhost; gate RC-05 lintas perangkat pada checkpoint M1 tetap
 | M4.1 — sentralisasi terarah | achieved | [M4.1](milestones/M4.1-code-centralization.md) · [closeout](../../checkpoints/DAILY-M4-1/close-001.md) · [ticket set](../../tickets/M4.1-code-centralization/README.md) | M4 closeout, audit ulang, konfirmasi skema/ERD/query C-01 | Owner final profil/transaksi akun, hasil Settings, dan token danger diserahkan ke M7; D-04 tetap terbuka |
 | M5 — compact cards dan task routes | achieved | [M5 context](milestones/M5-task-cards-routes.md) · [closeout](../../checkpoints/DAILY-M5/close-001.md) · [ticket set](../../tickets/M5-task-cards-routes/README.md) | M4.1 closeout; D-11/12/13/14; 04 CK PASS | Card summary, list/new/view/edit routes, modal Delete, selection actions dan Done menjadi baseline M7-P03 |
 | M6 — batas modul dan CSP | achieved | [M6](milestones/M6-structure-csp.md) · [closeout](../../checkpoints/DAILY-M6/close-001.md) · [ticket set](../../tickets/M6-structure-csp/README.md) | M5 closeout; D-15 confirmed untuk P05; 06 CK PASS | Owner browser/HTTP/test dan enforced CSP menjadi baseline M7-P03 |
-| M7 — penerimaan dan perangkat kedua | planned; D-04 blocked; rekonsiliasi paket masih perlu | [M7](milestones/M7-delivery.md) | M1–M4.1; M5 dan M6 closeout untuk P03 | Operasi LAN dan gate produk akhir |
+| M7 — penerimaan dan perangkat kedua | planned; P04 siap diticketkan; D-04 blocked untuk P01; UUID confirmed untuk P05 | [M7](milestones/M7-delivery.md) | M1–M4.1; M5 dan M6 closeout; P01/P02/P04/P05 sebelum P03 | Dokumen error, UUID, operasi LAN/pemulihan, dan gate produk akhir |
 
-Graf keadaan sekarang: `M1 → M2 → M2.1 → M3 → M3.1 → M4 → M4.1 → M5 → M6` sudah achieved; `M5 closeout + M6 closeout + M7-P01/P02 → M7-P03` adalah dependensi penerimaan. M7 tetap memerlukan handoff jaringan M1/D-04; peta ticket M7 direkonsiliasi sebelum ticket final. D-07 dan D-08 sudah confirmed; D-04 tetap deferred/blocking M7. Tidak ada fixture produksi yang menunggu migrasi.
+Graf keadaan sekarang: `M1 → M2 → M2.1 → M3 → M3.1 → M4 → M4.1 → M5 → M6` sudah achieved; `P04 → P03`, `P05 → P02/P03`, dan `P01/P02 → P03`. P04/P05 tidak saling bergantung; P01 menunggu D-04. D-07, D-08, D-17 sudah confirmed. Tidak ada fixture produksi yang menunggu migrasi.
 
 ## Registry keputusan
 
@@ -53,6 +53,7 @@ Graf keadaan sekarang: `M1 → M2 → M2.1 → M3 → M3.1 → M4 → M4.1 → M
 | D-13 | confirmed for bounded bulk Done; no schema change | [bulk Done query boundary](decisions.md#d-13) | M5-P03A/P03C within approved scope |
 | D-15 | confirmed for unchanged M6 schema/ERD/query | [M6 owner/data boundary](decisions.md#d-15--owner-m6-dan-batas-data) | M6-P05/P06, M7-P03 |
 | D-16 | confirmed for enforced M6 CSP | [M6 CSP](decisions.md#d-16--csp-m6) | M6-P02/P06, M7-P03 |
+| D-17 | confirmed UUID schema/ERD and migration-only rule for M7 | [UUID IDs for M7](decisions.md#d-17--uuid-ids-for-m7) | M7-P05/P03 |
 
 ## Rute perubahan
 

@@ -1,5 +1,34 @@
 # Decision Register — Daily
 
+## D-17 — UUID IDs for M7
+
+- Status: `confirmed` for M7 by explicit user confirmation after the existing live schema, ERD/cardinalities, proposed UUID structure, affected queries, and migration-only consequence were displayed. This decision authorizes planning and ticket scope; it does not record implementation completion.
+- Existing observed schema: `accounts.id BIGINT UNSIGNED AUTO_INCREMENT PK`; `sessions.id BIGINT UNSIGNED AUTO_INCREMENT PK`, `sessions.account_id BIGINT UNSIGNED FK`; `tasks.id BIGINT UNSIGNED AUTO_INCREMENT PK`, `tasks.account_id BIGINT UNSIGNED FK`, and `tasks.modified_by_account_id BIGINT UNSIGNED FK`; `schema_migrations.version VARCHAR(100) PK`.
+- Decision: use UUID text `CHAR(36) CHARACTER SET ascii COLLATE ascii_bin` for `accounts.id`, `sessions.id`, `tasks.id`, `sessions.account_id`, `tasks.account_id`, and `tasks.modified_by_account_id`. Keep `schema_migrations.version` unchanged. Preserve the existing relationships and cardinalities:
+
+```mermaid
+erDiagram
+  accounts {
+    CHAR36 id PK
+  }
+  sessions {
+    CHAR36 id PK
+    CHAR36 account_id FK
+  }
+  tasks {
+    CHAR36 id PK
+    CHAR36 account_id FK
+    CHAR36 modified_by_account_id FK
+  }
+  accounts ||--o{ sessions : owns
+  accounts ||--o{ tasks : owns
+  accounts ||--o{ tasks : last_modified_by
+```
+
+- Migration rule: edit the existing initial migration files only; do not add a migration to convert IDs. A database that already recorded those migrations will not be changed by editing their files and must be recreated to use the approved schema. API ID values stay strings; route validation, ID generation, repository operations, and database/browser fixtures must be reconciled to UUIDs.
+- Query boundary: all account/task/session ID joins, ownership predicates, direct task ID reads/writes/deletes, selected-ID operations, and creation/readback paths are in scope. Keep ownership and existing operation semantics. `schema_migrations` lookup remains string-version based. M7 tickets must show this accepted schema and affected query boundary; any material change requires a revised display and new confirmation.
+- Effect: M7-P05 owns the UUID implementation and M7-P03 verifies it in final integration. No migration, query, application code, or live database has yet been changed. Reordering the package does not change the approved schema, ERD, query scope, or migration rule.
+
 ## D-15 — owner M6 dan batas data
 
 - Status: `confirmed` untuk skema/ERD yang ada dan invariansi query M6; basis `observed` [audit M6](../../evidence/DAILY-M6-audit/baseline.md) pada kode `3e449d01d4c63d622acabe5e1617ec33c0473584`, `documented` Project/Stack v4 serta M5 closeout, dan `user-intent` dari konfirmasi eksplisit pengguna setelah skema, ERD/kardinalitas, serta usulan tanpa perubahan struktur atau SQL ditampilkan dalam percakapan.
