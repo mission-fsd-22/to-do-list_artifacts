@@ -1,6 +1,6 @@
 # DAILY-M7-01 — akses HTTP pada LAN
 
-- State: `ready`; batch M7-P01; sumber kode `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`.
+- State: `approved` (CK-002 PASS at code commit `47199c2f26c797774ba77704772a12a99eedfd31`); batch M7-P01; sumber kode `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`.
 - Authority: [D-04](../../contexts/implementation/decisions.md#d-04), [Stack v5](../../contexts/stack/stack-v5.md), M1-P05, M7, D-10. Dependency: M1-P05/D-04. H-M7-01 → 03.
 - Activation: `active-in-this-ticket`. Reuse: R-M7-04 `reuse-existing` config/server dan R-M7-02 request guards. Legacy loopback-only restriction: forbidden; localhost tetap berfungsi. SQL: not-applicable, query tidak diubah. Empty state: perangkat kedua akun baru melihat daftar kosong sesudah login/registrasi, tanpa data demo.
 
