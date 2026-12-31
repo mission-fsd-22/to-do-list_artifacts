@@ -12,7 +12,7 @@
 | [DAILY-M6-02](DAILY-M6-02.md) | Auth/shell style owner + HTTP Report-Only CSP | approved | 01 | 2; parallel-safe with 03 |
 | [DAILY-M6-03](DAILY-M6-03.md) | Test fixture/spec owner: disposable gate by flow | approved | 01 | 2; parallel-safe with 02, serial DB execution |
 | [DAILY-M6-04](DAILY-M6-04.md) | Browser composition/route/action owner | approved | 01, 03, 02 CSS handoff if shared files touched | 3; parallel-safe with 05 after interface map |
-| [DAILY-M6-05](DAILY-M6-05.md) | HTTP/account/task/platform owner; unchanged repository SQL | awaiting_review | 01, 03, D-15 | 3; parallel-safe with 04 except shared static/interface files |
+| [DAILY-M6-05](DAILY-M6-05.md) | HTTP/account/task/platform owner; unchanged repository SQL | approved | 01, 03, D-15 | 3; parallel-safe with 04 except shared static/interface files |
 | [DAILY-M6-06](DAILY-M6-06.md) | Enforced CSP and current-commit integration gate | planned | 02, 04, 05; consumes 03 | 4 |
 
 01 is a bounded planning gate required by M6-P01; it does not repeat GO/CK code proof. 02 owns the three style attributes and Report-Only policy; 03 owns only test infrastructure; 04 owns browser behavior; 05 owns server composition/data file relocation; 06 owns enforcement and integrated proof. Each has a distinct failure boundary. No repair ticket is preallocated. An active owner absorbs a scoped finding when possible; a later separate repair must justify its distinct authority and extra validation cost.
@@ -72,3 +72,4 @@ Each code ticket records the exact code SHA, command, exit result, failed scenar
 Security readiness: SR-M6-01 `implement-now` keeps session-derived owner and same-origin mutation checks through 04/05; SR-M6-02 `implement-now` proves no user value enters HTML string sinks during 04/06; SR-M6-03 `implement-now` uses Report-Only then enforce without unsafe source in 02/06; SR-M6-04 `preserve-seam` keeps HTTP policy owner and local Quill assets; Trusted Types and HTTPS/device policy remain deferred to separate authority/M7. Frontend mode: established Daily visual contract, refactor existing UI; preserve source and M5 approved variants with scoped rendered comparison. No planning blocker remains within D-15; changing that boundary stops 05.
 
 Next eligible: 01. Once its map is accepted, 02 and 03 may proceed separately. 04 and 05 begin after 03's gate and their listed handoffs; coordinate static paths before parallel edits. 06 consumes their approved outputs; M7-P03 receives 06 only after M6 closeout.
+

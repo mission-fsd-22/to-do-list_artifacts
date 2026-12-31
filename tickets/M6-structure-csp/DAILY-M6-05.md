@@ -1,6 +1,6 @@
 # DAILY-M6-05 — HTTP and data owner relocation without query change
 
-- State: awaiting_review; GO-001 [handoff](../../checkpoints/DAILY-M6-05/go-001.md) on code commit `ce03a0dc454992ea12ebf026f128d0c98e224408`; batch 3; M6-P05. Source: set [index](README.md), audit A-00/02, M6 D-15 (previously confirmed schema/ERD/query invariant), M5 D-12/13, D-10. Dependencies: approved 01 and 03; D-15 within exact scope. Successor: 06 via H-M6-05. Activation: `active-in-this-ticket`. Reuse: R-M6-03 `reuse-existing`, R-M6-05 `keep-local`. SQL classification: no SQL change (`not-applicable` to migrations/production data); ephemeral tests consume 03.
+- State: approved; CK-001 [PASS](../../feedback/DAILY-M6-05-ck-001.md); GO-001 [handoff](../../checkpoints/DAILY-M6-05/go-001.md) on code commit `ce03a0dc454992ea12ebf026f128d0c98e224408`; batch 3; M6-P05. Source: set [index](README.md), audit A-00/02, M6 D-15 (previously confirmed schema/ERD/query invariant), M5 D-12/13, D-10. Dependencies: approved 01 and 03; D-15 within exact scope. Successor: 06 via H-M6-05. Activation: `active-in-this-ticket`. Reuse: R-M6-03 `reuse-existing`, R-M6-05 `keep-local`. SQL classification: no SQL change (`not-applicable` to migrations/production data); ephemeral tests consume 03.
 
 ## Outcome and exact scope
 
@@ -26,3 +26,4 @@ The set index displays the **existing, previously confirmed** accounts/sessions/
 ## Validation, evidence and hard stop
 
 Record a compact route/status table, SQL diff/inventory, changed-file map, focused test exits and SHA. 06 owns broad browser integration. If an SQL, fixture SQL, transaction, projection or query semantic change is needed, do not proceed under this ticket: present revised schema/ERD/query and obtain fresh explicit user confirmation, then refresh planning.
+
