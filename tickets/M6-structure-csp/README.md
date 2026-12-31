@@ -11,7 +11,7 @@
 | [DAILY-M6-01](DAILY-M6-01.md) | Planning: freeze owner/path/UI/CSP probe map | approved | M5 closeout, audit | 1 |
 | [DAILY-M6-02](DAILY-M6-02.md) | Auth/shell style owner + HTTP Report-Only CSP | approved | 01 | 2; parallel-safe with 03 |
 | [DAILY-M6-03](DAILY-M6-03.md) | Test fixture/spec owner: disposable gate by flow | approved | 01 | 2; parallel-safe with 02, serial DB execution |
-| [DAILY-M6-04](DAILY-M6-04.md) | Browser composition/route/action owner | awaiting_review | 01, 03, 02 CSS handoff if shared files touched | 3; parallel-safe with 05 after interface map |
+| [DAILY-M6-04](DAILY-M6-04.md) | Browser composition/route/action owner | approved | 01, 03, 02 CSS handoff if shared files touched | 3; parallel-safe with 05 after interface map |
 | [DAILY-M6-05](DAILY-M6-05.md) | HTTP/account/task/platform owner; unchanged repository SQL | planned | 01, 03, D-15 | 3; parallel-safe with 04 except shared static/interface files |
 | [DAILY-M6-06](DAILY-M6-06.md) | Enforced CSP and current-commit integration gate | planned | 02, 04, 05; consumes 03 | 4 |
 
