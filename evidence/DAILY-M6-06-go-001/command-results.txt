@@ -1,0 +1,6 @@
+code_commit=6fa015827d2ee87e5791ffb1ef4a94aab5bcf645
+npm run lint=0
+npm run format:check=0
+node tests/http-composition.js=0
+npm test=0
+npm run test:db=0
