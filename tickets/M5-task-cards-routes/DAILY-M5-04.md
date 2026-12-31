@@ -1,6 +1,6 @@
 # DAILY-M5-04 — integrated M5 acceptance gate
 
-- State: `awaiting_review` after [GO-001](../../checkpoints/DAILY-M5-04/go-001.md) at integrated code commit `3e449d01d4c63d622acabe5e1617ec33c0473584`; batch 4; M5-P04; code repository `https://github.com/mission-fsd-22/to-do-list`, baseline `703343e3e552ed944153b86adeb163430e388c3b`.
+- State: `approved` after [CK-001 PASS](../../feedback/DAILY-M5-04-ck-001.md), reviewing [GO-001](../../checkpoints/DAILY-M5-04/go-001.md) at integrated code commit `3e449d01d4c63d622acabe5e1617ec33c0473584`; batch 4; M5-P04; code repository `https://github.com/mission-fsd-22/to-do-list`, baseline `703343e3e552ed944153b86adeb163430e388c3b`. This status update changes no ticket scope or acceptance criteria.
 - Authority: [set](README.md), M5 exit gate, D-10/11/12/13, P01 closure, Project/Stack v4, source HTML and AGENTS.md. Dependencies: accepted 02, 03A, 03B, 03C; successor: M7-P03 after M5 closeout.
 - Activation: `not-applicable`, verification-only; no production component. Reuse: consume RD-M5-01..06. Legacy: forbidden. SQL: not-applicable; inspect migration inventory. Empty: verify ES-M5-02/03A/03B/03C on integrated code.
 
