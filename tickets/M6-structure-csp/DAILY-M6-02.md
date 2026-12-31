@@ -1,6 +1,6 @@
 # DAILY-M6-02 — remove inline styles and run CSP Report-Only
 
-- State: planned; batch 2; M6-P02. Source: set [index](README.md), M6 CSP-01–04, D-16, source UI auth/shell, M5 closeout. Dependency: approved 01 map. Successor: 06 via H-M6-02; 04 consumes CSS path if touched. Activation: `active-in-this-ticket` for Report-Only only. Reuse: R-M6-02/03. SQL: not applicable. Empty state: signed-out welcome and signed-in empty task list must render unchanged.
+- State: approved; CK-001 [PASS](../../feedback/DAILY-M6-02-ck-001.md); batch 2; M6-P02. Source: set [index](README.md), M6 CSP-01–04, D-16, source UI auth/shell, M5 closeout. Dependency: approved 01 map. Successor: 06 via H-M6-02; 04 consumes CSS path if touched. Activation: `active-in-this-ticket` for Report-Only only. Reuse: R-M6-02/03. SQL: not applicable. Empty state: signed-out welcome and signed-in empty task list must render unchanged.
 
 ## Outcome and exact scope
 
