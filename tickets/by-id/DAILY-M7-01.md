@@ -7,3 +7,4 @@ Effective ticket: [ticket](../M7-delivery/DAILY-M7-01.md)
 | --- | --- |
 | GO checkpoint | [record](../../checkpoints/DAILY-M7-01/go-001.md) |
 | CK review | [record](../../feedback/DAILY-M7-01-ck-001.md) |
+| CFC checkpoint | [record](../../checkpoints/DAILY-M7-01/cfc-001.md) |
