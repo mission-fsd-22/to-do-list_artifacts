@@ -1,6 +1,6 @@
 # DAILY-M6 — module ownership and CSP
 
-- Status: `ready`; artifact revision 2; selected [M6](../../contexts/implementation/milestones/M6-structure-csp.md), packages P01–P06. Source-code baseline: `3e449d01d4c63d622acabe5e1617ec33c0473584` (M5 integrated closeout). Lifecycle update for 05 is bound to code commit `ce03a0dc454992ea12ebf026f128d0c98e224408`. This set plans work; it does not approve implementation.
+- Status: `ready`; artifact revision 2; selected [M6](../../contexts/implementation/milestones/M6-structure-csp.md), packages P01–P06. Source-code baseline: `3e449d01d4c63d622acabe5e1617ec33c0473584` (M5 integrated closeout). Lifecycle update for 05 is bound to code commit `ce03a0dc454992ea12ebf026f128d0c98e224408`; lifecycle update for 06 is bound to code commit `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645` and [GO-001](../../checkpoints/DAILY-M6-06/go-001.md). This set plans work; it does not approve implementation.
 - Authority: [Project v4](../../contexts/project/project-v4.md), [Stack v4](../../contexts/stack/stack-v4.md), [Implementation v22](../../contexts/implementation/index.md), [architecture](../../contexts/implementation/architecture.md), [D-15/D-16](../../contexts/implementation/decisions.md), [M6 audit](../../evidence/DAILY-M6-audit/baseline.md), [M5 closeout](../../checkpoints/DAILY-M5/close-001.md), code `AGENTS.md`, and `requirements/UI/daily-workspace-quill-v12.html`. D-15 records prior explicit confirmation of the existing schema/ERD and **unchanged** SQL/query boundary for P05. Any material SQL, fixture SQL, structure, filter, order, projection, or transaction change requires renewed display and confirmation before its ticket is finalized or code changed. D-16 remains a candidate policy: P02 must prove and refine it before P06 enforces.
 - Quality authority: D-10 and Stack v4; existing `npm run lint`, `npm run format:check`, `npm test` (Chromium), `npm run test:db` (disposable MySQL). No setup ticket or new formatter/linter policy. Test runs sharing a DB are serial.
 
@@ -13,7 +13,7 @@
 | [DAILY-M6-03](DAILY-M6-03.md) | Test fixture/spec owner: disposable gate by flow | approved | 01 | 2; parallel-safe with 02, serial DB execution |
 | [DAILY-M6-04](DAILY-M6-04.md) | Browser composition/route/action owner | approved | 01, 03, 02 CSS handoff if shared files touched | 3; parallel-safe with 05 after interface map |
 | [DAILY-M6-05](DAILY-M6-05.md) | HTTP/account/task/platform owner; unchanged repository SQL | approved | 01, 03, D-15 | 3; parallel-safe with 04 except shared static/interface files |
-| [DAILY-M6-06](DAILY-M6-06.md) | Enforced CSP and current-commit integration gate | planned | 02, 04, 05; consumes 03 | 4 |
+| [DAILY-M6-06](DAILY-M6-06.md) | Enforced CSP and current-commit integration gate | awaiting_review | 02, 04, 05; consumes 03 | 4 |
 
 01 is a bounded planning gate required by M6-P01; it does not repeat GO/CK code proof. 02 owns the three style attributes and Report-Only policy; 03 owns only test infrastructure; 04 owns browser behavior; 05 owns server composition/data file relocation; 06 owns enforcement and integrated proof. Each has a distinct failure boundary. No repair ticket is preallocated. An active owner absorbs a scoped finding when possible; a later separate repair must justify its distinct authority and extra validation cost.
 

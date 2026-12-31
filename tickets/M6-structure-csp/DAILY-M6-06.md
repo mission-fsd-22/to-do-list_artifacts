@@ -1,6 +1,6 @@
 # DAILY-M6-06 — enforce proven CSP and integrate M6
 
-- State: planned; batch 4; M6-P06. Source: set [index](README.md), M6 CSP-02–04/C-02–03, D-16, M5 closeout and M7-P03 handoff. Dependencies: approved 02/04/05; consume 03 gate. Successor: M6 closeout then M7-P03 via H-M6-06. Activation: `active-in-this-ticket` for CSP; integration evidence has no separate runtime activation. SQL: not applicable; no schema/query/fixture change. Reuse: R-M6-06 conditional focused extraction, R-M6-02/03 existing owners.
+- State: awaiting_review; batch 4; M6-P06. Source: set [index](README.md), M6 CSP-02–04/C-02–03, D-16, M5 closeout and M7-P03 handoff. Dependencies: approved 02/04/05; consume 03 gate. Successor: M6 closeout then M7-P03 via H-M6-06. Activation: `active-in-this-ticket` for CSP; integration evidence has no separate runtime activation. SQL: not applicable; no schema/query/fixture change. Reuse: R-M6-06 conditional focused extraction, R-M6-02/03 existing owners.
 
 ## Outcome and exact scope
 
