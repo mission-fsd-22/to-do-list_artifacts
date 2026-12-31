@@ -1,6 +1,6 @@
 # DAILY-M6-05 — HTTP and data owner relocation without query change
 
-- State: planned; batch 3; M6-P05. Source: set [index](README.md), audit A-00/02, M6 D-15 (previously confirmed schema/ERD/query invariant), M5 D-12/13, D-10. Dependencies: approved 01 and 03; D-15 within exact scope. Successor: 06 via H-M6-05. Activation: `active-in-this-ticket`. Reuse: R-M6-03 `reuse-existing`, R-M6-05 `keep-local`. SQL classification: no SQL change (`not-applicable` to migrations/production data); ephemeral tests consume 03.
+- State: awaiting_review; GO-001 [handoff](../../checkpoints/DAILY-M6-05/go-001.md) on code commit `ce03a0dc454992ea12ebf026f128d0c98e224408`; batch 3; M6-P05. Source: set [index](README.md), audit A-00/02, M6 D-15 (previously confirmed schema/ERD/query invariant), M5 D-12/13, D-10. Dependencies: approved 01 and 03; D-15 within exact scope. Successor: 06 via H-M6-05. Activation: `active-in-this-ticket`. Reuse: R-M6-03 `reuse-existing`, R-M6-05 `keep-local`. SQL classification: no SQL change (`not-applicable` to migrations/production data); ephemeral tests consume 03.
 
 ## Outcome and exact scope
 
