@@ -1,0 +1,242 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/new",
+    "status": 200,
+    "loaded": null
+  },
+  {
+    "path": "/1",
+    "status": 200,
+    "loaded": null
+  },
+  {
+    "path": "/1/edit",
+    "status": 200,
+    "loaded": null
+  },
+  {
+    "path": "/main.js",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/auth/client.js",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/auth/view.js",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/auth/styles.css",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/settings/client.js",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/settings/view.js",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/settings/result.js",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/settings/styles.css",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/shell/view.js",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/shell/styles.css",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/styles/tokens.css",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/shared/json-transport.js",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/tasks/workspace.js",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/tasks/routing.js",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/tasks/actions/client.js",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/tasks/actions/api.js",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/tasks/list/view.js",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/tasks/list/styles.css",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/tasks/discovery/view.js",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/tasks/discovery/styles.css",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/tasks/editor/view.js",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/tasks/editor/styles.css",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/tasks/confirmation/view.js",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/tasks/confirmation/styles.css",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/tasks/shared/local-calendar.js",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/tasks/shared/rich-content.js",
+    "status": 200,
+    "loaded": 200
+  },
+  {
+    "path": "/vendor/quill/quill.js",
+    "status": 200,
+    "loaded": null
+  },
+  {
+    "path": "/vendor/quill/quill.snow.css",
+    "status": 200,
+    "loaded": null
+  },
+  {
+    "path": "/account-client.js",
+    "status": 404,
+    "loaded": null
+  },
+  {
+    "path": "/daily.js",
+    "status": 404,
+    "loaded": null
+  },
+  {
+    "path": "/daily.css",
+    "status": 404,
+    "loaded": null
+  },
+  {
+    "path": "/task-client.js",
+    "status": 404,
+    "loaded": null
+  },
+  {
+    "path": "/task-list.js",
+    "status": 404,
+    "loaded": null
+  },
+  {
+    "path": "/task-list.css",
+    "status": 404,
+    "loaded": null
+  },
+  {
+    "path": "/task-discovery-ui.js",
+    "status": 404,
+    "loaded": null
+  },
+  {
+    "path": "/task-discovery-ui.css",
+    "status": 404,
+    "loaded": null
+  },
+  {
+    "path": "/task-editor.js",
+    "status": 404,
+    "loaded": null
+  },
+  {
+    "path": "/task-editor.css",
+    "status": 404,
+    "loaded": null
+  },
+  {
+    "path": "/task-confirmation.js",
+    "status": 404,
+    "loaded": null
+  },
+  {
+    "path": "/task-confirmation.css",
+    "status": 404,
+    "loaded": null
+  },
+  {
+    "path": "/local-calendar.js",
+    "status": 404,
+    "loaded": null
+  },
+  {
+    "path": "/task-rich-content.js",
+    "status": 404,
+    "loaded": null
+  },
+  {
+    "path": "/json-transport.js",
+    "status": 404,
+    "loaded": null
+  },
+  {
+    "path": "/settings-result.js",
+    "status": 404,
+    "loaded": null
+  }
+]
