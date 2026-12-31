@@ -1,17 +1,21 @@
 # Implementation Context — Daily
 
-- ID: `DAILY-IC`; revisi: `v20`; format: `implementation-context-creation@v1`; status: `ready`. [M5 closeout](../../checkpoints/DAILY-M5/close-001.md) menetapkan milestone `achieved` pada kode `3e449d01d4c63d622acabe5e1617ec33c0473584` setelah keenam ticket approved dan gate terintegrasi CK `PASS`. Referensi visual P01 dan kontrak D-11/12/13/14 tetap menjadi batas M5; bukti aplikasi nyata ada pada [04 GO/CK](../../checkpoints/DAILY-M5-04/go-001.md) dan [evidence](../../evidence/DAILY-M5-04-go-001/README.md). M6 serta rekonsiliasi dependensinya terhadap M7 belum ditetapkan.
+- ID: `DAILY-IC`; revisi: `v21`; format: `implementation-context-creation@v1`; status: `needs-review` untuk gate data M6. [M5 closeout](../../checkpoints/DAILY-M5/close-001.md) menetapkan milestone `achieved` pada kode `3e449d01d4c63d622acabe5e1617ec33c0473584`. [M6](milestones/M6-structure-csp.md) kini direncanakan dari [baseline audit](../../evidence/DAILY-M6-audit/baseline.md); belum ada ticket atau implementasi M6. D-15 memerlukan konfirmasi skema/ERD/query untuk P05. M7 tetap memerlukan D-04 dan handoff M6 setelah selesai.
 - Klasifikasi sekarang: `hybrid` — akun/sesi, MySQL, shell M1, siklus tugas M2, discovery M3 dan Settings M4 adalah batas nyata localhost; jaringan perangkat kedua belum selesai.
-- Kesiapan ticket: M2, M2.1, M3, M3.1, M4, M4.1 dan M5 `achieved`; [M5 closeout](../../checkpoints/DAILY-M5/close-001.md) mengikat [ticket set](../../tickets/M5-task-cards-routes/README.md), gate terintegrasi dan handoff UI ke M7-P03. Checkout kode bersih pada commit `3e449d01d4c63d622acabe5e1617ec33c0473584`. M6 belum ditentukan. D-04, jaringan, backup/restore dan delivery dimiliki M7, bukan M5; lihat [readiness dan bukti](verification.md).
+- Kesiapan ticket: M1–M5 yang tercatat `achieved`; kandidat M6-P01/P02/P03/P04 dapat dirinci dari [M6](milestones/M6-structure-csp.md), sedangkan P05/P06 belum siap untuk ticket final sampai D-15 dikonfirmasi. Checkout kode pada commit `3e449d01d4c63d622acabe5e1617ec33c0473584`; audit M6 tidak mengubah kode. D-04, jaringan, backup/restore dan delivery tetap dimiliki M7; lihat [readiness dan bukti](verification.md).
 - Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit terintegrasi M5 `3e449d01d4c63d622acabe5e1617ec33c0473584`; baseline perencanaan M5 adalah commit M4.1 `703343e3e552ed944153b86adeb163430e388c3b`. Baseline rekonsiliasi M3.1: `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f`; audit awal M2.1 terikat `1ce6543e850039f25a804cb5d5e99bf90859b2ad`. Dasar produk/stack: [Project v4](../project/project-v4.md), [rekam Project](../project/supporting-project-v4.md), [Stack v4](../stack/stack-v4.md), [rekam Stack](../stack/supporting-stack-v4.md). Baseline historis Implementation Context v2 terikat commit `3808dcbed881e5029e764fca60479b4723c9b9dd`; SHA-256 prototipe `FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4`.
 
 ## Read first
 
-Untuk handoff M5, baca [closeout](../../checkpoints/DAILY-M5/close-001.md), [04 GO](../../checkpoints/DAILY-M5-04/go-001.md), [04 CK](../../feedback/DAILY-M5-04-ck-001.md), [ticket set](../../tickets/M5-task-cards-routes/README.md), dan [verifikasi](verification.md). [M7](milestones/M7-delivery.md) menerima baseline UI M5 tersebut; untuk pekerjaan M7 baca juga D-04/D-07/D-08. Audit M2.1/M3.1 sudah selesai; buka artefak historisnya hanya untuk jejak owner atau regresi terkait.
+Untuk M6, baca [milestone dan peta paket](milestones/M6-structure-csp.md), [audit](../../evidence/DAILY-M6-audit/baseline.md), [M5 closeout](../../checkpoints/DAILY-M5/close-001.md), [D-15/D-16](decisions.md), [arsitektur](architecture.md) dan [verifikasi](verification.md). Kode/HTML sumber tetap pada commit/SHA yang tercatat. Konfirmasi gate data sebelum ticket P05 atau perubahan repository/query.
+
+Untuk handoff M5, baca [closeout](../../checkpoints/DAILY-M5/close-001.md), [04 GO](../../checkpoints/DAILY-M5-04/go-001.md), [04 CK](../../feedback/DAILY-M5-04-ck-001.md), [ticket set](../../tickets/M5-task-cards-routes/README.md), dan [verifikasi](verification.md). [M7](milestones/M7-delivery.md) menerima baseline UI M5 serta handoff M6 bila M6 selesai; untuk pekerjaan M7 baca juga D-04/D-07/D-08. Audit M2.1/M3.1 sudah selesai; buka artefak historisnya hanya untuk jejak owner atau regresi terkait.
 
 ## Eksekusi saat ini
 
-M1 selesai untuk localhost; gate RC-05 lintas perangkat pada checkpoint M1 tetap `BLOCKED` dan ditunda oleh keputusan penutupan, bukan terbukti. M2, M2.1, M3, M3.1, M4, M4.1 dan M5 selesai pada closeout masing-masing; [M5](../../checkpoints/DAILY-M5/close-001.md) mengikat commit terintegrasi terbaru. M5-P01 adalah gate perencanaan historis; 02/02-01/03A/03B/03C dan 04 telah approved. M6 tetap belum didefinisikan. M7-P01 tetap menunggu D-04; M7-P03 menerima gate UI M5 yang telah lulus.
+M6 `planned` sesudah M5; P01 adalah paket berikut yang dapat dijadikan sumber ticket. P02 dan P03 paralel aman sesudah P01; P04 mengonsumsi fixture/gate P03 dan seam CSS P02 bila tersentuh; P05 menunggu D-15; P06 mengintegrasikan hasil P02/P04/P05. M7-P03 menunggu closeout M6 bila M6 dilaksanakan. D-04 tetap memblokir M7-P01.
+
+M1 selesai untuk localhost; gate RC-05 lintas perangkat pada checkpoint M1 tetap `BLOCKED` dan ditunda oleh keputusan penutupan, bukan terbukti. M2, M2.1, M3, M3.1, M4, M4.1 dan M5 selesai pada closeout masing-masing; [M5](../../checkpoints/DAILY-M5/close-001.md) mengikat commit terintegrasi terbaru. M6 direncanakan dan belum dikerjakan; P05 menunggu D-15. M7-P01 tetap menunggu D-04; M7-P03 menerima gate UI M5 dan kelak handoff M6.
 
 ## Registry milestone
 
@@ -25,9 +29,10 @@ M1 selesai untuk localhost; gate RC-05 lintas perangkat pada checkpoint M1 tetap
 | M4 — Settings | achieved | [M4](milestones/M4-settings.md) · [closeout](../../checkpoints/DAILY-M4/close-001.md) | M1, M2, M2.1; preservasi M3/M3.1 bila UI/data tugas dikonsumsi | Handoff Settings, tema, Delete All dan account isolation ke M7 |
 | M4.1 — sentralisasi terarah | achieved | [M4.1](milestones/M4.1-code-centralization.md) · [closeout](../../checkpoints/DAILY-M4-1/close-001.md) · [ticket set](../../tickets/M4.1-code-centralization/README.md) | M4 closeout, audit ulang, konfirmasi skema/ERD/query C-01 | Owner final profil/transaksi akun, hasil Settings, dan token danger diserahkan ke M7; D-04 tetap terbuka |
 | M5 — compact cards dan task routes | achieved | [M5 context](milestones/M5-task-cards-routes.md) · [closeout](../../checkpoints/DAILY-M5/close-001.md) · [ticket set](../../tickets/M5-task-cards-routes/README.md) | M4.1 closeout; D-11/12/13/14; 04 CK PASS | Card summary, list/new/view/edit routes, modal Delete, selection actions dan Done menjadi baseline M7-P03 |
-| M7 — penerimaan dan perangkat kedua | planned; D-04 blocked; rekonsiliasi paket masih perlu | [M7](milestones/M7-delivery.md) | M1–M4.1; M5 achieved untuk P03; M6 TBD | Operasi LAN dan gate produk akhir |
+| M6 — batas modul dan CSP | planned; data gate pending | [M6](milestones/M6-structure-csp.md) · [audit](../../evidence/DAILY-M6-audit/baseline.md) | M5 closeout; D-15 untuk P05 | Owner browser/HTTP/test dan CSP; handoff regresi ke M7-P03 |
+| M7 — penerimaan dan perangkat kedua | planned; D-04 blocked; rekonsiliasi paket masih perlu | [M7](milestones/M7-delivery.md) | M1–M4.1; M5 achieved untuk P03; M6 closeout bila dilaksanakan | Operasi LAN dan gate produk akhir |
 
-Graf keadaan sekarang: `M1 → M2 → M2.1 → M3 → M3.1 → M4 → M4.1 → M5` sudah achieved; jalur M5 yang diterima ialah `P01 → {02, 03A}; 02 → 02-01 → 03B; {02, 02-01, 03A, 03B} → 03C → 04 → M5 closeout → M7-P03`. M6 belum punya scope/edge. M7 tetap memerlukan handoff jaringan M1/D-04; hubungan M6 dengan M7 harus direkonsiliasi sebelum ticket M7. D-07 dan D-08 sudah confirmed; D-04 tetap deferred/blocking M7. Tidak ada fixture produksi yang menunggu migrasi.
+Graf keadaan sekarang: `M1 → M2 → M2.1 → M3 → M3.1 → M4 → M4.1 → M5` sudah achieved; `M5 closeout → M6-P01 → {P02,P03} → {P04,P05} → P06 → M7-P03` adalah rencana, dengan D-15 sebelum P05 dan dependensi rinci di M6. M7 tetap memerlukan handoff jaringan M1/D-04; peta ticket M7 direkonsiliasi setelah closeout M6. D-07 dan D-08 sudah confirmed; D-04 tetap deferred/blocking M7. Tidak ada fixture produksi yang menunggu migrasi.
 
 ## Registry keputusan
 
@@ -46,6 +51,8 @@ Graf keadaan sekarang: `M1 → M2 → M2.1 → M3 → M3.1 → M4 → M4.1 → M
 | D-11 | confirmed visual direction and P01 planning fit/modal/route contract | [M5 card and route contract](decisions.md#d-11) | M5-P01–P04, M7-P03 |
 | D-12 | confirmed | [M5 schema/ERD/query boundary](decisions.md#d-12) | M5-P03A/P03B/P03C within approved scope |
 | D-13 | confirmed for bounded bulk Done; no schema change | [bulk Done query boundary](decisions.md#d-13) | M5-P03A/P03C within approved scope |
+| D-15 | proposed; explicit data confirmation pending | [M6 owner/data boundary](decisions.md#d-15--owner-m6-dan-batas-data) | M6-P05/P06, M7-P03 |
+| D-16 | proposed | [M6 CSP](decisions.md#d-16--csp-m6) | M6-P02/P06, M7-P03 |
 
 ## Rute perubahan
 

@@ -1,5 +1,17 @@
 # Decision Register — Daily
 
+## D-15 — owner M6 dan batas data
+
+- Status: `proposed`; basis `observed` [audit M6](../../evidence/DAILY-M6-audit/baseline.md) pada kode `3e449d01d4c63d622acabe5e1617ec33c0473584`, dan `documented` Project/Stack v4 serta M5 closeout.
+- Pertanyaan: dapatkah modul browser, HTTP, akun, tugas dan test diatur menurut owner tanpa mengubah alur atau query? Usulan: gunakan peta owner pada [M6](milestones/M6-structure-csp.md), ekstraksi hanya pada seam berkonsumen nyata, pertahankan sesi server dan perilaku M5. Pemindahan repository tidak boleh mengubah SQL, transaksi, filter, sort, paging atau hasilnya.
+- Dampak: M6-P01/P03/P04/P05/P06 dan M7-P03; import, static path, API, UI dan gate DB. Gate `AGENTS.md`: P05/ticket final yang menyentuh repository menunggu konfirmasi eksplisit skema/ERD/query [M6](milestones/M6-structure-csp.md#gate-data-yang-perlu-konfirmasi). Revisi material memerlukan konfirmasi baru.
+
+## D-16 — CSP M6
+
+- Status: `proposed`; basis `observed` tiga pelanggaran inline style, header CSP belum ada, dan probe Quill terbatas dalam [audit M6](../../evidence/DAILY-M6-audit/baseline.md#audit-csp).
+- Pertanyaan: bagaimana mengaktifkan policy tanpa merusak UI/Quill? Usulan: pindahkan inline style ke CSS class, uji policy same-origin melalui Report-Only pada alur nyata, lalu enforce setelah violation relevan bersih. Kandidat directive audit adalah titik awal untuk diuji, bukan policy final. Jangan gunakan `unsafe-inline`/`unsafe-eval` untuk menyembunyikan kegagalan. Trusted Types enforcement di luar M6.
+- Dampak: M6-P02/P06, header HTTP dan asset browser; verifikasi Chromium meliputi auth, Settings, list, editor, dialog, semua mode Quill terpakai, dan event `securitypolicyviolation`. Jika policy memblokir alur, tahan enforce dan revisi rancangan.
+
 ## D-14 — M5 03B/03C confirmation handoff correction
 
 - Source binding: code repository `https://github.com/mission-fsd-22/to-do-list`, commit `3e449d01d4c63d622acabe5e1617ec33c0473584`.
