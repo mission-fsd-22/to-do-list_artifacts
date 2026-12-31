@@ -1,6 +1,6 @@
 # DAILY-M7-02 — operasi dan pemulihan MySQL
 
-- State: `planned`; batch M7-P02; sumber kode awal `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`; gunakan commit 05 saat GO.
+- State: `awaiting_review`; batch M7-P02; sumber kode awal `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`; implementasi `6ced8e6e115f8c1d31637b67b0e23b42c4c71701` pada [GO-001](../../checkpoints/DAILY-M7-02/go-001.md).
 - Authority: M7, [D-17](../../contexts/implementation/decisions.md#d-17--uuid-ids-for-m7), Stack v5, M2.1/M4.1 closeout. Dependency: 05 dan owner operasi sebelumnya. H-M7-02 → 03.
 - Activation: `active-in-this-ticket` untuk prosedur operator yang dilatih, tanpa endpoint aplikasi baru. Reuse: migrator/health/fixture existing. Legacy: forbidden. SQL: tidak mengubah skema/query aplikasi; dump/restore adalah operasi data uji disposable. Empty state: DB baru bermigrasi tanpa akun/tugas, health ready; DB hilang/gagal harus gagal jujur.
 
