@@ -1,0 +1,12 @@
+GET /: 200
+GET /login: 200
+GET /new: 200
+GET /main.js: 200
+GET /vendor/quill/quill.js: 200
+GET /vendor/quill/missing.js: 404
+GET /missing.css: 404
+GET /health: 200
+GET /api/profile: 401
+GET /api/tasks: 401
+POST /api/tasks: 403
+POST /api/tasks: 415
