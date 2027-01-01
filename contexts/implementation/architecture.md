@@ -1,6 +1,6 @@
 # Architecture Overview — Daily
 
-Keputusan transport terkini untuk M7: [D-04](decisions.md#d-04) dan Stack v5 memilih HTTP pada LAN yang sama melalui IPv4 laptop. M7-P01 memiliki bind/firewall dan bukti perangkat kedua; P03 memeriksa integrasi. Rujukan HTTPS di handoff M1–M6 di bawah adalah historis.
+Keputusan transport M7: [D-04](decisions.md#d-04) dan Stack v5 memilih HTTP pada LAN yang sama melalui IPv4 laptop. [M7 closeout](../../checkpoints/DAILY-M7/close-001.md) menerima bind, perangkat kedua, UUID, pemulihan dan gate integrasi pada commit kode `a34e7e7a59df67e35455b68841aa63aeed050aba`. Rujukan HTTPS serta pekerjaan P01–P03 yang masih menunggu di handoff lama di bawah adalah historis.
 
 ## Arah M6 setelah M5
 

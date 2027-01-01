@@ -1,8 +1,8 @@
 # Verifikasi dan readiness — Daily
 
-## M7 transport update — current
+## M7 acceptance — current
 
-D-04 dan Stack v5 menetapkan HTTP pada LAN yang sama melalui IPv4 laptop. M7-P01 tidak lagi menunggu keputusan HTTPS/sertifikat dan dapat diticketkan; akses nyata dari perangkat kedua, bind/firewall, login/logout, cookie tanpa `Secure`, dan data bersama belum dibuktikan. Trafik login, cookie sesi, dan tugas tidak terenkripsi. Catatan HTTPS di bawah adalah riwayat gate sebelum keputusan ini, bukan kriteria penerimaan M7 saat ini.
+[M7 closeout](../../checkpoints/DAILY-M7/close-001.md) menetapkan `achieved` pada commit kode `a34e7e7a59df67e35455b68841aa63aeed050aba`. Lima ticket approved/CK `PASS`; gate M7-03 membuktikan UI/API/DB/CSP, akses nyata perangkat kedua melalui HTTP LAN, UUID dan latihan pemulihan. Node sistem host 24.24.0 terverifikasi sesudah gate; advisori Quill ditutup untuk jalur Delta yang dipakai dengan batas penilaian ulang. Trafik login, cookie sesi, dan tugas tetap tidak terenkripsi di LAN. Bagian M1–M6 dan peta ticket lama di bawah adalah rekam keadaan saat perencanaan atau gate masing-masing dibuat.
 
 ## Gate M6 — achieved
 
@@ -85,14 +85,14 @@ Jika akses LAN, kebijakan sesi, atau perubahan Stack Context membuat kontrak M1 
 | M4.1 | `achieved` | [Closeout](../../checkpoints/DAILY-M4-1/close-001.md): ticket 01–03 approved, CK `PASS`; gate integrasi lint, format, Chromium desktop/mobile, API/DB disposable, source comparison dan handoff owner M7 pada commit final. |
 | M5 | `achieved` | [Closeout](../../checkpoints/DAILY-M5/close-001.md): enam ticket approved, CK `PASS`; gate integrasi source/route/action, lint, format, Chromium desktop/mobile dan API/DB disposable pada commit `3e449d01d4c63d622acabe5e1617ec33c0473584`. |
 | M6 | `achieved` | [Closeout](../../checkpoints/DAILY-M6/close-001.md): enam ticket approved, final CK `PASS`; enforced CSP dan gate kualitas/API/DB/UI pada commit `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`. |
-| M7 | `planned`; P04/P01 ticket-ready | P04 dokumen error dimulai lebih dulu; P05 UUID menurut D-17 kemudian P02 backup/restore pada skema akhir. P01 memakai D-04 HTTP LAN dan menunggu bukti perangkat kedua; P03 menerima seluruh handoff untuk gate akhir. Handoff M5/M6 telah direkonsiliasi. |
+| M7 | `achieved` | [Closeout](../../checkpoints/DAILY-M7/close-001.md): lima ticket approved dan CK `PASS`, termasuk perangkat kedua, pemulihan, UUID, dokumen error dan gate akhir. |
 | Aturan hari M3 | `confirmed` untuk acuan perangkat | D-07; batas hari dan matriks query tetap menjadi bukti M3-P01/P02. |
-| Quill M2 | bounded path verified | M2-05 GO-002/CK-001 membuktikan validasi Delta, pemuatan lokal dan kegagalan aset pada scope M2; D-09 tetap perlu penilaian ulang untuk rilis/perangkat kedua. |
+| Quill M2/M7 | bounded path verified and accepted | M2-05 membuktikan validasi Delta; M6 menguji sink dan CSP; [disposisi M7](../../checkpoints/DAILY-M7/quill-advisory-001.md) menutup temuan untuk jalur yang dipakai. Ekspor HTML memicu penilaian ulang. |
 | M2.1 sentralisasi | achieved | [Closeout](../../checkpoints/DAILY-M2-1/close-001.md) pada commit `7e511fc6b3c062bcab434b1cd126508446bb634d`, seluruh ticket 01–05 CK `PASS`; audit C-01–07 di [laporan audit](../../evidence/DAILY-M2-1-audit/audit-report.md). |
-| Jaringan M7 / P01 | `ticket-ready`; bukti pending | D-04 memilih HTTP LAN melalui IPv4 laptop; bind/firewall, cookie tanpa Secure, dan perangkat kedua belum dibuktikan. P04/P05 dapat berjalan tanpa jalur ini. |
-| Dokumen error M7 / P04 | `ticket-ready` | Owner route/registry/page HTTP dan regresi API JSON/CSP dari M6; cakupan status dan teks dirinci di ticket. UI sumber Daily tidak memiliki halaman error yang setara, sehingga catat area ini sebagai tambahan delivery, bukan perbandingan HTML palsu. |
-| UUID M7 / P05 | `planned` | D-17 telah mengonfirmasi skema/ERD/query dan aturan migrasi awal; ticket tetap menampilkan kembali skema dan dampak query yang sudah disetujui. Bukti DB disposable, FK, isolasi akun, UUID route/API/UI diperlukan sebelum P02. |
-| Operasi M7 / P02 | `planned`, sesudah P05 | Backup/restore skema UUID akhir, startup, health, versi paket aktual dan penanganan DB gagal perlu bukti. |
+| Jaringan M7 / P01 | `achieved` | D-04 HTTP LAN, bind dan sesi pada perangkat kedua nyata diterima di [CK-002](../../feedback/DAILY-M7-01-ck-002.md). |
+| Dokumen error M7 / P04 | `achieved` | Route/registry/page HTTP, API JSON/CSP, dan Chromium diterima di [CK-001](../../feedback/DAILY-M7-04-ck-001.md). |
+| UUID M7 / P05 | `achieved` | Migrasi awal UUID, relasi, isolasi dan route/API/UI diterima di [CK-001](../../feedback/DAILY-M7-05-ck-001.md). |
+| Operasi M7 / P02 | `achieved` | Backup/restore UUID disposable, startup, health dan penanganan DB gagal diterima di [CK-001](../../feedback/DAILY-M7-02-ck-001.md). |
 
 | Batas | Verifikasi minimum dan kegagalan gate |
 | --- | --- |
@@ -106,4 +106,4 @@ Jika akses LAN, kebijakan sesi, atau perubahan Stack Context membuat kontrak M1 
 
 Riset lanjutan: `R-05` (`answered`, confidence tinggi untuk batas repo): inspeksi `src/app.js`, migrasi akun/sesi, `src/ui/*`, `tests/*` dan package metadata menunjukkan M1 telah diimplementasi tetapi belum ada tugas/Settings; dampak klasifikasi hybrid dan preservasi M1. `R-06` (`planned`): keputusan kalender D-07, dibuktikan dengan kasus hari batas dan zona dua perangkat sebelum M3-P01. `R-07` (`planned`): advisory, distribusi dan validasi Quill D-09 sebelum editor produksi. `R-08` (`planned`): bind/firewall HTTP LAN, perangkat kedua dan pemulihan MySQL sebelum M7. Klaim versi atau keamanan yang dapat berubah harus diperiksa ulang pada versi yang benar-benar dipasang saat ticket/gate, bukan diturunkan dari prototipe.
 
-Readiness per milestone: M2, M2.1, M3, M3.1, M4, M4.1, M5 and M6 are `achieved` through their linked closeouts above. M7 remains `planned`: the package map is reconciled and P04 can be ticketed first, while HTTP LAN implementation and second-device evidence still block the final gate. Implementation Context v26 changes the M7 planning order without changing code or the M5/M6 contracts. Changes to source context, prototype, session, schema, or day/network transport decisions require reconciliation before the affected downstream work.
+Readiness per milestone: M2, M2.1, M3, M3.1, M4, M4.1, M5, M6 dan M7 adalah `achieved` menurut closeout masing-masing. M7 menerima bukti HTTP LAN dan perangkat kedua pada gate akhir; [closeout M7](../../checkpoints/DAILY-M7/close-001.md) mengikat keputusan yang berlaku. Perubahan baru pada sumber konteks, prototipe, sesi, skema, hari atau transport jaringan perlu dinilai terhadap batas yang telah diterima.

@@ -1,6 +1,6 @@
 # DAILY-M7 — delivery dan penerimaan
 
-- Status: `planned`, revisi 3 (`DAILY-M7-04` AM-M7-04-01; `DAILY-M7-03` AM-M7-03-01); sumber kode `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`.
+- Status: `achieved` menurut [M7 closeout](../../checkpoints/DAILY-M7/close-001.md), revisi set 3 (`DAILY-M7-04` AM-M7-04-01; `DAILY-M7-03` AM-M7-03-01); sumber kode perencanaan `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`, commit integrasi diterima `a34e7e7a59df67e35455b68841aa63aeed050aba`. Semua lima ticket `approved` dengan CK akhir `PASS`.
 - Authority: [Project v4](../../contexts/project/project-v4.md), [Stack v5](../../contexts/stack/stack-v5.md), [Implementation v26](../../contexts/implementation/index.md), [M7](../../contexts/implementation/milestones/M7-delivery.md), [D-04/D-07/D-08/D-10/D-11/D-15/D-16/D-17](../../contexts/implementation/decisions.md), [M5](../../checkpoints/DAILY-M5/close-001.md) dan [M6](../../checkpoints/DAILY-M6/close-001.md) closeout, `AGENTS.md`, `requirements/UI/daily-workspace-quill-v12.html`.
 - Quality authority: D-10 dan konfigurasi repo (`npm run lint`, `npm run format:check`, `npm test`, `npm run test:db`). Tidak ada ticket setup tooling. Lint dan format adalah dua hasil terpisah untuk ticket kode yang mengubah file cakupannya; dokumentasi saja tidak perlu menjalankannya.
 
@@ -79,5 +79,5 @@ Security readiness: SR-M7-01 `implement-now` batas sesi HttpOnly/SameSite/Origin
 
 01 hanya memeriksa UI akun/tugas yang diperlukan untuk membuktikan perangkat kedua, bukan matriks visual. 05 memeriksa route UI yang menerima UUID, tanpa recapture seluruh tema. 02 tidak mengubah UI. 04 menangkap halaman error sendiri. 03 membandingkan sampel desktop/mobile pada data sepadan dan mengacu pada bukti historis M5/M6 untuk area tak berubah, menyebut commit artefak/path/blob bila dipakai sebagai bukti immutable. Tidak ada produk kartesius semua route × lebar × tema × state per ticket. Setiap checkpoint mencatat SHA kode, command/hasil, lingkungan/viewport untuk capture baru, `sumber → owner → AC → observasi`, dan beda sengaja. CK memeriksa bukti terfokus dan mengulang hanya jika ada gap konkret. DB fixture disposable; pengujian DB tidak dijalankan serentak terhadap schema yang sama.
 
-Next eligible: 04 (prioritas), 05, 01. 02 sesudah 05; 03 sesudah seluruh handoff. Perangkat kedua yang tidak tersedia membuat 01/03 belum lulus, bukan bukti simulasi.
+Urutan historis: 04 (prioritas), 05, 01; 02 sesudah 05; 03 sesudah seluruh handoff. Handoff dan bukti perangkat kedua selesai sebagaimana dicatat di [closeout](../../checkpoints/DAILY-M7/close-001.md).
 

@@ -113,6 +113,7 @@ Keputusan berikut membatasi bentuk implementasi, bukan menentukan endpoint, tabe
 ## D-04
 
 - Pertanyaan: Bagaimana Daily diakses perangkat kedua dalam scope delivery?
+- Rekonsiliasi M7: [01 CK-002](../../feedback/DAILY-M7-01-ck-002.md) dan [03 CK-001](../../feedback/DAILY-M7-03-ck-001.md) menerima bukti HTTP LAN dari perangkat kedua nyata. [M7 closeout](../../checkpoints/DAILY-M7/close-001.md) menutup gate delivery ini; uraian implementasi yang masih menunggu di bawah adalah konteks keputusan saat dibuat.
 - Status: `confirmed` untuk HTTP LAN menurut instruksi langsung peminta; implementasi dan bukti perangkat kedua belum ada.
 - Bukti: peminta menetapkan laptop menjalankan `npm start`, perangkat kedua pada jaringan yang sama membuka IPv4 laptop, dan scope Daily hanya sampai HTTP. [Stack v5](../stack/stack-v5.md) menggantikan pilihan HTTPS v4 untuk delivery M7. Checkpoint M1 dan dokumen historis tetap merekam batas localhost/HTTPS saat dibuat.
 - Keputusan: M7-P01 menyediakan jalur `http://<IPv4-laptop>:<port>` di LAN yang sama, dengan bind ke antarmuka jaringan dan akses firewall yang sesuai. Tidak ada terminasi TLS atau sertifikat. Cookie sesi pada HTTP tidak memakai atribut `Secure`; pertahankan `HttpOnly`, `SameSite`, validasi Origin, masa sesi dan otorisasi akun yang ada. Trafik login, cookie dan tugas tidak terenkripsi; batasi penggunaan ke LAN yang dipercaya dan jangan membuka port ke internet. `npm start` menjadi perintah harian setelah konfigurasi awal. Ini bukan klaim bahwa akses perangkat kedua sudah berfungsi.
@@ -150,6 +151,7 @@ Keputusan berikut membatasi bentuk implementasi, bukan menentukan endpoint, tabe
 ## D-09
 
 - Pertanyaan: Bagaimana Quill dan rincian tidak tepercaya dibawa ke produksi?
+- Rekonsiliasi M7: [disposisi advisori Quill](../../checkpoints/DAILY-M7/quill-advisory-001.md) menerima jalur Delta yang digunakan setelah review sink dan CSP M6. Ekspor HTML Quill atau perubahan jalur render membuka penilaian kembali; uraian proposal di bawah adalah konteks sebelum bukti implementasi.
 - Status: `proposed` untuk jalur distribusi/validasi tepat; klaim `documented` untuk Quill 2.0.3 dan advisory ekspor HTML di [Stack v3](../stack/stack-v3.md#cross-stack-behavior-and-trade-offs), `observed` untuk CDN pada prototipe.
 - Batas: simpan Delta terstruktur, validasi input backend dan render tanpa mempercayai ekspor HTML. Sebelum M2-P03/P04 diaktifkan, periksa advisory versi terpasang, jalur pemuatan pada lingkungan lokal/LAN dan perilaku bila editor tak tersedia. Pemeriksaan dapat mengubah rincian ticket, bukan memilih stack baru diam-diam.
 - Dampak: M2-P01/P03/P04/P05 dan gate keamanan M7.
