@@ -1,6 +1,6 @@
 # Stack Context — Daily To-Do List
 
-Revisi v5, terikat commit kode `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`: peminta memilih HTTP pada LAN yang sama melalui IPv4 laptop sebagai batas delivery Daily. Pilihan HTTPS di v4 tidak berlaku untuk M7; catatan M1–M6 di bawah tetap historis.
+Revisi v5, direkonsiliasi dengan commit kode `a34e7e7a59df67e35455b68841aa63aeed050aba`: peminta memilih HTTP pada LAN yang sama melalui IPv4 laptop sebagai batas delivery Daily. Pilihan HTTPS di v4 tidak berlaku untuk M7; catatan M1–M6 di bawah tetap historis.
 
 ## Project Baseline and Decision Boundary
 
@@ -47,7 +47,7 @@ Saat Daily dibuka pada layar ponsel atau desktop, nama dan jabatan dari DB, hari
 | HTML | Living Standard | Struktur antarmuka browser |
 | CSS | Web platform standards | Tata letak responsif dan tema |
 | JavaScript | ECMAScript 2026; fitur dibatasi dukungan browser/Node.js 24 | Perilaku antarmuka dan backend |
-| Node.js | 24.24.0 LTS | Runtime backend lokal; pembaruan dari 24.19.0 yang terpasang |
+| Node.js | 24.24.0 LTS | Runtime backend lokal; terverifikasi pada host M7 |
 | Express | 5.3.0 | Server aplikasi dan batas permintaan browser |
 | MySQL Community Server dengan InnoDB | 8.4.13 LTS | Penyimpanan bersama akun, profil, dan tugas |
 | mysql2 | 3.27.0 | Penghubung Node.js ke MySQL |
@@ -84,7 +84,7 @@ Browser berkomunikasi dengan backend, dan hanya backend yang berbicara dengan My
 
 Simulasi implementasi: pengguna masuk dari ponsel, backend memeriksa kredensial dan memberikan sesi, lalu memuat profil serta tugas miliknya dari MySQL. Pengguna lain pada perangkat kedua mengubah tugas miliknya; transaksi tidak menimpa perubahan akun pertama. Kedua perangkat kemudian menampilkan status Done, rincian Delta, dan hasil filter yang sesuai. Simulasi ini menetapkan bukti yang perlu dicari, bukan membuktikan hasil implementasi.
 
-Autentikasi buatan sendiri adalah keputusan pengguna untuk cakupan sederhana. Detail hash kata sandi, masa sesi, cookie, perlindungan permintaan tetap harus dirancang dan diuji. Pada HTTP LAN, cookie sesi tidak memakai atribut Secure dan trafik login/sesi tidak terenkripsi. Quill dipilih untuk data Delta seperti prototipe; fitur ekspor HTML yang memiliki advisory tidak menjadi dasar rendering tepercaya. Implementasi harus memeriksa jalur tampilan rincian serta pembaruan advisori sebelum rilis.
+Autentikasi buatan sendiri adalah keputusan pengguna untuk cakupan sederhana. Pemeriksaan M7 mencakup sesi, cookie, pembatasan permintaan, dan pemisahan data akun pada jalur implementasi. Pada HTTP LAN, cookie sesi tidak memakai atribut Secure dan trafik login/sesi tidak terenkripsi. Quill dipilih untuk data Delta seperti prototipe; fitur ekspor HTML yang memiliki advisori tidak menjadi dasar rendering tepercaya. Jalur Delta dan CSP yang digunakan telah diperiksa, sedangkan advisori paket tetap dipantau.
 
 Playwright Test bersama Chromium yang versinya sesuai menjadi sarana pengujian ujung ke ujung melalui browser: menjalankan tindakan pengguna, menegaskan keadaan UI, dan memeriksa respons aplikasi setelah alur akun, tugas, pencarian, profil, serta tema. Pembandingan screenshot melengkapi asersi fungsional untuk responsivitas dan perubahan tampilan. Kedua jenis pemeriksaan membutuhkan keadaan data yang dapat diulang; screenshot juga membutuhkan lingkungan render yang konsisten. Pengujian browser tidak menggantikan pemeriksaan backend untuk aturan otorisasi dan transaksi atau uji nyata dari perangkat kedua.
 
@@ -100,13 +100,13 @@ Playwright Test bersama Chromium yang versinya sesuai menjadi sarana pengujian u
 | [CD-06](#cd-06-penemuan-tugas-menurut-waktu-dan-kriteria) | Buat tugas hari ini, mendatang, terlambat, dan Done; gabungkan pencarian, filter, dan urutan. | Hasil sesuai SC-02, SC-06, SC-11 pada tanggal yang sama di perangkat uji. |
 | [CD-07](#cd-07-profil-dan-antarmuka-responsif) | Jalankan alur halaman utama dan Settings di Chromium pada lebar ponsel dan desktop; ganti tema dan bandingkan screenshot pada keadaan data yang sama. | Nama, jabatan, hari/tanggal, navigasi, dan tema tetap terlihat dan dapat digunakan; perubahan visual yang tidak diharapkan muncul pada hasil perbandingan untuk ditinjau. |
 
-Risiko tersisa: jangkauan HTTP LAN belum diuji dari perangkat kedua dan trafik login/sesi/tugas tidak terenkripsi; pembaruan keamanan Node.js sebelum melayani perangkat lain serta strategi backup dan pemulihan masih perlu dibuktikan. Aturan hari lokal perangkat sudah ditetapkan dan diuji pada M3/M3.1. Pemilihan stack tidak menggantikan uji implementasi.
+Rekonsiliasi M7: akses HTTP LAN dari perangkat kedua nyata, sesi dan data tersimpan, serta latihan backup/restore MySQL UUID dibuktikan dalam [gate M7-03](../../feedback/DAILY-M7-03-ck-001.md) dan handoff pemiliknya. Node sistem host telah terverifikasi pada 24.24.0. Risiko transport HTTP tetap: login, cookie sesi, dan tugas tidak terenkripsi di LAN. Temuan Quill 2.0.3 pada ekspor HTML ditutup untuk jalur Delta Daily yang digunakan, dengan pemicu penilaian ulang tercatat pada [keputusan advisori](../../checkpoints/DAILY-M7/quill-advisory-001.md). Aturan hari lokal perangkat sudah ditetapkan dan diuji pada M3/M3.1.
 
 ## Deferred Decisions and Implementation Handoff
 
 Implementation Context menentukan batas komponen, kontrak antarmuka, aturan validasi, skema dan transaksi, pengelolaan sesi, konfigurasi HTTP LAN, penanganan kesalahan, serta cara pemeriksaan. Untuk Playwright, tentukan alur browser dan asersi perilaku yang mewakili case, ukuran layar, keadaan data, pengelolaan screenshot acuan, dan lingkungan render yang konsisten. Konfirmasi apakah data demo `localStorage` harus dipindahkan diperlukan hanya bila ada data yang memang harus dipertahankan. Tidak ada layanan database terkelola atau ekspor JSON wajib dalam baseline ini.
 
-Sebelum uji lintas perangkat, perbarui Node.js pada lini 24 LTS dan buktikan server lokal dapat diakses dari perangkat kedua pada jaringan yang sama melalui IPv4 laptop. Pantau advisory Quill dan mysql2 pada versi yang benar-benar dipasang. [Supporting Stack Context](supporting-stack-v5.md) memuat sumber, alternatif, ledger cakupan, serta batas keputusan ini.
+M7 membuktikan akses dari perangkat kedua melalui IPv4 laptop dan pembaruan Node host pada lini 24 LTS. Pantau advisori paket pada versi yang benar-benar dipasang dan nilai ulang Quill bila ekspor HTML atau jalur render berubah. [Supporting Stack Context](supporting-stack-v5.md) memuat sumber, alternatif, ledger cakupan, serta batas keputusan ini.
 
 ## Metode audit sentralisasi kode pasca milestone
 

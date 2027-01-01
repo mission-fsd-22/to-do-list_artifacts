@@ -2,7 +2,7 @@
 
 Current revision: v4 · Format: `create-project-context@v3` · Status: `ready`
 
-Reconciled with [M3.1 closeout](../../checkpoints/DAILY-M3-1/close-001.md) at code commit `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f`; product scope, acceptance basis, and revision are unchanged.
+Reconciled with [M7-03 acceptance](../../feedback/DAILY-M7-03-ck-001.md) at code commit `a34e7e7a59df67e35455b68841aa63aeed050aba`; product scope, acceptance basis, and revision are unchanged. The [supporting record](supporting-project-v4.md#handoff-to-stack-context) records the M7 evidence and later operational decisions.
 
 - [Project request](project-v4.md)
 - [Supporting review record](supporting-project-v4.md)

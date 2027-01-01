@@ -1,6 +1,8 @@
 # Stack Context
 
-Current revision: v5 · Format: `create-stack-context@v5` · Status: `ready` · Source-code commit: `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`
+Current revision: v5 · Format: `create-stack-context@v5` · Status: `ready` · Source-code commit: `a34e7e7a59df67e35455b68841aa63aeed050aba`
+
+[M7 execution reconciliation](supporting-stack-v5.md#m7-execution-reconciliation) records device, recovery, UUID, CSP, Quill, and Node 24.24.0 evidence without changing the selected stack.
 
 - [Stack Context](stack-v5.md)
 - [Supporting review record](supporting-stack-v5.md)
