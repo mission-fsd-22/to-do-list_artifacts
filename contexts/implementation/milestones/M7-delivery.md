@@ -2,7 +2,7 @@
 
 Keputusan pasca-review untuk temuan Quill 2.0.3: [advisori ditutup untuk penggunaan Daily dalam scope M7](../../../checkpoints/DAILY-M7/quill-advisory-001.md), dengan kondisi pembukaan kembali dan gap paket upstream tetap tercatat. Keputusan ini tidak mengubah hasil historis M7-02/M7-03 atau status milestone.
 
-Pembaruan Node: [uji kompatibilitas 24.24.0 lulus, tetapi pemasangan sistem masih memerlukan Administrator](../../../checkpoints/DAILY-M7/node-24-upgrade-attempt-001.md). Status patch runtime sistem tetap terbuka.
+Pembaruan Node: [pemasangan sistem 24.24.0 terverifikasi dan gap patch host ditutup](../../../checkpoints/DAILY-M7/node-24-upgrade-complete-001.md); [percobaan awal tanpa Administrator](../../../checkpoints/DAILY-M7/node-24-upgrade-attempt-001.md) tetap sebagai riwayat.
 
 Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit handoff M6: `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`. Baseline perencanaan awal M7: `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f`.
 
