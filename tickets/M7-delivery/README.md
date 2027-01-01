@@ -12,7 +12,7 @@
 | [DAILY-M7-05](DAILY-M7-05.md) | UUID awal untuk akun, sesi, tugas dan seluruh konsumennya | approved | D-17, M6 closeout | 2; paralel aman dengan 01/04 |
 | [DAILY-M7-01](DAILY-M7-01.md) | Jalur HTTP IPv4 LAN dan sesi perangkat kedua | approved | D-04, M1-P05 | paralel aman dengan 04/05; perubahan file bersama diserialkan |
 | [DAILY-M7-02](DAILY-M7-02.md) | Petunjuk operasi dan latihan backup/restore UUID | approved | 05, M2.1/M4.1 closeout | 3; paralel dengan 01 |
-| [DAILY-M7-03](DAILY-M7-03.md) | Gate penerimaan terintegrasi, ledger defisiensi dan koreksi assertion UUID terbatas (AM-M7-03-01) | awaiting_review · revisi 2 · GO-001 | 01, 02, 04, 05, M5/M6 closeout | 4 |
+| [DAILY-M7-03](DAILY-M7-03.md) | Gate penerimaan terintegrasi, ledger defisiensi dan koreksi assertion UUID terbatas (AM-M7-03-01) | approved · revisi 2 · CK-001 PASS | 01, 02, 04, 05, M5/M6 closeout | 4 |
 
 04 dipisah karena kontrak respons dokumen; 05 karena migrasi/identitas; 01 karena transport perangkat; 02 karena prosedur pemulihan pada skema final; 03 karena keputusan penerimaan. Masing-masing punya hasil dan kegagalan berbeda. Tambahan biaya validasi dibatasi ke satu bukti jalur pemilik dan regresi langsung; 03 mengonsumsi bukti itu dan hanya mengulang sampel integrasi pada revisi akhir. Tidak ada ticket tersendiri untuk test/evidence atau repair hipotetis. GO/CK/CFC/HMN mengikuti Review Contract per ticket.
 
@@ -80,3 +80,4 @@ Security readiness: SR-M7-01 `implement-now` batas sesi HttpOnly/SameSite/Origin
 01 hanya memeriksa UI akun/tugas yang diperlukan untuk membuktikan perangkat kedua, bukan matriks visual. 05 memeriksa route UI yang menerima UUID, tanpa recapture seluruh tema. 02 tidak mengubah UI. 04 menangkap halaman error sendiri. 03 membandingkan sampel desktop/mobile pada data sepadan dan mengacu pada bukti historis M5/M6 untuk area tak berubah, menyebut commit artefak/path/blob bila dipakai sebagai bukti immutable. Tidak ada produk kartesius semua route × lebar × tema × state per ticket. Setiap checkpoint mencatat SHA kode, command/hasil, lingkungan/viewport untuk capture baru, `sumber → owner → AC → observasi`, dan beda sengaja. CK memeriksa bukti terfokus dan mengulang hanya jika ada gap konkret. DB fixture disposable; pengujian DB tidak dijalankan serentak terhadap schema yang sama.
 
 Next eligible: 04 (prioritas), 05, 01. 02 sesudah 05; 03 sesudah seluruh handoff. Perangkat kedua yang tidak tersedia membuat 01/03 belum lulus, bukan bukti simulasi.
+
