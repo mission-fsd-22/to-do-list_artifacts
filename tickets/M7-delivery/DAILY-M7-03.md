@@ -1,6 +1,6 @@
 # DAILY-M7-03 — gate penerimaan Daily
 
-- State: `planned`; batch M7-P03; sumber kode awal `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`, gate memakai commit integrasi aktual.
+- State: `planned`; revisi 2 (`AM-M7-03-01`); batch M7-P03; sumber kode awal `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`, gate memakai commit integrasi aktual.
 - Authority: Project v4 SC-01–06/09–12, [M7](../../contexts/implementation/milestones/M7-delivery.md), M5/M6 closeout, D-04/D-07/D-08/D-11/D-16/D-17, AGENTS.md. Dependencies: 01/02/04/05 approved dan M5/M6 handoff. Activation: `not-applicable` (gate bukti). Reuse: R-M7-02/03 existing owners. Legacy: forbidden. SQL: tidak mengubah struktur/query; DB dua akun disposable untuk uji. Empty state: akun baru/list kosong dan hasil filter kosong harus tetap jujur.
 
 ## Outcome, entrypoint dan endpoint
@@ -31,3 +31,9 @@ Sumber HTML tetap utuh. Variasi M5 yang sudah disetujui (cards, routes, selectio
 | AC-05 / RC-03-05 | `npm run lint` dan `npm run format:check` lulus terpisah pada commit akhir untuk kode dalam cakupan; D-10. | Dua hasil command terpisah. |
 
 P03 tidak menulis fitur baru. Test akhir cukup satu run suite per commit integrasi yang diuji, satu matriks UI **representatif** dan pemeriksaan bukti pendahulu; tidak mensyaratkan screenshot semua kombinasi. CK dapat memeriksa artefak dan rerun hanya untuk gap. Kegagalan masuk ledger dengan pemilik/tindak lanjut; keputusan acceptance mengikuti Project Context, tidak diasumsikan dari test hijau saja.
+
+## AM-M7-03-01 — assertion visual mengikuti UUID
+
+- Keputusan pengguna setelah [ledger preflight](../../evidence/DAILY-M7-03-preflight-001/gate-ledger.md): perbaiki assertion URL numerik lama di `tests/ui-live-visual.spec.js` agar menerima URL UUID, jalankan `npm test` sampai lulus pada commit akhir, jalankan ulang validasi ticket, perbarui ledger, lalu buat checkpoint GO `READY_FOR_CK`.
+- Revisi edit scope terbatas pada assertion test tersebut dan bukti/ledger gate. `RC-03-02` tetap mewajibkan suite Chromium dan DB pada commit akhir; `RC-03-05` tetap mewajibkan lint/format terpisah. Tidak ada fitur baru, perubahan kode produksi, skema, migrasi, query, UI sumber, atau perilaku otorisasi.
+- Hasil dan state preflight tetap historis. Handoff perangkat kedua dari 01 dan observasi Xiaomi 13T pada commit `6ced8e6e115f8c1d31637b67b0e23b42c4c71701` dapat dirujuk bila diff final hanya mengubah assertion test dan tidak dapat memengaruhi runtime; GO tetap harus menjalankan validasi commit akhir dan menjelaskan keterpakaiannya. Bila ada perubahan runtime atau gap baru, kumpulkan bukti baru atau kembalikan keputusan ke pemiliknya.
