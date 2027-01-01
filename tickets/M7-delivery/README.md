@@ -12,7 +12,7 @@
 | [DAILY-M7-05](DAILY-M7-05.md) | UUID awal untuk akun, sesi, tugas dan seluruh konsumennya | approved | D-17, M6 closeout | 2; paralel aman dengan 01/04 |
 | [DAILY-M7-01](DAILY-M7-01.md) | Jalur HTTP IPv4 LAN dan sesi perangkat kedua | approved | D-04, M1-P05 | paralel aman dengan 04/05; perubahan file bersama diserialkan |
 | [DAILY-M7-02](DAILY-M7-02.md) | Petunjuk operasi dan latihan backup/restore UUID | approved | 05, M2.1/M4.1 closeout | 3; paralel dengan 01 |
-| [DAILY-M7-03](DAILY-M7-03.md) | Gate penerimaan terintegrasi, ledger defisiensi dan koreksi assertion UUID terbatas (AM-M7-03-01) | planned · revisi 2 | 01, 02, 04, 05, M5/M6 closeout | 4 |
+| [DAILY-M7-03](DAILY-M7-03.md) | Gate penerimaan terintegrasi, ledger defisiensi dan koreksi assertion UUID terbatas (AM-M7-03-01) | awaiting_review · revisi 2 · GO-001 | 01, 02, 04, 05, M5/M6 closeout | 4 |
 
 04 dipisah karena kontrak respons dokumen; 05 karena migrasi/identitas; 01 karena transport perangkat; 02 karena prosedur pemulihan pada skema final; 03 karena keputusan penerimaan. Masing-masing punya hasil dan kegagalan berbeda. Tambahan biaya validasi dibatasi ke satu bukti jalur pemilik dan regresi langsung; 03 mengonsumsi bukti itu dan hanya mengulang sampel integrasi pada revisi akhir. Tidak ada ticket tersendiri untuk test/evidence atau repair hipotetis. GO/CK/CFC/HMN mengikuti Review Contract per ticket.
 

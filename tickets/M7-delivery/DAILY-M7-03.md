@@ -1,6 +1,6 @@
 # DAILY-M7-03 — gate penerimaan Daily
 
-- State: `planned`; revisi 2 (`AM-M7-03-01`); batch M7-P03; sumber kode awal `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`, gate memakai commit integrasi aktual.
+- State: `awaiting_review` pada [GO-001](../../checkpoints/DAILY-M7-03/go-001.md), kode `a34e7e7a59df67e35455b68841aa63aeed050aba`; revisi 2 (`AM-M7-03-01`); batch M7-P03; sumber kode awal `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`.
 - Authority: Project v4 SC-01–06/09–12, [M7](../../contexts/implementation/milestones/M7-delivery.md), M5/M6 closeout, D-04/D-07/D-08/D-11/D-16/D-17, AGENTS.md. Dependencies: 01/02/04/05 approved dan M5/M6 handoff. Activation: `not-applicable` (gate bukti). Reuse: R-M7-02/03 existing owners. Legacy: forbidden. SQL: tidak mengubah struktur/query; DB dua akun disposable untuk uji. Empty state: akun baru/list kosong dan hasil filter kosong harus tetap jujur.
 
 ## Outcome, entrypoint dan endpoint
