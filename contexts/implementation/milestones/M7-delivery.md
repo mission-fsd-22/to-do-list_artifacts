@@ -2,6 +2,8 @@
 
 Keputusan pasca-review untuk temuan Quill 2.0.3: [advisori ditutup untuk penggunaan Daily dalam scope M7](../../../checkpoints/DAILY-M7/quill-advisory-001.md), dengan kondisi pembukaan kembali dan gap paket upstream tetap tercatat. Keputusan ini tidak mengubah hasil historis M7-02/M7-03 atau status milestone.
 
+Pembaruan Node: [uji kompatibilitas 24.24.0 lulus, tetapi pemasangan sistem masih memerlukan Administrator](../../../checkpoints/DAILY-M7/node-24-upgrade-attempt-001.md). Status patch runtime sistem tetap terbuka.
+
 Repository kode: `https://github.com/mission-fsd-22/to-do-list`; commit handoff M6: `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`. Baseline perencanaan awal M7: `9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f`.
 
 Status: `planned`; `M7-P04` adalah paket pertama yang layak diticketkan, dan jalur jaringan `M7-P01` kini dapat diticketkan menurut D-04 HTTP LAN; bukti perangkat kedua tetap menunggu implementasi. [M5](../../../checkpoints/DAILY-M5/close-001.md) dan [M6](../../../checkpoints/DAILY-M6/close-001.md) sudah achieved; M6 terikat commit kode `6fa015827d2ee87e5791ffb1ef4a94aab5bcf645`. Peta paket M7 telah direkonsiliasi dengan handoff M6 dan diurutkan menurut pekerjaan terkecil yang layak dikerjakan. Trace: DEL-01, OUT-01–04, REQ-01–09/12, SC-01–06/09–12. Dasar: [Project v4](../../project/project-v4.md), [Stack v5](../../stack/stack-v5.md), [M2.1 closeout](../../../checkpoints/DAILY-M2-1/close-001.md), [M3.1 closeout](../../../checkpoints/DAILY-M3-1/close-001.md), [keputusan](../decisions.md), [verifikasi](../verification.md).
