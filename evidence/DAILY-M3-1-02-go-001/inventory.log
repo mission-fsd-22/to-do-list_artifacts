@@ -1,0 +1,12 @@
+code_commit=9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f
+inventory=descriptor callers and removed copies
+migrations=diff against approved predecessor
+src/task-discovery-fields.js:35:export function discoveryField(key) {
+src/task-discovery.js:2:import { discoveryField } from "./task-discovery-fields.js";
+src/task-discovery.js:70:  const field = discoveryField(dateField);
+src/task-discovery.js:103:  if (!discoveryField(sort)?.sortable) throw new TaskValidationError("sort");
+src/task-repository.js:1:import { discoveryField } from "./task-discovery-fields.js";
+src/task-repository.js:89:  const dateField = discoveryField(criteria.dateField);
+src/task-repository.js:157:    const column = discoveryField(criteria.sort).column;
+migration_diff_begin
+migration_diff_end

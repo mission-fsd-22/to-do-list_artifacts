@@ -1,0 +1,51 @@
+codeCommit=9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f
+auditBaselineCodeCommit=7b23f962f5433f7557a08aeaa7e66779ab4e2ca6
+command=git diff baseline..HEAD; rg owner/caller/route/forbidden path; git ls-files migrations; git status
+exitCode=0
+
+CHANGED FILES SINCE M3 BASELINE
+src/task-discovery-fields.js
+src/task-discovery.js
+src/task-repository.js
+src/ui/local-calendar.js
+src/ui/task-client.js
+src/ui/task-editor.js
+tests/task-api-db.js
+tests/ui.spec.js
+CALENDAR OWNER/CALLERS
+src/ui\local-calendar.js:2:export function localDay(value = new Date()) {
+src/ui\local-calendar.js:13:export function localMidnight(value, nextDay = false) {
+src/ui\local-calendar.js:38:    localDay(boundary) !== expectedDay
+src/ui\task-client.js:6:import { localDay, localMidnight } from "./local-calendar.js";
+src/ui\task-client.js:12:    localDay: localDay(),
+src/ui\task-client.js:26:      if (query.from) params.set("fromInstant", localMidnight(query.from));
+src/ui\task-client.js:27:      if (query.to) params.set("toExclusive", localMidnight(query.to, true));
+src/ui\task-editor.js:8:import { localDay } from "./local-calendar.js";
+src/ui\task-editor.js:173:      task?.startDate || (mode === "create" ? localDay() : "");
+SERVER DESCRIPTOR OWNER/CALLERS
+src/task-repository.js:1:import { discoveryField } from "./task-discovery-fields.js";
+src/task-repository.js:89:  const dateField = discoveryField(criteria.dateField);
+src/task-repository.js:157:    const column = discoveryField(criteria.sort).column;
+src/task-discovery-fields.js:1:const fields = Object.freeze({
+src/task-discovery-fields.js:35:export function discoveryField(key) {
+src/task-discovery.js:2:import { discoveryField } from "./task-discovery-fields.js";
+src/task-discovery.js:70:  const field = discoveryField(dateField);
+src/task-discovery.js:103:  if (!discoveryField(sort)?.sortable) throw new TaskValidationError("sort");
+HTTP ROUTES
+50:  app.get("/health", async (_request, response) => {
+85:  app.post("/api/accounts", sameOrigin, async (request, response) => {
+100:  app.post("/api/sessions", sameOrigin, async (request, response) => {
+134:  app.get("/api/profile", async (request, response) => {
+164:  app.post("/api/tasks", sameOrigin, (request, response) =>
+170:  app.get("/api/tasks", (request, response) =>
+177:  app.get("/api/tasks/:id", (request, response) =>
+185:  app.put("/api/tasks/:id", sameOrigin, (request, response) =>
+194:  app.patch("/api/tasks/:id/status", sameOrigin, (request, response) =>
+203:  app.delete("/api/tasks/:id", sameOrigin, (request, response) =>
+215:  app.delete("/api/sessions/current", sameOrigin, async (request, response) => {
+MIGRATIONS
+src/migrations/001_accounts.sql
+src/migrations/002_tasks.sql
+MIGRATION/APP/UI-SHELL DIFF SINCE BASELINE (must be empty)
+LOCALSTORAGE IN PRODUCTION (must be empty)
+CODE WORKTREE STATUS (must be empty)

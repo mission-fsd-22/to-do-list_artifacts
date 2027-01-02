@@ -1,0 +1,12 @@
+
+> test
+> playwright test --project=chromium --grep M5-03B live route visuals and modal at responsive widths --workers=1 --timeout=120000
+
+
+Running 1 test using 1 worker
+
+(node:32680) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › tests\ui-live.spec.js:654:1 › M5-03B live route visuals and modal at responsive widths (21.1s)
+
+  1 passed (30.0s)

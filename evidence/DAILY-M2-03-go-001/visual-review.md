@@ -1,0 +1,11 @@
+# DAILY-M2-03 visual review
+
+Source: `requirements/UI/daily-workspace-quill-v12.html` lines 2–4, 32, 36, 43–44. Implementation: `src/ui/task-editor.js`, `src/ui/task-editor.css`, mounted into the M1 `daily.js` shell by a Playwright-only fixture. Captures were produced by `npm test` with `DAILY_UI_EVIDENCE_DIR` at code commit `7522bdb5dbdd05c8bfa3a763a50b44858c29aa0a`, Chromium desktop 1280×900 and mobile 390×844.
+
+| Source portion | Owner | Acceptance | Evidence and observation |
+| --- | --- | --- | --- |
+| `#modal`, `#form`, `#title`, `.properties`, `.footer` | `task-editor.js` and `task-editor.css` | AC-01/02 | `source-*-editor-create.png`, `current-*-editor-create.png`, `source-*-editor-edit.png`, `current-*-editor-edit.png`, `current-*-editor-validation.png`. Modal width, top row, title, two-column properties, metadata, footer, and mobile 105px label column align. DOM tests assert default, prefill, validation, focus, cancel, and keyboard submit. |
+| `#ribbon`, `#editor`, `.ql-*` and line 43 | same | AC-03/04 | Source/current create and edit captures show matching toolbar wrap and editor surface at both widths. `current-editor-asset-failure.png` shows visible failure and disabled Save. Browser tests assert bold, checklist, divider Delta and rejection of unsupported content. |
+| M1 shell surrounding dialog | `daily.js` existing; editor fixture is a consumer | direct regression | `current-desktop-workspace.png`, `current-mobile-workspace.png`, `current-mobile-drawer.png`; the full Chromium suite verifies signed-in shell and drawer focus. |
+
+Intentional differences: source background contains Settings, task overview, filters, and pager (M3/M4 scope); the test fixture keeps only the M1 shell and one New task trigger. The source edit fixture shows `Modified by: Unknown` because its demo user lookup cannot resolve the isolated task ID; the implementation displays the H-01b `modifiedBy` name (`Aditya`). Source uses CDN and localStorage; the implementation serves pinned npm Quill assets locally and emits a draft to a callback. The source mobile full-page capture extends beyond the modal viewport because its background pager is fixed; the implemented dialog itself stays within the same viewport geometry.

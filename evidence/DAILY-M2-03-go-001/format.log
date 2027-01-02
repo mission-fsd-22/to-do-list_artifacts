@@ -1,0 +1,7 @@
+
+> format:check
+> prettier --check src tests playwright.config.js eslint.config.js
+
+Checking formatting...
+All matched files use Prettier code style!
+exit_code=0

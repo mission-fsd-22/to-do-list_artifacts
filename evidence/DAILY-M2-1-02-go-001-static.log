@@ -1,0 +1,23 @@
+Code commit: ef51d25aa354b36a2dc40dfd21da618902dce71c
+Production definitions/imports:
+src/ui/task-rich-content.js:22:export function validTaskContent(content) {
+src/ui/task-rich-content.js:136:export function loadTaskQuill() {
+src/ui/task-rich-content.js:141:        class Divider extends BlockEmbed {}
+src/ui/task-list.js:3:  loadTaskQuill,
+src/ui/task-list.js:5:  validTaskContent,
+src/ui/task-list.js:6:} from "./task-rich-content.js";
+src/ui/task-list.js:82:      const Quill = await loadTaskQuill();
+src/ui/task-list.js:88:        formats: [...taskQuillFormats],
+src/ui/task-list.js:181:      if (validTaskContent(task.content)) {
+src/ui/task-editor.js:4:  loadTaskQuill,
+src/ui/task-editor.js:6:  validTaskContent,
+src/ui/task-editor.js:7:} from "./task-rich-content.js";
+src/ui/task-editor.js:134:    if (!validTaskContent(content))
+src/ui/task-editor.js:169:        !validTaskContent(task.content) ||
+src/ui/task-editor.js:194:      const Quill = await loadTaskQuill();
+src/ui/task-editor.js:201:          formats: [...taskQuillFormats],
+Changed production/migration paths:
+src/ui/task-editor.js
+src/ui/task-list.js
+src/ui/task-rich-content.js
+tests/task-editor.spec.js

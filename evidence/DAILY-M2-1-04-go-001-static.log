@@ -1,0 +1,14 @@
+Code HEAD before commit: d8cd892aa801ec95f5c2e3f66d203d7c6e2aaaa8 Reference SHA-256: FFAE583386983A9EC0784A55ADF6490032C354D430FD8740D5C8AEE0915383F4 CSS scrim matches:
+src/ui/task-editor.css:11:.task-editor-dialog::backdrop {
+src/ui/task-editor.css:12:  background: var(--scrim);
+src/ui/task-list.css:108:.task-delete-dialog::backdrop {
+src/ui/task-list.css:109:  background: var(--scrim);
+src/ui/daily.css:18:  --scrim: #161b1766;
+src/ui/daily.css:283:    background: var(--scrim);
+Diff check:
+git diff --check exit 0
+ src/ui/daily.css       |   3 +-
+ src/ui/task-editor.css |   2 +-
+ src/ui/task-list.css   |   2 +-
+ tests/ui.spec.js       | 125 +++++++++++++++++++++++++++++++++++++++++++++++++
+ 4 files changed, 129 insertions(+), 3 deletions(-)

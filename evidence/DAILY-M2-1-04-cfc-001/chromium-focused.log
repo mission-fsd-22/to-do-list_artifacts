@@ -1,0 +1,15 @@
+Code repository: https://github.com/mission-fsd-22/to-do-list
+Code HEAD: 7e511fc6b3c062bcab434b1cd126508446bb634d
+Command: npx playwright test tests/ui.spec.js --project=chromium -g 'shared overlay scrim'
+Working directory: C:\Workspace\to-do-list
+Started UTC: 2026-12-29T17:44:49.9838720Z
+
+Running 2 tests using 1 worker
+
+(node:25268) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › tests\ui.spec.js:86:3 › shared overlay scrim desktop (5.2s)
+  ok 2 [chromium] › tests\ui.spec.js:86:3 › shared overlay scrim mobile (939ms)
+
+  2 passed (7.9s)
+Exit code: 0

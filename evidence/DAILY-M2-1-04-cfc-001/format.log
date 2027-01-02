@@ -1,0 +1,12 @@
+Code repository: https://github.com/mission-fsd-22/to-do-list
+Code HEAD: 7e511fc6b3c062bcab434b1cd126508446bb634d
+Command: npm run format:check
+Working directory: C:\Workspace\to-do-list
+Started UTC: 2026-12-29T17:44:40.2076555Z
+
+> format:check
+> prettier --check src tests playwright.config.js eslint.config.js
+
+Checking formatting...
+All matched files use Prettier code style!
+Exit code: 0

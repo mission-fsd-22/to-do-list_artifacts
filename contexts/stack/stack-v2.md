@@ -1,0 +1,107 @@
+# Stack Context — Daily To-Do List
+
+## Project Baseline and Decision Boundary
+
+Dasar keputusan adalah [Project Context v4](../project/project-v4.md) dan [rekam pendukungnya](../project/supporting-project-v4.md), terikat pada commit kode `0a9e0bbfc7ec5658c2d7345b6533db9172d1a5d7`. Daily memerlukan akun pribadi, tugas dengan rincian berformat, pencarian dan tampilan waktu, serta data yang tetap tersedia pada sesi dan perangkat lain. Beberapa pengguna dapat mengubah akun masing-masing secara bersamaan. Antarmuka memakai HTML, CSS, dan JavaScript tanpa layanan database eksternal.
+
+Pengguna memilih MySQL pada komputer/server lokal yang dapat diakses perangkat lain, backend JavaScript, dan autentikasi sederhana yang dibuat sendiri. Untuk memeriksa tampilan UI, pengguna juga memilih Playwright dengan Chromium. Pilihan ini menentukan teknologi dan jaminan konseptual; rancangan API, skema, konfigurasi jaringan, dan urutan pengerjaan menjadi tugas Implementation Context. Status Stack Context: **ready**, dengan pembuktian jaringan, kontrol keamanan, dan tampilan aktual saat implementasi.
+
+## Case Discovery Inventory
+
+Case berikut berasal dari Project Context. Untuk data yang disimpan atau dibaca, alurnya lewat backend dan DB MySQL lokal. Detail skema dan transaksi ditentukan di Implementation Context.
+
+### CD-01 Pendaftaran dan sesi akun
+
+Saat pengguna mendaftar, backend menyimpan akun di DB. Saat masuk, backend memeriksa kredensial dan mengelola sesi hingga pengguna keluar. Sumber: REQ-06, alur mengakses ruang kerja, dan SC-09. Risiko penyalahgunaan sesi adalah inferensi teknis.
+
+### CD-02 Batas data antar pengguna
+
+Saat pengguna melihat atau mengubah profil dan tugas, setiap query DB harus dibatasi ke akun yang sedang masuk. Ini juga berlaku untuk Delete All. Sumber: OUT-04, REQ-06, SC-04, SC-05, dan batas akses pada Project Context. Akses silang melalui permintaan yang dimanipulasi adalah inferensi teknis.
+
+### CD-03 Penyimpanan dan akses lintas perangkat
+
+Profil dan tugas yang berhasil disimpan di DB harus tersedia lagi setelah pengguna keluar, termasuk saat masuk dari perangkat lain. Jika penyimpanan gagal, aplikasi tidak boleh menampilkan pesan berhasil. Sumber: REQ-12 dan SC-09. Putusnya koneksi saat menyimpan adalah inferensi teknis.
+
+### CD-04 Perubahan serentak oleh pengguna berbeda
+
+Saat dua pengguna menyimpan perubahan bersamaan, query DB untuk satu akun tidak boleh menimpa data akun lain. Sumber: REQ-12 dan SC-05. Tabrakan tulis atau pembaruan sebagian adalah inferensi teknis.
+
+### CD-05 Siklus tugas dan rincian berformat
+
+Saat tugas dibuat, diubah, ditandai Done, dibuka kembali, atau dihapus, hasil baca dari DB harus sesuai dengan perubahan terakhir. Ini mencakup judul, prioritas, tanggal, status, rincian berformat, dan checklist. Delete All hanya menghapus tugas akun aktif. Sumber: REQ-02, REQ-04, REQ-05, REQ-07, SC-01, SC-03, SC-04, SC-10.
+
+### CD-06 Penemuan tugas menurut waktu dan kriteria
+
+Saat pengguna memilih hari atau tampilan Today, Upcoming, Completed, dan Overdue, query tugas harus mengikuti akun, status, dan tanggal yang tepat. Pencarian, filter, dan urutan bekerja pada data yang sama. Sumber: REQ-03, REQ-08, SC-02, SC-06, SC-11. Perbedaan tanggal antar perangkat adalah inferensi teknis.
+
+### CD-07 Profil dan antarmuka responsif
+
+Saat Daily dibuka pada layar ponsel atau desktop, nama dan jabatan dari DB, hari dan tanggal, serta pilihan tema tetap terlihat. Alur utama juga tetap dapat dipakai. Sumber: REQ-01, REQ-09, SC-12, dan Success and Acceptance.
+
+## Stack Overview
+
+| Stack | Stack Version | Peran |
+| --- | --- | --- |
+| HTML | Living Standard | Struktur antarmuka browser |
+| CSS | Web platform standards | Tata letak responsif dan tema |
+| JavaScript | ECMAScript 2026; fitur dibatasi dukungan browser/Node.js 24 | Perilaku antarmuka dan backend |
+| Node.js | 24.24.0 LTS | Runtime backend lokal; pembaruan dari 24.19.0 yang terpasang |
+| Express | 5.3.0 | Server aplikasi dan batas permintaan browser |
+| MySQL Community Server dengan InnoDB | 8.4.13 LTS | Penyimpanan bersama akun, profil, dan tugas |
+| mysql2 | 3.27.0 | Penghubung Node.js ke MySQL |
+| Quill | 2.0.3 | Editor rincian tugas berbasis Delta |
+| Autentikasi dan sesi buatan sendiri | N/A — method | Penetapan identitas dan sesi pada backend |
+| HTTPS untuk akses perangkat lain | N/A — method | Perlindungan transport login dan sesi di jaringan lokal |
+| ESLint | 10.17.0 | Pemeriksaan statis JavaScript |
+| Prettier | 3.10.3 | Format konsisten HTML, CSS, dan JavaScript |
+| Playwright Test (`@playwright/test`) | 1.66.1 | Otomasi alur browser dan pembandingan tampilan UI |
+| Chromium yang dikelola Playwright | 161.0.8219.4 (revisi 1260, sesuai Playwright 1.66.1) | Browser acuan untuk verifikasi visual |
+
+## Case Handling
+
+| Case | Stack dan cara menangani | Kelebihan untuk case | Batas atau risiko |
+| --- | --- | --- | --- |
+| [CD-01 — Pendaftaran dan sesi akun](#cd-01-pendaftaran-dan-sesi-akun) | [Express](#stack-overview) menerima permintaan; [mysql2](#stack-overview) menghubungkan backend ke data akun di [MySQL](#stack-overview); [Node.js](#stack-overview) menyediakan kriptografi bawaan; [autentikasi dan sesi buatan sendiri](#stack-overview) mengelola sesi; [HTTPS](#stack-overview) melindungi koneksi. | Akun bisa dipakai dari browser lain, sementara sesi tetap dikelola backend. | Kode autentikasi sendiri perlu diuji untuk hash kata sandi, cookie, masa sesi, dan pembatasan percobaan masuk. |
+| [CD-02 — Batas data antar pengguna](#cd-02-batas-data-antar-pengguna) | [Express](#stack-overview) menerapkan identitas sesi pada tindakan; [mysql2](#stack-overview) dan [MySQL](#stack-overview) menyimpan kepemilikan tugas dan profil. | Batas akun ditegakkan pada backend, termasuk Delete All. | Filter antarmuka saja tidak cukup; setiap baca dan ubah harus diuji terhadap pemilik. |
+| [CD-03 — Penyimpanan dan akses lintas perangkat](#cd-03-penyimpanan-dan-akses-lintas-perangkat) | [MySQL](#stack-overview) menjadi sumber data bersama; [Node.js](#stack-overview), [Express](#stack-overview), dan [mysql2](#stack-overview) melayani browser pada jaringan lokal. | Data tetap ada setelah sesi atau perangkat berganti. | Ketersediaan server, jangkauan jaringan, backup, dan pemulihan harus dibuktikan pada lingkungan nyata. |
+| [CD-04 — Perubahan serentak oleh pengguna berbeda](#cd-04-perubahan-serentak-oleh-pengguna-berbeda) | [mysql2](#stack-overview) menjalankan query melalui backend; [MySQL dengan InnoDB](#stack-overview) mendukung transaksi dan penguncian baris. | Perubahan pada akun berbeda bisa tersimpan tanpa saling menimpa. | Cakupan query dan penanganan transaksi tetap perlu diuji. |
+| [CD-05 — Siklus tugas dan rincian berformat](#cd-05-siklus-tugas-dan-rincian-berformat) | [HTML](#stack-overview), [CSS](#stack-overview), dan [JavaScript](#stack-overview) menampilkan dan mengubah tugas; [Quill](#stack-overview) menangani Delta; [Express](#stack-overview) dan [MySQL](#stack-overview) mempertahankan keadaan. | Prototipe editor dan alur tugas dapat menjadi dasar tanpa mengandalkan penyimpanan browser. | Quill 2.0.3 memiliki advisory pada ekspor HTML; jalur itu tidak boleh menjadi sumber HTML tepercaya. |
+| [CD-06 — Penemuan tugas menurut waktu dan kriteria](#cd-06-penemuan-tugas-menurut-waktu-dan-kriteria) | [JavaScript](#stack-overview) menampilkan kriteria; [Express](#stack-overview) dan [MySQL](#stack-overview) menyediakan daftar milik akun dengan kriteria konsisten. | Pencarian, filter, dan urutan dapat bekerja pada data yang sama di semua perangkat. | Batas hari dan zona waktu perlu ditetapkan serta diuji pada implementasi. |
+| [CD-07 — Profil dan antarmuka responsif](#cd-07-profil-dan-antarmuka-responsif) | [HTML](#stack-overview), [CSS](#stack-overview), dan [JavaScript](#stack-overview) menyajikan profil, tanggal, tema, serta navigasi responsif; [MySQL](#stack-overview) menyimpan profil. [Playwright Test](#stack-overview) menjalankan alur UI dan mengambil screenshot di [Chromium](#stack-overview) pada ukuran layar yang ditentukan. | Bentuk antarmuka dapat diperiksa dan dibandingkan secara berulang pada layar ponsel dan desktop. | Perbedaan sistem operasi, font, dan versi browser dapat mengubah screenshot; pemeriksaan visual tetap membutuhkan peninjauan hasil. |
+
+## Manual Validation Candidates
+
+| Stack | Stack Version | Peran | Yang harus dibuktikan sebelum dipilih |
+| --- | --- | --- | --- |
+
+Tidak ada kandidat eksperimental saat ini.
+
+## Cross-Stack Behavior and Trade-offs
+
+Browser berkomunikasi dengan backend, dan hanya backend yang berbicara dengan MySQL. Keputusan ini memenuhi akses lintas perangkat tanpa memberi browser kredensial database. MySQL lokal memenuhi batas tanpa layanan database eksternal; konsekuensinya komputer/server tersebut harus hidup dan dapat dijangkau pengguna. Penyimpanan `localStorage` dalam prototipe adalah bukti perilaku UI, bukan sumber data akhir. Perpindahan data demo dari browser belum menjadi kebutuhan yang terkonfirmasi.
+
+Simulasi implementasi: pengguna masuk dari ponsel, backend memeriksa kredensial dan memberikan sesi, lalu memuat profil serta tugas miliknya dari MySQL. Pengguna lain pada perangkat kedua mengubah tugas miliknya; transaksi tidak menimpa perubahan akun pertama. Kedua perangkat kemudian menampilkan status Done, rincian Delta, dan hasil filter yang sesuai. Simulasi ini menetapkan bukti yang perlu dicari, bukan membuktikan hasil implementasi.
+
+Autentikasi buatan sendiri adalah keputusan pengguna untuk cakupan sederhana. Detail hash kata sandi, masa sesi, cookie, perlindungan permintaan, dan TLS tetap harus dirancang dan diuji. Quill dipilih untuk data Delta seperti prototipe; fitur ekspor HTML yang memiliki advisory tidak menjadi dasar rendering tepercaya. Implementasi harus memeriksa jalur tampilan rincian serta pembaruan advisori sebelum rilis.
+
+Playwright Test bersama Chromium yang versinya sesuai menjadi sarana verifikasi visual UI, terutama responsivitas, tema, profil, dan keadaan tugas. Perbandingan screenshot membutuhkan keadaan data yang dapat diulang serta lingkungan render yang konsisten. Screenshot memperlihatkan perubahan tampilan, tetapi hasilnya tetap perlu diperiksa terhadap perilaku dan kemudahan pakai yang diminta.
+
+## Validation Scenarios and Residual Risks
+
+| Case | Skenario yang dapat membantah pilihan | Bukti yang diharapkan |
+| --- | --- | --- |
+| [CD-01](#cd-01-pendaftaran-dan-sesi-akun) | Daftar, masuk dengan kata sandi benar/salah, keluar, lalu coba tindakan dengan sesi lama. | Hanya sesi sah bisa bekerja; sesi keluar tidak lagi memberi akses. |
+| [CD-02](#cd-02-batas-data-antar-pengguna) | Dua akun membuat tugas, lalu permintaan baca/ubah/hapus menggunakan identitas tugas akun lain. | Data akun lain tidak muncul atau berubah. |
+| [CD-03](#cd-03-penyimpanan-dan-akses-lintas-perangkat) | Simpan profil dan tugas ke DB, tutup sesi, lalu masuk dari perangkat lain; ulangi saat koneksi penyimpanan gagal. | Profil dan tugas tersedia kembali; kegagalan koneksi tidak dilaporkan sebagai simpan berhasil. |
+| [CD-04](#cd-04-perubahan-serentak-oleh-pengguna-berbeda) | Dua akun menyimpan perubahan hampir bersamaan lewat backend. | Kedua perubahan tetap ada setelah muat ulang. |
+| [CD-05](#cd-05-siklus-tugas-dan-rincian-berformat) | Simpan, ubah, centang, buka kembali, hapus satu, dan Delete All dengan rincian serta checklist. | Status, coretan, isi Delta, dan cakupan hapus sesuai SC-01, SC-03, SC-04, SC-10; teks berbahaya tidak berjalan sebagai skrip. |
+| [CD-06](#cd-06-penemuan-tugas-menurut-waktu-dan-kriteria) | Buat tugas hari ini, mendatang, terlambat, dan Done; gabungkan pencarian, filter, dan urutan. | Hasil sesuai SC-02, SC-06, SC-11 pada tanggal yang sama di perangkat uji. |
+| [CD-07](#cd-07-profil-dan-antarmuka-responsif) | Jalankan alur halaman utama dan Settings di Chromium pada lebar ponsel dan desktop; ganti tema dan bandingkan screenshot pada keadaan data yang sama. | Nama, jabatan, hari/tanggal, navigasi, dan tema tetap terlihat dan dapat digunakan; perubahan visual yang tidak diharapkan muncul pada hasil perbandingan untuk ditinjau. |
+
+Risiko tersisa: jangkauan LAN dan HTTPS belum diuji dari perangkat kedua; Node.js lokal masih 24.19.0 dan perlu pembaruan keamanan sebelum melayani perangkat lain; strategi backup, pemulihan, serta batas hari perlu dirinci. Pemilihan stack tidak menggantikan uji implementasi.
+
+## Deferred Decisions and Implementation Handoff
+
+Implementation Context menentukan batas komponen, kontrak antarmuka, aturan validasi, skema dan transaksi, pengelolaan sesi, konfigurasi jaringan dan HTTPS, penanganan kesalahan, serta cara pemeriksaan. Untuk verifikasi visual, tentukan ukuran layar, keadaan data, pengelolaan screenshot acuan, dan lingkungan render yang konsisten. Konfirmasi apakah data demo `localStorage` harus dipindahkan diperlukan hanya bila ada data yang memang harus dipertahankan. Tidak ada layanan database terkelola atau ekspor JSON wajib dalam baseline ini.
+
+Sebelum uji lintas perangkat, perbarui Node.js pada lini 24 LTS dan buktikan server lokal dapat diakses melalui jalur yang melindungi login/sesi. Pantau advisory Quill dan mysql2 pada versi yang benar-benar dipasang. [Supporting Stack Context](supporting-stack-v2.md) memuat sumber, alternatif, ledger cakupan, serta batas keputusan ini.

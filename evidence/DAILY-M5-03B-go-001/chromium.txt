@@ -1,0 +1,51 @@
+
+> test
+> playwright test --project=chromium --workers=2
+
+
+Running 37 tests using 2 workers
+
+(node:8744) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:28528) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chromium] › tests\health.spec.js:4:1 › Chromium sees unavailable health when MySQL is unreachable (1.2s)
+  ok  2 [chromium] › tests\task-confirmation.spec.js:19:1 › M5-03B shared delete modal keeps pending and failed intent inside dialog (1.5s)
+  ok  4 [chromium] › tests\ui.spec.js:59:1 › shell changes at the 700px breakpoint (731ms)
+  -   5 [chromium] › tests\ui.spec.js:95:8 › shared overlay scrim desktop
+  -   6 [chromium] › tests\ui.spec.js:95:8 › shared overlay scrim mobile
+  ok  7 [chromium] › tests\ui.spec.js:240:1 › source list reference at desktop and mobile widths (990ms)
+  -   8 [chromium] › tests\ui.spec.js:304:6 › shared browser calendar drives discovery and task create
+  ok  9 [chromium] › tests\ui.spec.js:434:1 › profile and auth errors render as text (206ms)
+  ok 10 [chromium] › tests\ui.spec.js:452:5 › desktop › source and implementation auth states (1.3s)
+  ok 11 [chromium] › tests\ui.spec.js:516:5 › desktop › empty shell and responsive navigation (751ms)
+  ok 12 [chromium] › tests\ui.spec.js:452:5 › mobile › source and implementation auth states (1.2s)
+  ok  3 [chromium] › tests\ui-live.spec.js:170:1 › M5-03B live routes create edit detail and dirty history (2.6s)
+  ok 13 [chromium] › tests\ui.spec.js:516:5 › mobile › empty shell and responsive navigation (1.6s)
+  ok 14 [chromium] › tests\ui-live.spec.js:282:1 › M5-03B live validation failure isolation and safe detail (4.9s)
+  ok 15 [chromium] › tests\ui-live.spec.js:433:1 › M5-03B live route visuals and modal at responsive widths (10.5s)
+  ok 16 [chromium] › tests\ui-live.spec.js:525:1 › M5-03B live Quill failure blocks route save and session expiry clears draft (4.1s)
+  ok 17 [chromium] › tests\ui-live.spec.js:550:1 › M5-03B live list context returns after detail (4.7s)
+  ok 18 [chromium] › tests\ui-live.spec.js:613:1 › M5-03B live long title and Delta fit detail and edit (4.9s)
+  ok 19 [chromium] › tests\ui-live.spec.js:672:1 › M5-03B live dirty Forward preserves and follows original destination (5.1s)
+  ok 20 [chromium] › tests\ui-live.spec.js:712:1 › M5-03B live dirty reload requests native warning (3.4s)
+  ok 21 [chromium] › tests\ui-live.spec.js:739:3 › Settings profile, theme, source comparison and delete all desktop (7.3s)
+  ok 22 [chromium] › tests\ui-live.spec.js:739:3 › Settings profile, theme, source comparison and delete all mobile (7.6s)
+  ok 23 [chromium] › tests\ui-live.spec.js:883:1 › Settings result kinds preserve UI policy when success copy changes (2.5s)
+  ok 24 [chromium] › tests\ui-live.spec.js:923:1 › Settings distinguishes server validation and a failed list refresh after Delete All (2.8s)
+  ok 25 [chromium] › tests\ui-live.spec.js:981:1 › Settings cancel, database failures, account isolation and logout use live sessions (8.3s)
+  -  26 [chromium] › tests\ui-live.spec.js:1100:6 › discovery cards, criteria, paging and account reset use the live API
+  ok 27 [chromium] › tests\ui-live.spec.js:1381:1 › discovery rejects failed and stale responses without replacing current results (3.5s)
+  ok 28 [chromium] › tests\ui-live.spec.js:1449:1 › registration, login, reload, two accounts and sign-out use MySQL (6.6s)
+  ok 29 [chromium] › tests\ui-live.spec.js:1509:3 › desktop live auth and empty shell (4.0s)
+  ok 30 [chromium] › tests\ui-live.spec.js:1509:3 › mobile live auth and empty shell (4.0s)
+  ok 31 [chromium] › tests\ui-live.spec.js:1571:1 › shared transport keeps account and task failure policy in Chromium (3.5s)
+  -  32 [chromium] › tests\ui-live.spec.js:1646:6 › task list, editor, persistence and account isolation in Chromium
+  ok 33 [chromium] › tests\ui-live.spec.js:1802:1 › task failures preserve draft and server-backed detail (4.4s)
+  ok 34 [chromium] › tests\ui-live.spec.js:1854:1 › hostile task text remains text and session expiry hides task data (3.7s)
+  ok 35 [chromium] › tests\ui-live.spec.js:1902:1 › duplicate, invalid and expired sessions, and database outage stay signed out (9.5s)
+  ok 36 [chromium] › tests\ui-live.spec.js:1991:1 › M5-02 live cards, visible selection and responsive source regions (11.5s)
+  ok 37 [chromium] › tests\ui-live.spec.js:2316:1 › M5-02-01 live compact dates match the card study (7.8s)
+
+  5 skipped
+  32 passed (2.3m)

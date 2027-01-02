@@ -1,0 +1,4064 @@
+{
+  "fixture": {
+    "titleCodePoints": 255,
+    "deltaCodePoints": 30000,
+    "deltaOps": 5,
+    "valid": true
+  },
+  "results": [
+    {
+      "theme": "light",
+      "width": 320,
+      "pageOverflowPx": 0,
+      "columns": 1,
+      "cards": [
+        {
+          "className": "card medium",
+          "card": {
+            "x": 14,
+            "y": 552.34375,
+            "width": 292,
+            "height": 252,
+            "right": 306,
+            "bottom": 804.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.4,
+            "priority": 11.5,
+            "overdue": 6.92
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": true,
+            "excerpt": true
+          },
+          "regions": {
+            "top": {
+              "x": 26,
+              "y": 564.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 588.34375
+            },
+            "labels": {
+              "x": 167.46875,
+              "y": 566.34375,
+              "width": 126.53125,
+              "height": 20,
+              "right": 294,
+              "bottom": 586.34375
+            },
+            "dates": {
+              "x": 26,
+              "y": 598.34375,
+              "width": 268,
+              "height": 15,
+              "right": 294,
+              "bottom": 613.34375
+            },
+            "title": {
+              "x": 26,
+              "y": 624.34375,
+              "width": 268,
+              "height": 39.03125,
+              "right": 294,
+              "bottom": 663.375
+            },
+            "excerpt": {
+              "x": 26,
+              "y": 681.375,
+              "width": 268,
+              "height": 51,
+              "right": 294,
+              "bottom": 732.375
+            },
+            "footer": {
+              "x": 26,
+              "y": 768.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 792.34375
+            }
+          }
+        },
+        {
+          "className": "card medium",
+          "card": {
+            "x": 14,
+            "y": 814.34375,
+            "width": 292,
+            "height": 252,
+            "right": 306,
+            "bottom": 1066.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.4,
+            "priority": 11.5,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 26,
+              "y": 826.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 850.34375
+            },
+            "labels": {
+              "x": 213.390625,
+              "y": 828.34375,
+              "width": 80.609375,
+              "height": 20,
+              "right": 294,
+              "bottom": 848.34375
+            },
+            "dates": {
+              "x": 26,
+              "y": 860.34375,
+              "width": 268,
+              "height": 15,
+              "right": 294,
+              "bottom": 875.34375
+            },
+            "title": {
+              "x": 26,
+              "y": 886.34375,
+              "width": 268,
+              "height": 39,
+              "right": 294,
+              "bottom": 925.34375
+            },
+            "excerpt": {
+              "x": 26,
+              "y": 943.34375,
+              "width": 268,
+              "height": 51,
+              "right": 294,
+              "bottom": 994.34375
+            },
+            "footer": {
+              "x": 26,
+              "y": 1030.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 1054.34375
+            }
+          }
+        },
+        {
+          "className": "card low done",
+          "card": {
+            "x": 14,
+            "y": 1076.34375,
+            "width": 292,
+            "height": 252,
+            "right": 306,
+            "bottom": 1328.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.33,
+            "priority": 11.37,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 26,
+              "y": 1088.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 1112.34375
+            },
+            "labels": {
+              "x": 233.296875,
+              "y": 1090.34375,
+              "width": 60.703125,
+              "height": 20,
+              "right": 294,
+              "bottom": 1110.34375
+            },
+            "dates": {
+              "x": 26,
+              "y": 1122.34375,
+              "width": 268,
+              "height": 15,
+              "right": 294,
+              "bottom": 1137.34375
+            },
+            "title": {
+              "x": 26,
+              "y": 1148.34375,
+              "width": 268,
+              "height": 39,
+              "right": 294,
+              "bottom": 1187.34375
+            },
+            "excerpt": {
+              "x": 26,
+              "y": 1205.34375,
+              "width": 268,
+              "height": 51,
+              "right": 294,
+              "bottom": 1256.34375
+            },
+            "footer": {
+              "x": 26,
+              "y": 1292.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 1316.34375
+            }
+          }
+        },
+        {
+          "className": "card high",
+          "card": {
+            "x": 14,
+            "y": 1338.34375,
+            "width": 292,
+            "height": 252,
+            "right": 306,
+            "bottom": 1590.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 9.32,
+            "priority": 11.27,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 26,
+              "y": 1350.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 1374.34375
+            },
+            "labels": {
+              "x": 228.359375,
+              "y": 1352.34375,
+              "width": 65.640625,
+              "height": 20,
+              "right": 294,
+              "bottom": 1372.34375
+            },
+            "dates": {
+              "x": 26,
+              "y": 1384.34375,
+              "width": 268,
+              "height": 15,
+              "right": 294,
+              "bottom": 1399.34375
+            },
+            "title": {
+              "x": 26,
+              "y": 1410.34375,
+              "width": 268,
+              "height": 39,
+              "right": 294,
+              "bottom": 1449.34375
+            },
+            "excerpt": {
+              "x": 26,
+              "y": 1467.34375,
+              "width": 268,
+              "height": 51,
+              "right": 294,
+              "bottom": 1518.34375
+            },
+            "footer": {
+              "x": 26,
+              "y": 1554.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 1578.34375
+            }
+          }
+        },
+        {
+          "className": "card medium",
+          "card": {
+            "x": 14,
+            "y": 1600.34375,
+            "width": 292,
+            "height": 252,
+            "right": 306,
+            "bottom": 1852.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.4,
+            "priority": 11.5,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 26,
+              "y": 1612.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 1636.34375
+            },
+            "labels": {
+              "x": 213.390625,
+              "y": 1614.34375,
+              "width": 80.609375,
+              "height": 20,
+              "right": 294,
+              "bottom": 1634.34375
+            },
+            "dates": {
+              "x": 26,
+              "y": 1646.34375,
+              "width": 268,
+              "height": 15,
+              "right": 294,
+              "bottom": 1661.34375
+            },
+            "title": {
+              "x": 26,
+              "y": 1672.34375,
+              "width": 268,
+              "height": 39,
+              "right": 294,
+              "bottom": 1711.34375
+            },
+            "excerpt": {
+              "x": 26,
+              "y": 1729.34375,
+              "width": 268,
+              "height": 51,
+              "right": 294,
+              "bottom": 1780.34375
+            },
+            "footer": {
+              "x": 26,
+              "y": 1816.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 1840.34375
+            }
+          }
+        },
+        {
+          "className": "card low",
+          "card": {
+            "x": 14,
+            "y": 1862.34375,
+            "width": 292,
+            "height": 252,
+            "right": 306,
+            "bottom": 2114.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.33,
+            "priority": 11.37,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 26,
+              "y": 1874.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 1898.34375
+            },
+            "labels": {
+              "x": 231.15625,
+              "y": 1876.34375,
+              "width": 62.84375,
+              "height": 20,
+              "right": 294,
+              "bottom": 1896.34375
+            },
+            "dates": {
+              "x": 26,
+              "y": 1908.34375,
+              "width": 268,
+              "height": 15,
+              "right": 294,
+              "bottom": 1923.34375
+            },
+            "title": {
+              "x": 26,
+              "y": 1934.34375,
+              "width": 268,
+              "height": 39,
+              "right": 294,
+              "bottom": 1973.34375
+            },
+            "excerpt": {
+              "x": 26,
+              "y": 1991.34375,
+              "width": 268,
+              "height": 51,
+              "right": 294,
+              "bottom": 2042.34375
+            },
+            "footer": {
+              "x": 26,
+              "y": 2078.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 2102.34375
+            }
+          }
+        }
+      ],
+      "bulkBar": {
+        "x": 14,
+        "y": 488.34375,
+        "width": 292,
+        "height": 52,
+        "right": 306,
+        "bottom": 540.34375
+      },
+      "bulkOverflow": false,
+      "newContrast": 7.06,
+      "fontFit": {}
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "pageOverflowPx": 0,
+      "columns": 2,
+      "cards": [
+        {
+          "className": "card medium",
+          "card": {
+            "x": 14,
+            "y": 552.34375,
+            "width": 176,
+            "height": 252,
+            "right": 190,
+            "bottom": 804.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.4,
+            "priority": 11.5,
+            "overdue": 6.92
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": true,
+            "excerpt": true
+          },
+          "regions": {
+            "top": {
+              "x": 26,
+              "y": 564.34375,
+              "width": 152,
+              "height": 24,
+              "right": 178,
+              "bottom": 588.34375
+            },
+            "labels": {
+              "x": 51.46875,
+              "y": 566.34375,
+              "width": 126.53125,
+              "height": 20,
+              "right": 178,
+              "bottom": 586.34375
+            },
+            "dates": {
+              "x": 26,
+              "y": 598.34375,
+              "width": 152,
+              "height": 15,
+              "right": 178,
+              "bottom": 613.34375
+            },
+            "title": {
+              "x": 26,
+              "y": 624.34375,
+              "width": 152,
+              "height": 39.03125,
+              "right": 178,
+              "bottom": 663.375
+            },
+            "excerpt": {
+              "x": 26,
+              "y": 681.375,
+              "width": 152,
+              "height": 51,
+              "right": 178,
+              "bottom": 732.375
+            },
+            "footer": {
+              "x": 26,
+              "y": 768.34375,
+              "width": 152,
+              "height": 24,
+              "right": 178,
+              "bottom": 792.34375
+            }
+          }
+        },
+        {
+          "className": "card medium",
+          "card": {
+            "x": 200,
+            "y": 552.34375,
+            "width": 176,
+            "height": 252,
+            "right": 376,
+            "bottom": 804.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.4,
+            "priority": 11.5,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 212,
+              "y": 564.34375,
+              "width": 152,
+              "height": 24,
+              "right": 364,
+              "bottom": 588.34375
+            },
+            "labels": {
+              "x": 283.390625,
+              "y": 566.34375,
+              "width": 80.609375,
+              "height": 20,
+              "right": 364,
+              "bottom": 586.34375
+            },
+            "dates": {
+              "x": 212,
+              "y": 598.34375,
+              "width": 152,
+              "height": 15,
+              "right": 364,
+              "bottom": 613.34375
+            },
+            "title": {
+              "x": 212,
+              "y": 624.34375,
+              "width": 152,
+              "height": 39,
+              "right": 364,
+              "bottom": 663.34375
+            },
+            "excerpt": {
+              "x": 212,
+              "y": 681.34375,
+              "width": 152,
+              "height": 51,
+              "right": 364,
+              "bottom": 732.34375
+            },
+            "footer": {
+              "x": 212,
+              "y": 768.34375,
+              "width": 152,
+              "height": 24,
+              "right": 364,
+              "bottom": 792.34375
+            }
+          }
+        },
+        {
+          "className": "card low done",
+          "card": {
+            "x": 14,
+            "y": 814.34375,
+            "width": 176,
+            "height": 252,
+            "right": 190,
+            "bottom": 1066.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.33,
+            "priority": 11.37,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 26,
+              "y": 826.34375,
+              "width": 152,
+              "height": 24,
+              "right": 178,
+              "bottom": 850.34375
+            },
+            "labels": {
+              "x": 117.296875,
+              "y": 828.34375,
+              "width": 60.703125,
+              "height": 20,
+              "right": 178,
+              "bottom": 848.34375
+            },
+            "dates": {
+              "x": 26,
+              "y": 860.34375,
+              "width": 152,
+              "height": 15,
+              "right": 178,
+              "bottom": 875.34375
+            },
+            "title": {
+              "x": 26,
+              "y": 886.34375,
+              "width": 152,
+              "height": 39,
+              "right": 178,
+              "bottom": 925.34375
+            },
+            "excerpt": {
+              "x": 26,
+              "y": 943.34375,
+              "width": 152,
+              "height": 51,
+              "right": 178,
+              "bottom": 994.34375
+            },
+            "footer": {
+              "x": 26,
+              "y": 1030.34375,
+              "width": 152,
+              "height": 24,
+              "right": 178,
+              "bottom": 1054.34375
+            }
+          }
+        },
+        {
+          "className": "card high",
+          "card": {
+            "x": 200,
+            "y": 814.34375,
+            "width": 176,
+            "height": 252,
+            "right": 376,
+            "bottom": 1066.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 9.32,
+            "priority": 11.27,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 212,
+              "y": 826.34375,
+              "width": 152,
+              "height": 24,
+              "right": 364,
+              "bottom": 850.34375
+            },
+            "labels": {
+              "x": 298.359375,
+              "y": 828.34375,
+              "width": 65.640625,
+              "height": 20,
+              "right": 364,
+              "bottom": 848.34375
+            },
+            "dates": {
+              "x": 212,
+              "y": 860.34375,
+              "width": 152,
+              "height": 15,
+              "right": 364,
+              "bottom": 875.34375
+            },
+            "title": {
+              "x": 212,
+              "y": 886.34375,
+              "width": 152,
+              "height": 39,
+              "right": 364,
+              "bottom": 925.34375
+            },
+            "excerpt": {
+              "x": 212,
+              "y": 943.34375,
+              "width": 152,
+              "height": 51,
+              "right": 364,
+              "bottom": 994.34375
+            },
+            "footer": {
+              "x": 212,
+              "y": 1030.34375,
+              "width": 152,
+              "height": 24,
+              "right": 364,
+              "bottom": 1054.34375
+            }
+          }
+        },
+        {
+          "className": "card medium",
+          "card": {
+            "x": 14,
+            "y": 1076.34375,
+            "width": 176,
+            "height": 252,
+            "right": 190,
+            "bottom": 1328.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.4,
+            "priority": 11.5,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 26,
+              "y": 1088.34375,
+              "width": 152,
+              "height": 24,
+              "right": 178,
+              "bottom": 1112.34375
+            },
+            "labels": {
+              "x": 97.390625,
+              "y": 1090.34375,
+              "width": 80.609375,
+              "height": 20,
+              "right": 178,
+              "bottom": 1110.34375
+            },
+            "dates": {
+              "x": 26,
+              "y": 1122.34375,
+              "width": 152,
+              "height": 15,
+              "right": 178,
+              "bottom": 1137.34375
+            },
+            "title": {
+              "x": 26,
+              "y": 1148.34375,
+              "width": 152,
+              "height": 39,
+              "right": 178,
+              "bottom": 1187.34375
+            },
+            "excerpt": {
+              "x": 26,
+              "y": 1205.34375,
+              "width": 152,
+              "height": 51,
+              "right": 178,
+              "bottom": 1256.34375
+            },
+            "footer": {
+              "x": 26,
+              "y": 1292.34375,
+              "width": 152,
+              "height": 24,
+              "right": 178,
+              "bottom": 1316.34375
+            }
+          }
+        },
+        {
+          "className": "card low",
+          "card": {
+            "x": 200,
+            "y": 1076.34375,
+            "width": 176,
+            "height": 252,
+            "right": 376,
+            "bottom": 1328.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.33,
+            "priority": 11.37,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": true,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 212,
+              "y": 1088.34375,
+              "width": 152,
+              "height": 24,
+              "right": 364,
+              "bottom": 1112.34375
+            },
+            "labels": {
+              "x": 301.15625,
+              "y": 1090.34375,
+              "width": 62.84375,
+              "height": 20,
+              "right": 364,
+              "bottom": 1110.34375
+            },
+            "dates": {
+              "x": 212,
+              "y": 1122.34375,
+              "width": 152,
+              "height": 15,
+              "right": 364,
+              "bottom": 1137.34375
+            },
+            "title": {
+              "x": 212,
+              "y": 1148.34375,
+              "width": 152,
+              "height": 39.03125,
+              "right": 364,
+              "bottom": 1187.375
+            },
+            "excerpt": {
+              "x": 212,
+              "y": 1205.375,
+              "width": 152,
+              "height": 51,
+              "right": 364,
+              "bottom": 1256.375
+            },
+            "footer": {
+              "x": 212,
+              "y": 1292.34375,
+              "width": 152,
+              "height": 24,
+              "right": 364,
+              "bottom": 1316.34375
+            }
+          }
+        }
+      ],
+      "bulkBar": {
+        "x": 14,
+        "y": 488.34375,
+        "width": 362,
+        "height": 52,
+        "right": 376,
+        "bottom": 540.34375
+      },
+      "bulkOverflow": false,
+      "newContrast": 7.06,
+      "fontFit": {
+        "10": {
+          "checkboxWidth": 15.421875,
+          "labelsWidth": 132.578125,
+          "checkboxBadgesOverlap": false,
+          "labelsOverflow": false,
+          "pageOverflowPx": 0
+        },
+        "11": {
+          "checkboxWidth": 14.40625,
+          "labelsWidth": 133.59375,
+          "checkboxBadgesOverlap": false,
+          "labelsOverflow": false,
+          "pageOverflowPx": 0
+        },
+        "11-tight": {
+          "checkboxWidth": 16,
+          "checkboxInside": true,
+          "lastBadgeInside": true,
+          "firstBadgeAfterCheckbox": false,
+          "labelsOverflow": false,
+          "pageOverflowPx": 0
+        },
+        "10-tight": {
+          "checkboxWidth": 16,
+          "checkboxInside": true,
+          "lastBadgeInside": true,
+          "firstBadgeAfterCheckbox": true,
+          "labelsOverflow": false,
+          "pageOverflowPx": 0
+        }
+      }
+    },
+    {
+      "theme": "light",
+      "width": 700,
+      "pageOverflowPx": 0,
+      "columns": 2,
+      "cards": [
+        {
+          "className": "card medium",
+          "card": {
+            "x": 54,
+            "y": 552.34375,
+            "width": 291,
+            "height": 252,
+            "right": 345,
+            "bottom": 804.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.4,
+            "priority": 11.5,
+            "overdue": 6.92
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": true,
+            "excerpt": true
+          },
+          "regions": {
+            "top": {
+              "x": 66,
+              "y": 564.34375,
+              "width": 267,
+              "height": 24,
+              "right": 333,
+              "bottom": 588.34375
+            },
+            "labels": {
+              "x": 206.46875,
+              "y": 566.34375,
+              "width": 126.53125,
+              "height": 20,
+              "right": 333,
+              "bottom": 586.34375
+            },
+            "dates": {
+              "x": 66,
+              "y": 598.34375,
+              "width": 267,
+              "height": 15,
+              "right": 333,
+              "bottom": 613.34375
+            },
+            "title": {
+              "x": 66,
+              "y": 624.34375,
+              "width": 267,
+              "height": 39.03125,
+              "right": 333,
+              "bottom": 663.375
+            },
+            "excerpt": {
+              "x": 66,
+              "y": 681.375,
+              "width": 267,
+              "height": 51,
+              "right": 333,
+              "bottom": 732.375
+            },
+            "footer": {
+              "x": 66,
+              "y": 768.34375,
+              "width": 267,
+              "height": 24,
+              "right": 333,
+              "bottom": 792.34375
+            }
+          }
+        },
+        {
+          "className": "card medium",
+          "card": {
+            "x": 355,
+            "y": 552.34375,
+            "width": 291,
+            "height": 252,
+            "right": 646,
+            "bottom": 804.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.4,
+            "priority": 11.5,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 367,
+              "y": 564.34375,
+              "width": 267,
+              "height": 24,
+              "right": 634,
+              "bottom": 588.34375
+            },
+            "labels": {
+              "x": 553.390625,
+              "y": 566.34375,
+              "width": 80.609375,
+              "height": 20,
+              "right": 634,
+              "bottom": 586.34375
+            },
+            "dates": {
+              "x": 367,
+              "y": 598.34375,
+              "width": 267,
+              "height": 15,
+              "right": 634,
+              "bottom": 613.34375
+            },
+            "title": {
+              "x": 367,
+              "y": 624.34375,
+              "width": 267,
+              "height": 39,
+              "right": 634,
+              "bottom": 663.34375
+            },
+            "excerpt": {
+              "x": 367,
+              "y": 681.34375,
+              "width": 267,
+              "height": 51,
+              "right": 634,
+              "bottom": 732.34375
+            },
+            "footer": {
+              "x": 367,
+              "y": 768.34375,
+              "width": 267,
+              "height": 24,
+              "right": 634,
+              "bottom": 792.34375
+            }
+          }
+        },
+        {
+          "className": "card low done",
+          "card": {
+            "x": 54,
+            "y": 814.34375,
+            "width": 291,
+            "height": 252,
+            "right": 345,
+            "bottom": 1066.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.33,
+            "priority": 11.37,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 66,
+              "y": 826.34375,
+              "width": 267,
+              "height": 24,
+              "right": 333,
+              "bottom": 850.34375
+            },
+            "labels": {
+              "x": 272.296875,
+              "y": 828.34375,
+              "width": 60.703125,
+              "height": 20,
+              "right": 333,
+              "bottom": 848.34375
+            },
+            "dates": {
+              "x": 66,
+              "y": 860.34375,
+              "width": 267,
+              "height": 15,
+              "right": 333,
+              "bottom": 875.34375
+            },
+            "title": {
+              "x": 66,
+              "y": 886.34375,
+              "width": 267,
+              "height": 39,
+              "right": 333,
+              "bottom": 925.34375
+            },
+            "excerpt": {
+              "x": 66,
+              "y": 943.34375,
+              "width": 267,
+              "height": 51,
+              "right": 333,
+              "bottom": 994.34375
+            },
+            "footer": {
+              "x": 66,
+              "y": 1030.34375,
+              "width": 267,
+              "height": 24,
+              "right": 333,
+              "bottom": 1054.34375
+            }
+          }
+        },
+        {
+          "className": "card high",
+          "card": {
+            "x": 355,
+            "y": 814.34375,
+            "width": 291,
+            "height": 252,
+            "right": 646,
+            "bottom": 1066.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 9.32,
+            "priority": 11.27,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 367,
+              "y": 826.34375,
+              "width": 267,
+              "height": 24,
+              "right": 634,
+              "bottom": 850.34375
+            },
+            "labels": {
+              "x": 568.359375,
+              "y": 828.34375,
+              "width": 65.640625,
+              "height": 20,
+              "right": 634,
+              "bottom": 848.34375
+            },
+            "dates": {
+              "x": 367,
+              "y": 860.34375,
+              "width": 267,
+              "height": 15,
+              "right": 634,
+              "bottom": 875.34375
+            },
+            "title": {
+              "x": 367,
+              "y": 886.34375,
+              "width": 267,
+              "height": 39,
+              "right": 634,
+              "bottom": 925.34375
+            },
+            "excerpt": {
+              "x": 367,
+              "y": 943.34375,
+              "width": 267,
+              "height": 51,
+              "right": 634,
+              "bottom": 994.34375
+            },
+            "footer": {
+              "x": 367,
+              "y": 1030.34375,
+              "width": 267,
+              "height": 24,
+              "right": 634,
+              "bottom": 1054.34375
+            }
+          }
+        },
+        {
+          "className": "card medium",
+          "card": {
+            "x": 54,
+            "y": 1076.34375,
+            "width": 291,
+            "height": 252,
+            "right": 345,
+            "bottom": 1328.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.4,
+            "priority": 11.5,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 66,
+              "y": 1088.34375,
+              "width": 267,
+              "height": 24,
+              "right": 333,
+              "bottom": 1112.34375
+            },
+            "labels": {
+              "x": 252.390625,
+              "y": 1090.34375,
+              "width": 80.609375,
+              "height": 20,
+              "right": 333,
+              "bottom": 1110.34375
+            },
+            "dates": {
+              "x": 66,
+              "y": 1122.34375,
+              "width": 267,
+              "height": 15,
+              "right": 333,
+              "bottom": 1137.34375
+            },
+            "title": {
+              "x": 66,
+              "y": 1148.34375,
+              "width": 267,
+              "height": 39,
+              "right": 333,
+              "bottom": 1187.34375
+            },
+            "excerpt": {
+              "x": 66,
+              "y": 1205.34375,
+              "width": 267,
+              "height": 51,
+              "right": 333,
+              "bottom": 1256.34375
+            },
+            "footer": {
+              "x": 66,
+              "y": 1292.34375,
+              "width": 267,
+              "height": 24,
+              "right": 333,
+              "bottom": 1316.34375
+            }
+          }
+        },
+        {
+          "className": "card low",
+          "card": {
+            "x": 355,
+            "y": 1076.34375,
+            "width": 291,
+            "height": 252,
+            "right": 646,
+            "bottom": 1328.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.33,
+            "priority": 11.37,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 367,
+              "y": 1088.34375,
+              "width": 267,
+              "height": 24,
+              "right": 634,
+              "bottom": 1112.34375
+            },
+            "labels": {
+              "x": 571.15625,
+              "y": 1090.34375,
+              "width": 62.84375,
+              "height": 20,
+              "right": 634,
+              "bottom": 1110.34375
+            },
+            "dates": {
+              "x": 367,
+              "y": 1122.34375,
+              "width": 267,
+              "height": 15,
+              "right": 634,
+              "bottom": 1137.34375
+            },
+            "title": {
+              "x": 367,
+              "y": 1148.34375,
+              "width": 267,
+              "height": 39,
+              "right": 634,
+              "bottom": 1187.34375
+            },
+            "excerpt": {
+              "x": 367,
+              "y": 1205.34375,
+              "width": 267,
+              "height": 51,
+              "right": 634,
+              "bottom": 1256.34375
+            },
+            "footer": {
+              "x": 367,
+              "y": 1292.34375,
+              "width": 267,
+              "height": 24,
+              "right": 634,
+              "bottom": 1316.34375
+            }
+          }
+        }
+      ],
+      "bulkBar": {
+        "x": 54,
+        "y": 488.34375,
+        "width": 592,
+        "height": 52,
+        "right": 646,
+        "bottom": 540.34375
+      },
+      "bulkOverflow": false,
+      "newContrast": 7.06,
+      "fontFit": {}
+    },
+    {
+      "theme": "light",
+      "width": 1280,
+      "pageOverflowPx": 0,
+      "columns": 4,
+      "cards": [
+        {
+          "className": "card medium",
+          "card": {
+            "x": 268,
+            "y": 392.34375,
+            "width": 238.5,
+            "height": 252,
+            "right": 506.5,
+            "bottom": 644.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.4,
+            "priority": 11.5,
+            "overdue": 6.92
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": true,
+            "excerpt": true
+          },
+          "regions": {
+            "top": {
+              "x": 280,
+              "y": 404.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 494.5,
+              "bottom": 428.34375
+            },
+            "labels": {
+              "x": 367.96875,
+              "y": 406.34375,
+              "width": 126.53125,
+              "height": 20,
+              "right": 494.5,
+              "bottom": 426.34375
+            },
+            "dates": {
+              "x": 280,
+              "y": 438.34375,
+              "width": 214.5,
+              "height": 15,
+              "right": 494.5,
+              "bottom": 453.34375
+            },
+            "title": {
+              "x": 280,
+              "y": 464.34375,
+              "width": 214.5,
+              "height": 39.03125,
+              "right": 494.5,
+              "bottom": 503.375
+            },
+            "excerpt": {
+              "x": 280,
+              "y": 521.375,
+              "width": 214.5,
+              "height": 51,
+              "right": 494.5,
+              "bottom": 572.375
+            },
+            "footer": {
+              "x": 280,
+              "y": 608.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 494.5,
+              "bottom": 632.34375
+            }
+          }
+        },
+        {
+          "className": "card medium",
+          "card": {
+            "x": 516.5,
+            "y": 392.34375,
+            "width": 238.5,
+            "height": 252,
+            "right": 755,
+            "bottom": 644.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.4,
+            "priority": 11.5,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 528.5,
+              "y": 404.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 743,
+              "bottom": 428.34375
+            },
+            "labels": {
+              "x": 662.390625,
+              "y": 406.34375,
+              "width": 80.609375,
+              "height": 20,
+              "right": 743,
+              "bottom": 426.34375
+            },
+            "dates": {
+              "x": 528.5,
+              "y": 438.34375,
+              "width": 214.5,
+              "height": 15,
+              "right": 743,
+              "bottom": 453.34375
+            },
+            "title": {
+              "x": 528.5,
+              "y": 464.34375,
+              "width": 214.5,
+              "height": 39,
+              "right": 743,
+              "bottom": 503.34375
+            },
+            "excerpt": {
+              "x": 528.5,
+              "y": 521.34375,
+              "width": 214.5,
+              "height": 51,
+              "right": 743,
+              "bottom": 572.34375
+            },
+            "footer": {
+              "x": 528.5,
+              "y": 608.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 743,
+              "bottom": 632.34375
+            }
+          }
+        },
+        {
+          "className": "card low done",
+          "card": {
+            "x": 765,
+            "y": 392.34375,
+            "width": 238.5,
+            "height": 252,
+            "right": 1003.5,
+            "bottom": 644.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.33,
+            "priority": 11.37,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 777,
+              "y": 404.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 991.5,
+              "bottom": 428.34375
+            },
+            "labels": {
+              "x": 930.796875,
+              "y": 406.34375,
+              "width": 60.703125,
+              "height": 20,
+              "right": 991.5,
+              "bottom": 426.34375
+            },
+            "dates": {
+              "x": 777,
+              "y": 438.34375,
+              "width": 214.5,
+              "height": 15,
+              "right": 991.5,
+              "bottom": 453.34375
+            },
+            "title": {
+              "x": 777,
+              "y": 464.34375,
+              "width": 214.5,
+              "height": 39,
+              "right": 991.5,
+              "bottom": 503.34375
+            },
+            "excerpt": {
+              "x": 777,
+              "y": 521.34375,
+              "width": 214.5,
+              "height": 51,
+              "right": 991.5,
+              "bottom": 572.34375
+            },
+            "footer": {
+              "x": 777,
+              "y": 608.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 991.5,
+              "bottom": 632.34375
+            }
+          }
+        },
+        {
+          "className": "card high",
+          "card": {
+            "x": 1013.5,
+            "y": 392.34375,
+            "width": 238.5,
+            "height": 252,
+            "right": 1252,
+            "bottom": 644.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 9.32,
+            "priority": 11.27,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 1025.5,
+              "y": 404.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 1240,
+              "bottom": 428.34375
+            },
+            "labels": {
+              "x": 1174.359375,
+              "y": 406.34375,
+              "width": 65.640625,
+              "height": 20,
+              "right": 1240,
+              "bottom": 426.34375
+            },
+            "dates": {
+              "x": 1025.5,
+              "y": 438.34375,
+              "width": 214.5,
+              "height": 15,
+              "right": 1240,
+              "bottom": 453.34375
+            },
+            "title": {
+              "x": 1025.5,
+              "y": 464.34375,
+              "width": 214.5,
+              "height": 39,
+              "right": 1240,
+              "bottom": 503.34375
+            },
+            "excerpt": {
+              "x": 1025.5,
+              "y": 521.34375,
+              "width": 214.5,
+              "height": 51,
+              "right": 1240,
+              "bottom": 572.34375
+            },
+            "footer": {
+              "x": 1025.5,
+              "y": 608.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 1240,
+              "bottom": 632.34375
+            }
+          }
+        },
+        {
+          "className": "card medium",
+          "card": {
+            "x": 268,
+            "y": 654.34375,
+            "width": 238.5,
+            "height": 252,
+            "right": 506.5,
+            "bottom": 906.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.4,
+            "priority": 11.5,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 280,
+              "y": 666.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 494.5,
+              "bottom": 690.34375
+            },
+            "labels": {
+              "x": 413.890625,
+              "y": 668.34375,
+              "width": 80.609375,
+              "height": 20,
+              "right": 494.5,
+              "bottom": 688.34375
+            },
+            "dates": {
+              "x": 280,
+              "y": 700.34375,
+              "width": 214.5,
+              "height": 15,
+              "right": 494.5,
+              "bottom": 715.34375
+            },
+            "title": {
+              "x": 280,
+              "y": 726.34375,
+              "width": 214.5,
+              "height": 39,
+              "right": 494.5,
+              "bottom": 765.34375
+            },
+            "excerpt": {
+              "x": 280,
+              "y": 783.34375,
+              "width": 214.5,
+              "height": 51,
+              "right": 494.5,
+              "bottom": 834.34375
+            },
+            "footer": {
+              "x": 280,
+              "y": 870.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 494.5,
+              "bottom": 894.34375
+            }
+          }
+        },
+        {
+          "className": "card low",
+          "card": {
+            "x": 516.5,
+            "y": 654.34375,
+            "width": 238.5,
+            "height": 252,
+            "right": 755,
+            "bottom": 906.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 10.33,
+            "priority": 11.37,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 528.5,
+              "y": 666.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 743,
+              "bottom": 690.34375
+            },
+            "labels": {
+              "x": 680.15625,
+              "y": 668.34375,
+              "width": 62.84375,
+              "height": 20,
+              "right": 743,
+              "bottom": 688.34375
+            },
+            "dates": {
+              "x": 528.5,
+              "y": 700.34375,
+              "width": 214.5,
+              "height": 15,
+              "right": 743,
+              "bottom": 715.34375
+            },
+            "title": {
+              "x": 528.5,
+              "y": 726.34375,
+              "width": 214.5,
+              "height": 39,
+              "right": 743,
+              "bottom": 765.34375
+            },
+            "excerpt": {
+              "x": 528.5,
+              "y": 783.34375,
+              "width": 214.5,
+              "height": 51,
+              "right": 743,
+              "bottom": 834.34375
+            },
+            "footer": {
+              "x": 528.5,
+              "y": 870.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 743,
+              "bottom": 894.34375
+            }
+          }
+        }
+      ],
+      "bulkBar": {
+        "x": 268,
+        "y": 328.34375,
+        "width": 984,
+        "height": 52,
+        "right": 1252,
+        "bottom": 380.34375
+      },
+      "bulkOverflow": false,
+      "newContrast": 7.06,
+      "fontFit": {}
+    },
+    {
+      "theme": "dark",
+      "width": 320,
+      "pageOverflowPx": 0,
+      "columns": 1,
+      "cards": [
+        {
+          "className": "card medium",
+          "card": {
+            "x": 14,
+            "y": 552.34375,
+            "width": 292,
+            "height": 252,
+            "right": 306,
+            "bottom": 804.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.18,
+            "priority": 10.34,
+            "overdue": 7.45
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": true,
+            "excerpt": true
+          },
+          "regions": {
+            "top": {
+              "x": 26,
+              "y": 564.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 588.34375
+            },
+            "labels": {
+              "x": 167.46875,
+              "y": 566.34375,
+              "width": 126.53125,
+              "height": 20,
+              "right": 294,
+              "bottom": 586.34375
+            },
+            "dates": {
+              "x": 26,
+              "y": 598.34375,
+              "width": 268,
+              "height": 15,
+              "right": 294,
+              "bottom": 613.34375
+            },
+            "title": {
+              "x": 26,
+              "y": 624.34375,
+              "width": 268,
+              "height": 39.03125,
+              "right": 294,
+              "bottom": 663.375
+            },
+            "excerpt": {
+              "x": 26,
+              "y": 681.375,
+              "width": 268,
+              "height": 51,
+              "right": 294,
+              "bottom": 732.375
+            },
+            "footer": {
+              "x": 26,
+              "y": 768.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 792.34375
+            }
+          }
+        },
+        {
+          "className": "card medium",
+          "card": {
+            "x": 14,
+            "y": 814.34375,
+            "width": 292,
+            "height": 252,
+            "right": 306,
+            "bottom": 1066.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.18,
+            "priority": 10.34,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 26,
+              "y": 826.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 850.34375
+            },
+            "labels": {
+              "x": 213.390625,
+              "y": 828.34375,
+              "width": 80.609375,
+              "height": 20,
+              "right": 294,
+              "bottom": 848.34375
+            },
+            "dates": {
+              "x": 26,
+              "y": 860.34375,
+              "width": 268,
+              "height": 15,
+              "right": 294,
+              "bottom": 875.34375
+            },
+            "title": {
+              "x": 26,
+              "y": 886.34375,
+              "width": 268,
+              "height": 39,
+              "right": 294,
+              "bottom": 925.34375
+            },
+            "excerpt": {
+              "x": 26,
+              "y": 943.34375,
+              "width": 268,
+              "height": 51,
+              "right": 294,
+              "bottom": 994.34375
+            },
+            "footer": {
+              "x": 26,
+              "y": 1030.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 1054.34375
+            }
+          }
+        },
+        {
+          "className": "card low done",
+          "card": {
+            "x": 14,
+            "y": 1076.34375,
+            "width": 292,
+            "height": 252,
+            "right": 306,
+            "bottom": 1328.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.11,
+            "priority": 10.3,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 26,
+              "y": 1088.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 1112.34375
+            },
+            "labels": {
+              "x": 233.296875,
+              "y": 1090.34375,
+              "width": 60.703125,
+              "height": 20,
+              "right": 294,
+              "bottom": 1110.34375
+            },
+            "dates": {
+              "x": 26,
+              "y": 1122.34375,
+              "width": 268,
+              "height": 15,
+              "right": 294,
+              "bottom": 1137.34375
+            },
+            "title": {
+              "x": 26,
+              "y": 1148.34375,
+              "width": 268,
+              "height": 39,
+              "right": 294,
+              "bottom": 1187.34375
+            },
+            "excerpt": {
+              "x": 26,
+              "y": 1205.34375,
+              "width": 268,
+              "height": 51,
+              "right": 294,
+              "bottom": 1256.34375
+            },
+            "footer": {
+              "x": 26,
+              "y": 1292.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 1316.34375
+            }
+          }
+        },
+        {
+          "className": "card high",
+          "card": {
+            "x": 14,
+            "y": 1338.34375,
+            "width": 292,
+            "height": 252,
+            "right": 306,
+            "bottom": 1590.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.59,
+            "priority": 10.66,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 26,
+              "y": 1350.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 1374.34375
+            },
+            "labels": {
+              "x": 228.359375,
+              "y": 1352.34375,
+              "width": 65.640625,
+              "height": 20,
+              "right": 294,
+              "bottom": 1372.34375
+            },
+            "dates": {
+              "x": 26,
+              "y": 1384.34375,
+              "width": 268,
+              "height": 15,
+              "right": 294,
+              "bottom": 1399.34375
+            },
+            "title": {
+              "x": 26,
+              "y": 1410.34375,
+              "width": 268,
+              "height": 39,
+              "right": 294,
+              "bottom": 1449.34375
+            },
+            "excerpt": {
+              "x": 26,
+              "y": 1467.34375,
+              "width": 268,
+              "height": 51,
+              "right": 294,
+              "bottom": 1518.34375
+            },
+            "footer": {
+              "x": 26,
+              "y": 1554.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 1578.34375
+            }
+          }
+        },
+        {
+          "className": "card medium",
+          "card": {
+            "x": 14,
+            "y": 1600.34375,
+            "width": 292,
+            "height": 252,
+            "right": 306,
+            "bottom": 1852.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.18,
+            "priority": 10.34,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 26,
+              "y": 1612.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 1636.34375
+            },
+            "labels": {
+              "x": 213.390625,
+              "y": 1614.34375,
+              "width": 80.609375,
+              "height": 20,
+              "right": 294,
+              "bottom": 1634.34375
+            },
+            "dates": {
+              "x": 26,
+              "y": 1646.34375,
+              "width": 268,
+              "height": 15,
+              "right": 294,
+              "bottom": 1661.34375
+            },
+            "title": {
+              "x": 26,
+              "y": 1672.34375,
+              "width": 268,
+              "height": 39,
+              "right": 294,
+              "bottom": 1711.34375
+            },
+            "excerpt": {
+              "x": 26,
+              "y": 1729.34375,
+              "width": 268,
+              "height": 51,
+              "right": 294,
+              "bottom": 1780.34375
+            },
+            "footer": {
+              "x": 26,
+              "y": 1816.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 1840.34375
+            }
+          }
+        },
+        {
+          "className": "card low",
+          "card": {
+            "x": 14,
+            "y": 1862.34375,
+            "width": 292,
+            "height": 252,
+            "right": 306,
+            "bottom": 2114.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.11,
+            "priority": 10.3,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 26,
+              "y": 1874.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 1898.34375
+            },
+            "labels": {
+              "x": 231.15625,
+              "y": 1876.34375,
+              "width": 62.84375,
+              "height": 20,
+              "right": 294,
+              "bottom": 1896.34375
+            },
+            "dates": {
+              "x": 26,
+              "y": 1908.34375,
+              "width": 268,
+              "height": 15,
+              "right": 294,
+              "bottom": 1923.34375
+            },
+            "title": {
+              "x": 26,
+              "y": 1934.34375,
+              "width": 268,
+              "height": 39,
+              "right": 294,
+              "bottom": 1973.34375
+            },
+            "excerpt": {
+              "x": 26,
+              "y": 1991.34375,
+              "width": 268,
+              "height": 51,
+              "right": 294,
+              "bottom": 2042.34375
+            },
+            "footer": {
+              "x": 26,
+              "y": 2078.34375,
+              "width": 268,
+              "height": 24,
+              "right": 294,
+              "bottom": 2102.34375
+            }
+          }
+        }
+      ],
+      "bulkBar": {
+        "x": 14,
+        "y": 488.34375,
+        "width": 292,
+        "height": 52,
+        "right": 306,
+        "bottom": 540.34375
+      },
+      "bulkOverflow": false,
+      "newContrast": 7.66,
+      "fontFit": {}
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "pageOverflowPx": 0,
+      "columns": 2,
+      "cards": [
+        {
+          "className": "card medium",
+          "card": {
+            "x": 14,
+            "y": 552.34375,
+            "width": 176,
+            "height": 252,
+            "right": 190,
+            "bottom": 804.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.18,
+            "priority": 10.34,
+            "overdue": 7.45
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": true,
+            "excerpt": true
+          },
+          "regions": {
+            "top": {
+              "x": 26,
+              "y": 564.34375,
+              "width": 152,
+              "height": 24,
+              "right": 178,
+              "bottom": 588.34375
+            },
+            "labels": {
+              "x": 51.46875,
+              "y": 566.34375,
+              "width": 126.53125,
+              "height": 20,
+              "right": 178,
+              "bottom": 586.34375
+            },
+            "dates": {
+              "x": 26,
+              "y": 598.34375,
+              "width": 152,
+              "height": 15,
+              "right": 178,
+              "bottom": 613.34375
+            },
+            "title": {
+              "x": 26,
+              "y": 624.34375,
+              "width": 152,
+              "height": 39.03125,
+              "right": 178,
+              "bottom": 663.375
+            },
+            "excerpt": {
+              "x": 26,
+              "y": 681.375,
+              "width": 152,
+              "height": 51,
+              "right": 178,
+              "bottom": 732.375
+            },
+            "footer": {
+              "x": 26,
+              "y": 768.34375,
+              "width": 152,
+              "height": 24,
+              "right": 178,
+              "bottom": 792.34375
+            }
+          }
+        },
+        {
+          "className": "card medium",
+          "card": {
+            "x": 200,
+            "y": 552.34375,
+            "width": 176,
+            "height": 252,
+            "right": 376,
+            "bottom": 804.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.18,
+            "priority": 10.34,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 212,
+              "y": 564.34375,
+              "width": 152,
+              "height": 24,
+              "right": 364,
+              "bottom": 588.34375
+            },
+            "labels": {
+              "x": 283.390625,
+              "y": 566.34375,
+              "width": 80.609375,
+              "height": 20,
+              "right": 364,
+              "bottom": 586.34375
+            },
+            "dates": {
+              "x": 212,
+              "y": 598.34375,
+              "width": 152,
+              "height": 15,
+              "right": 364,
+              "bottom": 613.34375
+            },
+            "title": {
+              "x": 212,
+              "y": 624.34375,
+              "width": 152,
+              "height": 39,
+              "right": 364,
+              "bottom": 663.34375
+            },
+            "excerpt": {
+              "x": 212,
+              "y": 681.34375,
+              "width": 152,
+              "height": 51,
+              "right": 364,
+              "bottom": 732.34375
+            },
+            "footer": {
+              "x": 212,
+              "y": 768.34375,
+              "width": 152,
+              "height": 24,
+              "right": 364,
+              "bottom": 792.34375
+            }
+          }
+        },
+        {
+          "className": "card low done",
+          "card": {
+            "x": 14,
+            "y": 814.34375,
+            "width": 176,
+            "height": 252,
+            "right": 190,
+            "bottom": 1066.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.11,
+            "priority": 10.3,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 26,
+              "y": 826.34375,
+              "width": 152,
+              "height": 24,
+              "right": 178,
+              "bottom": 850.34375
+            },
+            "labels": {
+              "x": 117.296875,
+              "y": 828.34375,
+              "width": 60.703125,
+              "height": 20,
+              "right": 178,
+              "bottom": 848.34375
+            },
+            "dates": {
+              "x": 26,
+              "y": 860.34375,
+              "width": 152,
+              "height": 15,
+              "right": 178,
+              "bottom": 875.34375
+            },
+            "title": {
+              "x": 26,
+              "y": 886.34375,
+              "width": 152,
+              "height": 39,
+              "right": 178,
+              "bottom": 925.34375
+            },
+            "excerpt": {
+              "x": 26,
+              "y": 943.34375,
+              "width": 152,
+              "height": 51,
+              "right": 178,
+              "bottom": 994.34375
+            },
+            "footer": {
+              "x": 26,
+              "y": 1030.34375,
+              "width": 152,
+              "height": 24,
+              "right": 178,
+              "bottom": 1054.34375
+            }
+          }
+        },
+        {
+          "className": "card high",
+          "card": {
+            "x": 200,
+            "y": 814.34375,
+            "width": 176,
+            "height": 252,
+            "right": 376,
+            "bottom": 1066.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.59,
+            "priority": 10.66,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 212,
+              "y": 826.34375,
+              "width": 152,
+              "height": 24,
+              "right": 364,
+              "bottom": 850.34375
+            },
+            "labels": {
+              "x": 298.359375,
+              "y": 828.34375,
+              "width": 65.640625,
+              "height": 20,
+              "right": 364,
+              "bottom": 848.34375
+            },
+            "dates": {
+              "x": 212,
+              "y": 860.34375,
+              "width": 152,
+              "height": 15,
+              "right": 364,
+              "bottom": 875.34375
+            },
+            "title": {
+              "x": 212,
+              "y": 886.34375,
+              "width": 152,
+              "height": 39,
+              "right": 364,
+              "bottom": 925.34375
+            },
+            "excerpt": {
+              "x": 212,
+              "y": 943.34375,
+              "width": 152,
+              "height": 51,
+              "right": 364,
+              "bottom": 994.34375
+            },
+            "footer": {
+              "x": 212,
+              "y": 1030.34375,
+              "width": 152,
+              "height": 24,
+              "right": 364,
+              "bottom": 1054.34375
+            }
+          }
+        },
+        {
+          "className": "card medium",
+          "card": {
+            "x": 14,
+            "y": 1076.34375,
+            "width": 176,
+            "height": 252,
+            "right": 190,
+            "bottom": 1328.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.18,
+            "priority": 10.34,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 26,
+              "y": 1088.34375,
+              "width": 152,
+              "height": 24,
+              "right": 178,
+              "bottom": 1112.34375
+            },
+            "labels": {
+              "x": 97.390625,
+              "y": 1090.34375,
+              "width": 80.609375,
+              "height": 20,
+              "right": 178,
+              "bottom": 1110.34375
+            },
+            "dates": {
+              "x": 26,
+              "y": 1122.34375,
+              "width": 152,
+              "height": 15,
+              "right": 178,
+              "bottom": 1137.34375
+            },
+            "title": {
+              "x": 26,
+              "y": 1148.34375,
+              "width": 152,
+              "height": 39,
+              "right": 178,
+              "bottom": 1187.34375
+            },
+            "excerpt": {
+              "x": 26,
+              "y": 1205.34375,
+              "width": 152,
+              "height": 51,
+              "right": 178,
+              "bottom": 1256.34375
+            },
+            "footer": {
+              "x": 26,
+              "y": 1292.34375,
+              "width": 152,
+              "height": 24,
+              "right": 178,
+              "bottom": 1316.34375
+            }
+          }
+        },
+        {
+          "className": "card low",
+          "card": {
+            "x": 200,
+            "y": 1076.34375,
+            "width": 176,
+            "height": 252,
+            "right": 376,
+            "bottom": 1328.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.11,
+            "priority": 10.3,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": true,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 212,
+              "y": 1088.34375,
+              "width": 152,
+              "height": 24,
+              "right": 364,
+              "bottom": 1112.34375
+            },
+            "labels": {
+              "x": 301.15625,
+              "y": 1090.34375,
+              "width": 62.84375,
+              "height": 20,
+              "right": 364,
+              "bottom": 1110.34375
+            },
+            "dates": {
+              "x": 212,
+              "y": 1122.34375,
+              "width": 152,
+              "height": 15,
+              "right": 364,
+              "bottom": 1137.34375
+            },
+            "title": {
+              "x": 212,
+              "y": 1148.34375,
+              "width": 152,
+              "height": 39.03125,
+              "right": 364,
+              "bottom": 1187.375
+            },
+            "excerpt": {
+              "x": 212,
+              "y": 1205.375,
+              "width": 152,
+              "height": 51,
+              "right": 364,
+              "bottom": 1256.375
+            },
+            "footer": {
+              "x": 212,
+              "y": 1292.34375,
+              "width": 152,
+              "height": 24,
+              "right": 364,
+              "bottom": 1316.34375
+            }
+          }
+        }
+      ],
+      "bulkBar": {
+        "x": 14,
+        "y": 488.34375,
+        "width": 362,
+        "height": 52,
+        "right": 376,
+        "bottom": 540.34375
+      },
+      "bulkOverflow": false,
+      "newContrast": 7.66,
+      "fontFit": {
+        "10": {
+          "checkboxWidth": 15.421875,
+          "labelsWidth": 132.578125,
+          "checkboxBadgesOverlap": false,
+          "labelsOverflow": false,
+          "pageOverflowPx": 0
+        },
+        "11": {
+          "checkboxWidth": 14.40625,
+          "labelsWidth": 133.59375,
+          "checkboxBadgesOverlap": false,
+          "labelsOverflow": false,
+          "pageOverflowPx": 0
+        },
+        "11-tight": {
+          "checkboxWidth": 16,
+          "checkboxInside": true,
+          "lastBadgeInside": true,
+          "firstBadgeAfterCheckbox": false,
+          "labelsOverflow": false,
+          "pageOverflowPx": 0
+        },
+        "10-tight": {
+          "checkboxWidth": 16,
+          "checkboxInside": true,
+          "lastBadgeInside": true,
+          "firstBadgeAfterCheckbox": true,
+          "labelsOverflow": false,
+          "pageOverflowPx": 0
+        }
+      }
+    },
+    {
+      "theme": "dark",
+      "width": 700,
+      "pageOverflowPx": 0,
+      "columns": 2,
+      "cards": [
+        {
+          "className": "card medium",
+          "card": {
+            "x": 54,
+            "y": 552.34375,
+            "width": 291,
+            "height": 252,
+            "right": 345,
+            "bottom": 804.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.18,
+            "priority": 10.34,
+            "overdue": 7.45
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": true,
+            "excerpt": true
+          },
+          "regions": {
+            "top": {
+              "x": 66,
+              "y": 564.34375,
+              "width": 267,
+              "height": 24,
+              "right": 333,
+              "bottom": 588.34375
+            },
+            "labels": {
+              "x": 206.46875,
+              "y": 566.34375,
+              "width": 126.53125,
+              "height": 20,
+              "right": 333,
+              "bottom": 586.34375
+            },
+            "dates": {
+              "x": 66,
+              "y": 598.34375,
+              "width": 267,
+              "height": 15,
+              "right": 333,
+              "bottom": 613.34375
+            },
+            "title": {
+              "x": 66,
+              "y": 624.34375,
+              "width": 267,
+              "height": 39.03125,
+              "right": 333,
+              "bottom": 663.375
+            },
+            "excerpt": {
+              "x": 66,
+              "y": 681.375,
+              "width": 267,
+              "height": 51,
+              "right": 333,
+              "bottom": 732.375
+            },
+            "footer": {
+              "x": 66,
+              "y": 768.34375,
+              "width": 267,
+              "height": 24,
+              "right": 333,
+              "bottom": 792.34375
+            }
+          }
+        },
+        {
+          "className": "card medium",
+          "card": {
+            "x": 355,
+            "y": 552.34375,
+            "width": 291,
+            "height": 252,
+            "right": 646,
+            "bottom": 804.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.18,
+            "priority": 10.34,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 367,
+              "y": 564.34375,
+              "width": 267,
+              "height": 24,
+              "right": 634,
+              "bottom": 588.34375
+            },
+            "labels": {
+              "x": 553.390625,
+              "y": 566.34375,
+              "width": 80.609375,
+              "height": 20,
+              "right": 634,
+              "bottom": 586.34375
+            },
+            "dates": {
+              "x": 367,
+              "y": 598.34375,
+              "width": 267,
+              "height": 15,
+              "right": 634,
+              "bottom": 613.34375
+            },
+            "title": {
+              "x": 367,
+              "y": 624.34375,
+              "width": 267,
+              "height": 39,
+              "right": 634,
+              "bottom": 663.34375
+            },
+            "excerpt": {
+              "x": 367,
+              "y": 681.34375,
+              "width": 267,
+              "height": 51,
+              "right": 634,
+              "bottom": 732.34375
+            },
+            "footer": {
+              "x": 367,
+              "y": 768.34375,
+              "width": 267,
+              "height": 24,
+              "right": 634,
+              "bottom": 792.34375
+            }
+          }
+        },
+        {
+          "className": "card low done",
+          "card": {
+            "x": 54,
+            "y": 814.34375,
+            "width": 291,
+            "height": 252,
+            "right": 345,
+            "bottom": 1066.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.11,
+            "priority": 10.3,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 66,
+              "y": 826.34375,
+              "width": 267,
+              "height": 24,
+              "right": 333,
+              "bottom": 850.34375
+            },
+            "labels": {
+              "x": 272.296875,
+              "y": 828.34375,
+              "width": 60.703125,
+              "height": 20,
+              "right": 333,
+              "bottom": 848.34375
+            },
+            "dates": {
+              "x": 66,
+              "y": 860.34375,
+              "width": 267,
+              "height": 15,
+              "right": 333,
+              "bottom": 875.34375
+            },
+            "title": {
+              "x": 66,
+              "y": 886.34375,
+              "width": 267,
+              "height": 39,
+              "right": 333,
+              "bottom": 925.34375
+            },
+            "excerpt": {
+              "x": 66,
+              "y": 943.34375,
+              "width": 267,
+              "height": 51,
+              "right": 333,
+              "bottom": 994.34375
+            },
+            "footer": {
+              "x": 66,
+              "y": 1030.34375,
+              "width": 267,
+              "height": 24,
+              "right": 333,
+              "bottom": 1054.34375
+            }
+          }
+        },
+        {
+          "className": "card high",
+          "card": {
+            "x": 355,
+            "y": 814.34375,
+            "width": 291,
+            "height": 252,
+            "right": 646,
+            "bottom": 1066.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.59,
+            "priority": 10.66,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 367,
+              "y": 826.34375,
+              "width": 267,
+              "height": 24,
+              "right": 634,
+              "bottom": 850.34375
+            },
+            "labels": {
+              "x": 568.359375,
+              "y": 828.34375,
+              "width": 65.640625,
+              "height": 20,
+              "right": 634,
+              "bottom": 848.34375
+            },
+            "dates": {
+              "x": 367,
+              "y": 860.34375,
+              "width": 267,
+              "height": 15,
+              "right": 634,
+              "bottom": 875.34375
+            },
+            "title": {
+              "x": 367,
+              "y": 886.34375,
+              "width": 267,
+              "height": 39,
+              "right": 634,
+              "bottom": 925.34375
+            },
+            "excerpt": {
+              "x": 367,
+              "y": 943.34375,
+              "width": 267,
+              "height": 51,
+              "right": 634,
+              "bottom": 994.34375
+            },
+            "footer": {
+              "x": 367,
+              "y": 1030.34375,
+              "width": 267,
+              "height": 24,
+              "right": 634,
+              "bottom": 1054.34375
+            }
+          }
+        },
+        {
+          "className": "card medium",
+          "card": {
+            "x": 54,
+            "y": 1076.34375,
+            "width": 291,
+            "height": 252,
+            "right": 345,
+            "bottom": 1328.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.18,
+            "priority": 10.34,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 66,
+              "y": 1088.34375,
+              "width": 267,
+              "height": 24,
+              "right": 333,
+              "bottom": 1112.34375
+            },
+            "labels": {
+              "x": 252.390625,
+              "y": 1090.34375,
+              "width": 80.609375,
+              "height": 20,
+              "right": 333,
+              "bottom": 1110.34375
+            },
+            "dates": {
+              "x": 66,
+              "y": 1122.34375,
+              "width": 267,
+              "height": 15,
+              "right": 333,
+              "bottom": 1137.34375
+            },
+            "title": {
+              "x": 66,
+              "y": 1148.34375,
+              "width": 267,
+              "height": 39,
+              "right": 333,
+              "bottom": 1187.34375
+            },
+            "excerpt": {
+              "x": 66,
+              "y": 1205.34375,
+              "width": 267,
+              "height": 51,
+              "right": 333,
+              "bottom": 1256.34375
+            },
+            "footer": {
+              "x": 66,
+              "y": 1292.34375,
+              "width": 267,
+              "height": 24,
+              "right": 333,
+              "bottom": 1316.34375
+            }
+          }
+        },
+        {
+          "className": "card low",
+          "card": {
+            "x": 355,
+            "y": 1076.34375,
+            "width": 291,
+            "height": 252,
+            "right": 646,
+            "bottom": 1328.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.11,
+            "priority": 10.3,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 367,
+              "y": 1088.34375,
+              "width": 267,
+              "height": 24,
+              "right": 634,
+              "bottom": 1112.34375
+            },
+            "labels": {
+              "x": 571.15625,
+              "y": 1090.34375,
+              "width": 62.84375,
+              "height": 20,
+              "right": 634,
+              "bottom": 1110.34375
+            },
+            "dates": {
+              "x": 367,
+              "y": 1122.34375,
+              "width": 267,
+              "height": 15,
+              "right": 634,
+              "bottom": 1137.34375
+            },
+            "title": {
+              "x": 367,
+              "y": 1148.34375,
+              "width": 267,
+              "height": 39,
+              "right": 634,
+              "bottom": 1187.34375
+            },
+            "excerpt": {
+              "x": 367,
+              "y": 1205.34375,
+              "width": 267,
+              "height": 51,
+              "right": 634,
+              "bottom": 1256.34375
+            },
+            "footer": {
+              "x": 367,
+              "y": 1292.34375,
+              "width": 267,
+              "height": 24,
+              "right": 634,
+              "bottom": 1316.34375
+            }
+          }
+        }
+      ],
+      "bulkBar": {
+        "x": 54,
+        "y": 488.34375,
+        "width": 592,
+        "height": 52,
+        "right": 646,
+        "bottom": 540.34375
+      },
+      "bulkOverflow": false,
+      "newContrast": 7.66,
+      "fontFit": {}
+    },
+    {
+      "theme": "dark",
+      "width": 1280,
+      "pageOverflowPx": 0,
+      "columns": 4,
+      "cards": [
+        {
+          "className": "card medium",
+          "card": {
+            "x": 268,
+            "y": 392.34375,
+            "width": 238.5,
+            "height": 252,
+            "right": 506.5,
+            "bottom": 644.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.18,
+            "priority": 10.34,
+            "overdue": 7.45
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": true,
+            "excerpt": true
+          },
+          "regions": {
+            "top": {
+              "x": 280,
+              "y": 404.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 494.5,
+              "bottom": 428.34375
+            },
+            "labels": {
+              "x": 367.96875,
+              "y": 406.34375,
+              "width": 126.53125,
+              "height": 20,
+              "right": 494.5,
+              "bottom": 426.34375
+            },
+            "dates": {
+              "x": 280,
+              "y": 438.34375,
+              "width": 214.5,
+              "height": 15,
+              "right": 494.5,
+              "bottom": 453.34375
+            },
+            "title": {
+              "x": 280,
+              "y": 464.34375,
+              "width": 214.5,
+              "height": 39.03125,
+              "right": 494.5,
+              "bottom": 503.375
+            },
+            "excerpt": {
+              "x": 280,
+              "y": 521.375,
+              "width": 214.5,
+              "height": 51,
+              "right": 494.5,
+              "bottom": 572.375
+            },
+            "footer": {
+              "x": 280,
+              "y": 608.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 494.5,
+              "bottom": 632.34375
+            }
+          }
+        },
+        {
+          "className": "card medium",
+          "card": {
+            "x": 516.5,
+            "y": 392.34375,
+            "width": 238.5,
+            "height": 252,
+            "right": 755,
+            "bottom": 644.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.18,
+            "priority": 10.34,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 528.5,
+              "y": 404.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 743,
+              "bottom": 428.34375
+            },
+            "labels": {
+              "x": 662.390625,
+              "y": 406.34375,
+              "width": 80.609375,
+              "height": 20,
+              "right": 743,
+              "bottom": 426.34375
+            },
+            "dates": {
+              "x": 528.5,
+              "y": 438.34375,
+              "width": 214.5,
+              "height": 15,
+              "right": 743,
+              "bottom": 453.34375
+            },
+            "title": {
+              "x": 528.5,
+              "y": 464.34375,
+              "width": 214.5,
+              "height": 39,
+              "right": 743,
+              "bottom": 503.34375
+            },
+            "excerpt": {
+              "x": 528.5,
+              "y": 521.34375,
+              "width": 214.5,
+              "height": 51,
+              "right": 743,
+              "bottom": 572.34375
+            },
+            "footer": {
+              "x": 528.5,
+              "y": 608.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 743,
+              "bottom": 632.34375
+            }
+          }
+        },
+        {
+          "className": "card low done",
+          "card": {
+            "x": 765,
+            "y": 392.34375,
+            "width": 238.5,
+            "height": 252,
+            "right": 1003.5,
+            "bottom": 644.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.11,
+            "priority": 10.3,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 777,
+              "y": 404.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 991.5,
+              "bottom": 428.34375
+            },
+            "labels": {
+              "x": 930.796875,
+              "y": 406.34375,
+              "width": 60.703125,
+              "height": 20,
+              "right": 991.5,
+              "bottom": 426.34375
+            },
+            "dates": {
+              "x": 777,
+              "y": 438.34375,
+              "width": 214.5,
+              "height": 15,
+              "right": 991.5,
+              "bottom": 453.34375
+            },
+            "title": {
+              "x": 777,
+              "y": 464.34375,
+              "width": 214.5,
+              "height": 39,
+              "right": 991.5,
+              "bottom": 503.34375
+            },
+            "excerpt": {
+              "x": 777,
+              "y": 521.34375,
+              "width": 214.5,
+              "height": 51,
+              "right": 991.5,
+              "bottom": 572.34375
+            },
+            "footer": {
+              "x": 777,
+              "y": 608.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 991.5,
+              "bottom": 632.34375
+            }
+          }
+        },
+        {
+          "className": "card high",
+          "card": {
+            "x": 1013.5,
+            "y": 392.34375,
+            "width": 238.5,
+            "height": 252,
+            "right": 1252,
+            "bottom": 644.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.59,
+            "priority": 10.66,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 1025.5,
+              "y": 404.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 1240,
+              "bottom": 428.34375
+            },
+            "labels": {
+              "x": 1174.359375,
+              "y": 406.34375,
+              "width": 65.640625,
+              "height": 20,
+              "right": 1240,
+              "bottom": 426.34375
+            },
+            "dates": {
+              "x": 1025.5,
+              "y": 438.34375,
+              "width": 214.5,
+              "height": 15,
+              "right": 1240,
+              "bottom": 453.34375
+            },
+            "title": {
+              "x": 1025.5,
+              "y": 464.34375,
+              "width": 214.5,
+              "height": 39,
+              "right": 1240,
+              "bottom": 503.34375
+            },
+            "excerpt": {
+              "x": 1025.5,
+              "y": 521.34375,
+              "width": 214.5,
+              "height": 51,
+              "right": 1240,
+              "bottom": 572.34375
+            },
+            "footer": {
+              "x": 1025.5,
+              "y": 608.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 1240,
+              "bottom": 632.34375
+            }
+          }
+        },
+        {
+          "className": "card medium",
+          "card": {
+            "x": 268,
+            "y": 654.34375,
+            "width": 238.5,
+            "height": 252,
+            "right": 506.5,
+            "bottom": 906.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.18,
+            "priority": 10.34,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 280,
+              "y": 666.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 494.5,
+              "bottom": 690.34375
+            },
+            "labels": {
+              "x": 413.890625,
+              "y": 668.34375,
+              "width": 80.609375,
+              "height": 20,
+              "right": 494.5,
+              "bottom": 688.34375
+            },
+            "dates": {
+              "x": 280,
+              "y": 700.34375,
+              "width": 214.5,
+              "height": 15,
+              "right": 494.5,
+              "bottom": 715.34375
+            },
+            "title": {
+              "x": 280,
+              "y": 726.34375,
+              "width": 214.5,
+              "height": 39,
+              "right": 494.5,
+              "bottom": 765.34375
+            },
+            "excerpt": {
+              "x": 280,
+              "y": 783.34375,
+              "width": 214.5,
+              "height": 51,
+              "right": 494.5,
+              "bottom": 834.34375
+            },
+            "footer": {
+              "x": 280,
+              "y": 870.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 494.5,
+              "bottom": 894.34375
+            }
+          }
+        },
+        {
+          "className": "card low",
+          "card": {
+            "x": 516.5,
+            "y": 654.34375,
+            "width": 238.5,
+            "height": 252,
+            "right": 755,
+            "bottom": 906.34375
+          },
+          "badgeFontPx": 9,
+          "labelFontPx": 9,
+          "contrast": {
+            "cardText": 8.11,
+            "priority": 10.3,
+            "overdue": null
+          },
+          "overlap": {
+            "checkboxBadges": false,
+            "badgesOverflow": false,
+            "topDate": false,
+            "datesTitle": false,
+            "titleExcerpt": false,
+            "excerptFooter": false
+          },
+          "clipped": {
+            "title": false,
+            "excerpt": false
+          },
+          "regions": {
+            "top": {
+              "x": 528.5,
+              "y": 666.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 743,
+              "bottom": 690.34375
+            },
+            "labels": {
+              "x": 680.15625,
+              "y": 668.34375,
+              "width": 62.84375,
+              "height": 20,
+              "right": 743,
+              "bottom": 688.34375
+            },
+            "dates": {
+              "x": 528.5,
+              "y": 700.34375,
+              "width": 214.5,
+              "height": 15,
+              "right": 743,
+              "bottom": 715.34375
+            },
+            "title": {
+              "x": 528.5,
+              "y": 726.34375,
+              "width": 214.5,
+              "height": 39,
+              "right": 743,
+              "bottom": 765.34375
+            },
+            "excerpt": {
+              "x": 528.5,
+              "y": 783.34375,
+              "width": 214.5,
+              "height": 51,
+              "right": 743,
+              "bottom": 834.34375
+            },
+            "footer": {
+              "x": 528.5,
+              "y": 870.34375,
+              "width": 214.5,
+              "height": 24,
+              "right": 743,
+              "bottom": 894.34375
+            }
+          }
+        }
+      ],
+      "bulkBar": {
+        "x": 268,
+        "y": 328.34375,
+        "width": 984,
+        "height": 52,
+        "right": 1252,
+        "bottom": 380.34375
+      },
+      "bulkOverflow": false,
+      "newContrast": 7.66,
+      "fontFit": {}
+    }
+  ]
+}

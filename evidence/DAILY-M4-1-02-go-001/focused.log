@@ -1,0 +1,13 @@
+
+Running 5 tests using 1 worker
+
+(node:14020) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › tests\ui-live.spec.js:173:3 › Settings profile, theme, source comparison and delete all desktop (11.8s)
+  ok 2 [chromium] › tests\ui-live.spec.js:173:3 › Settings profile, theme, source comparison and delete all mobile (10.4s)
+  ok 3 [chromium] › tests\ui-live.spec.js:321:1 › Settings result kinds preserve UI policy when success copy changes (4.3s)
+  ok 4 [chromium] › tests\ui-live.spec.js:361:1 › Settings distinguishes server validation and a failed list refresh after Delete All (4.2s)
+  ok 5 [chromium] › tests\ui-live.spec.js:418:1 › Settings cancel, database failures, account isolation and logout use live sessions (8.3s)
+
+  5 passed (58.9s)
+Exit code: 0

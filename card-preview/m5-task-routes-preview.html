@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily — M5 task route study</title>
+    <style>
+      * { box-sizing: border-box; }
+      :root { font: 14px system-ui, sans-serif; }
+      body {
+        margin: 0;
+        --bg: #f5f3ef;
+        --side: #ece9e2;
+        --surface: #fffdf9;
+        --line: #d7d8d3;
+        --text: #292d30;
+        --muted: #62686d;
+        --accent: #365d74;
+        --accent-contrast: #ffffff;
+        --danger: #b34d4d;
+        --medium: #f4e7ae;
+        --medium-text: #363126;
+        background: var(--bg);
+        color: var(--text);
+      }
+      body.dark {
+        --bg: #20252b;
+        --side: #1b2026;
+        --surface: #2b3239;
+        --line: #414950;
+        --text: #ecebe5;
+        --muted: #b2b9bc;
+        --accent: #9bbbd0;
+        --accent-contrast: #182630;
+        --danger: #ef9999;
+        --medium: #4a4535;
+        --medium-text: #f3edda;
+        color-scheme: dark;
+      }
+      button, input, select { font: inherit; }
+      button { min-height: 38px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); color: var(--text); cursor: pointer; }
+      button:hover { border-color: var(--accent); }
+      button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      .primary { background: var(--accent); color: var(--accent-contrast); border-color: var(--accent); font-weight: 650; }
+      .danger { color: var(--danger); }
+      .mobile-bar { height: 56px; display: flex; align-items: center; gap: 12px; padding: 0 14px; background: var(--side); border-bottom: 1px solid var(--line); }
+      .mobile-bar strong { font-size: 19px; }
+      .menu { font-size: 22px; line-height: 1; }
+      .sidebar { display: none; }
+      main { max-width: 620px; margin: auto; padding: 22px 14px 35px; }
+      .page-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 22px; }
+      .eyebrow { color: var(--muted); font-size: 12px; }
+      h1 { font-size: 29px; line-height: 1.15; margin: 5px 0 3px; }
+      .subtitle { color: var(--muted); font-size: 13px; }
+      .page-head .new { white-space: nowrap; font-size: 13px; }
+      .route-panel { width: 100%; max-width: 850px; }
+      .route-top { margin-bottom: 8px; }
+      .route-top small { font-size: 11px; color: var(--muted); letter-spacing: .025em; }
+      .task-title { width: 100%; min-height: 56px; padding: 7px 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; color: var(--text); font-size: 28px; font-weight: 700; line-height: 1.2; }
+      .task-title::placeholder { color: var(--muted); opacity: 1; }
+      .detail-title { margin: 5px 0 10px; font-size: 28px; line-height: 1.2; overflow-wrap: anywhere; }
+      .badges { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 17px; }
+      .badge { padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; font-size: 11px; font-weight: 700; }
+      .badge.overdue { background: #9f3535; border-color: #9f3535; color: #fff; }
+      .dark .badge.overdue { background: #ef9999; border-color: #ef9999; color: #2c1d1d; }
+      .badge.medium { background: var(--medium); color: var(--medium-text); border-color: transparent; }
+      .properties { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 15px 12px; margin: 18px 0 26px; }
+      .field { min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+      .field label, .field-label { color: var(--muted); font-size: 11px; }
+      .field input, .field select { width: 100%; min-width: 0; height: 38px; padding: 7px 9px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--text); }
+      .field .value { min-width: 0; min-height: 22px; line-height: 1.45; overflow-wrap: anywhere; }
+      .metadata { grid-column: 1 / -1; }
+      .meta-desktop { display: none; }
+      .meta-fields { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 13px 12px; }
+      .mobile-meta { display: none; }
+      .mobile-meta .meta-bottom { grid-column: 1 / -1; display: flex; align-items: end; justify-content: space-between; gap: 8px; min-width: 0; }
+      .mobile-meta .meta-bottom .field { flex: 1; }
+      .mobile-meta .meta-actions { display: flex; gap: 8px; flex: none; }
+      .mobile-meta .meta-actions button { padding: 8px 10px; white-space: nowrap; }
+      .details-heading { margin: 0 0 13px; font-size: 18px; }
+      .ribbon { display: flex; flex-wrap: wrap; gap: 4px; padding: 8px; border: 1px solid var(--line); border-radius: 8px 8px 0 0; background: var(--side); }
+      .ribbon button { min-width: 32px; min-height: 32px; padding: 5px 8px; background: var(--surface); font-size: 13px; line-height: 1; }
+      .ribbon .strong { font-weight: 800; font-size: 17px; }
+      .ribbon .italic { font-style: italic; font-family: Georgia, serif; font-weight: 700; font-size: 18px; }
+      .ribbon .underline { text-decoration: underline; font-size: 17px; font-weight: 700; }
+      .editor { min-height: 360px; padding: 17px 16px; border: 1px solid var(--line); border-top: 0; border-radius: 0 0 8px 8px; background: var(--surface); line-height: 1.65; outline: none; overflow-wrap: anywhere; }
+      .editor.empty { color: var(--muted); }
+      .editor p { margin: 0 0 12px; }
+      .editor ul { padding-left: 23px; margin: 10px 0; }
+      .editor li { padding: 2px 0; }
+      .editor h3 { font-size: 16px; margin: 0 0 9px; }
+      .hint { display: block; color: var(--muted); font-size: 11px; margin-top: 5px; }
+      .detail-body { min-height: 220px; padding: 4px 0; line-height: 1.65; }
+      .detail-body p { margin: 0 0 12px; }
+      .detail-body ul { margin: 8px 0 0; padding-left: 22px; }
+      .detail-body li { padding: 2px 0; }
+      .detail-body li.done { text-decoration: line-through; color: var(--muted); }
+      .detail-body .checklist { list-style: none; padding-left: 0; }
+      .detail-body .checklist li { display: flex; align-items: baseline; gap: 8px; }
+      .detail-body .checklist input { accent-color: var(--accent); }
+      .footer { display: flex; justify-content: flex-end; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+      .footer .spacer { flex: 1; }
+      .footer button { white-space: nowrap; }
+      .footer .danger { border-color: color-mix(in srgb, var(--danger) 55%, var(--line)); }
+      .route-panel[data-route="new"] .detail-only, .route-panel[data-route="edit"] .detail-only, .route-panel[data-route="view"] .form-only { display: none; }
+      .route-panel[data-route="new"] .edit-only, .route-panel[data-route="view"] .edit-only { display: none; }
+      .route-panel[data-route="edit"] .new-only, .route-panel[data-route="view"] .new-only { display: none; }
+      .route-panel[data-route="new"] .existing-only { display: none; }
+      @media (max-width: 700px) {
+        main { padding-top: 18px; }
+        .page-head { margin-bottom: 18px; }
+        body[data-route="view"] .page-head .new, body[data-route="edit"] .page-head .new { display: none; }
+        .task-title { min-height: 50px; font-size: 26px; }
+        .properties { margin: 15px 0 20px; gap: 12px; }
+        .metadata { border-top: 1px solid var(--line); padding-top: 12px; }
+        .route-panel[data-route="new"] .metadata, .route-panel[data-route="edit"] .metadata { display: none; }
+        .route-panel[data-route="edit"] .mobile-meta { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); }
+        .route-panel[data-route="edit"] .footer { display: none; }
+        .ribbon { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; }
+        .ribbon button { flex: none; }
+        .editor { min-height: max(480px, 62dvh); }
+      }
+      @media (min-width: 701px) {
+        .mobile-bar { display: none; }
+        .sidebar { display: flex; position: fixed; inset: 0 auto 0 0; width: 240px; flex-direction: column; padding: 24px 18px; background: var(--side); border-right: 1px solid var(--line); }
+        .sidebar-brand { font-size: 21px; font-weight: 700; margin-bottom: 34px; }
+        .sidebar small { color: var(--muted); margin: 0 10px 10px; }
+        .sidebar-nav { padding: 12px 10px; border-radius: 8px; font-weight: 650; }
+        .sidebar-nav.active { background: color-mix(in srgb, var(--accent) 14%, var(--side)); }
+        .sidebar-profile { margin-top: auto; padding: 14px 10px; border-top: 1px solid var(--line); }
+        .sidebar-profile span { display: block; color: var(--muted); font-size: 12px; margin-top: 3px; }
+        .sidebar-logout { margin: 12px 10px 0; }
+        main { max-width: 1120px; margin-left: calc(240px + max(0px, (100vw - 240px - 1120px) / 2)); padding: 32px 28px 50px; }
+        .page-head { margin-bottom: 27px; }
+        .properties { grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px 16px; }
+        .metadata { display: none; }
+        .meta-desktop { display: contents; }
+        .editor { min-height: 390px; }
+      }
+      @media (max-width: 390px) {
+        .footer .spacer { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="mobile-bar"><span class="menu" aria-hidden="true">☰</span><strong>◈ Daily</strong></div>
+    <aside class="sidebar" aria-label="Workspace sidebar"><div class="sidebar-brand">◈ Daily</div><small>WORKSPACE</small><div class="sidebar-nav active">☷ &nbsp; My Tasks</div><div class="sidebar-nav">⚙ &nbsp; Settings</div><div class="sidebar-profile"><strong>Aditya</strong><span>Personal workspace</span></div><div class="sidebar-logout">Keluar</div></aside>
+    <main>
+      <header class="page-head"><div><div class="eyebrow">Wednesday, December 30, 2026</div><h1>My Tasks</h1><div class="subtitle">A little progress every day.</div></div><button class="new primary" type="button" data-go="new">＋ New task</button></header>
+      <section class="route-panel" data-route="new" aria-label="Task route preview">
+        <div class="route-top"><small>WORKSPACE / TASK DETAILS <span class="new-only">/ NEW</span><span class="edit-only">/ EDIT</span></small></div>
+        <div class="form-only"><input class="task-title new-only" aria-label="Task title" placeholder="Untitled task"><input class="task-title edit-only" aria-label="Task title" value="Prepare presentation"></div>
+        <div class="detail-only"><h2 class="detail-title">Prepare presentation</h2><div class="badges"><span class="badge overdue">Overdue</span><span class="badge">To Do</span><span class="badge medium">MEDIUM</span></div></div>
+        <div class="properties">
+          <div class="field"><label class="form-only" for="priority">Priority</label><span class="detail-only field-label">Priority</span><select class="form-only" id="priority"><option class="new-only" value="">Select priority</option><option class="edit-only" value="MEDIUM">MEDIUM</option><option>LOW</option><option>HIGH</option></select><span class="detail-only value">Medium</span></div>
+          <div class="field"><label class="form-only" for="start">Start date</label><span class="detail-only field-label">Start date</span><input class="form-only" id="start" type="date" value="2026-12-30"><span class="detail-only value">28 December 2026</span></div>
+          <div class="field"><label class="form-only" for="due">Due date</label><span class="detail-only field-label">Due date</span><input class="form-only" id="due" type="date"><span class="detail-only value">29 December 2026</span></div>
+          <div class="meta-desktop">
+            <div class="field"><span class="field-label">Created date</span><span class="value new-only">Set on save</span><span class="value existing-only">28 Dec 2026 · 09:00</span></div>
+            <div class="field"><span class="field-label">Modified date</span><span class="value new-only">Set on save</span><span class="value existing-only">30 Dec 2026 · 11:59</span></div>
+            <div class="field"><span class="field-label">Modified by</span><span class="value">Aditya</span></div>
+          </div>
+          <div class="metadata"><div class="meta-fields">
+            <div class="field"><span class="field-label">Created date</span><span class="value new-only">Set on save</span><span class="value existing-only">28 Dec 2026 · 09:00</span></div>
+            <div class="field"><span class="field-label">Modified date</span><span class="value new-only">Set on save</span><span class="value existing-only">30 Dec 2026 · 11:59</span></div>
+            <div class="field"><span class="field-label">Modified by</span><span class="value">Aditya</span></div>
+          </div></div>
+        </div>
+        <h2 class="details-heading">Details</h2>
+        <div class="form-only ribbon" role="toolbar" aria-label="Text formatting"><button class="strong" title="Bold">B</button><button class="italic" title="Italic">I</button><button class="underline" title="Underline">U</button><button>Text</button><button><b>H₁</b></button><button><b>H₂</b></button><button title="Bullet list">☷</button><button title="Numbered list">☰</button><button title="Checklist">☑</button><button title="Quote">❞</button><button title="Code block">‹/›</button><button>— Divider</button><button title="Undo">↶</button><button title="Redo">↷</button></div>
+        <div class="editor empty new-only" contenteditable="true" role="textbox" aria-label="Task details">Write your task details here…</div>
+        <div class="editor edit-only" contenteditable="true" role="textbox" aria-label="Task details"><h3>Presentation plan</h3><p>Finish the opening slides, check the figures, and send the deck to the team for review.</p><ul><li>Outline the story</li><li>Review the figures</li><li>Share the draft</li></ul></div>
+        <div class="detail-body detail-only"><h3>Presentation plan</h3><p>Finish the opening slides, check the figures, and send the deck to the team for review.</p><ul class="checklist"><li class="done"><input type="checkbox" checked disabled>Outline the story</li><li><input type="checkbox" disabled>Review the figures</li><li><input type="checkbox" disabled>Share the draft</li></ul></div>
+        <small class="hint form-only">Write freely. Select text to format it, or insert content at the cursor.</small>
+        <div class="mobile-meta edit-only">
+          <div class="field"><span class="field-label">Created date</span><span class="value">28 Dec 2026 · 09:00</span></div>
+          <div class="field"><span class="field-label">Modified date</span><span class="value">30 Dec 2026 · 11:59</span></div>
+          <div class="meta-bottom"><div class="field"><span class="field-label">Modified by</span><span class="value">Aditya</span></div><div class="meta-actions"><button type="button" data-go="view">Cancel</button><button class="primary" type="button">Save changes</button></div></div>
+        </div>
+        <div class="footer"><button class="detail-only" type="button" data-go="list">Back to tasks</button><span class="spacer"></span><button class="detail-only danger" type="button">Delete</button><button class="detail-only" type="button" data-go="edit">Edit</button><button class="detail-only primary" type="button">Done</button><button class="form-only" type="button" data-go="view">Cancel</button><button class="form-only primary new-only" type="button">Create task</button><button class="form-only primary edit-only" type="button">Save changes</button></div>
+      </section>
+    </main>
+    <script>
+      const params = new URLSearchParams(location.search);
+      const route = ['new', 'view', 'edit'].includes(params.get('route')) ? params.get('route') : 'new';
+      document.body.classList.toggle('dark', params.get('theme') === 'dark');
+      document.body.dataset.route = route;
+      document.querySelector('.route-panel').dataset.route = route;
+      document.title = `Daily — ${route === 'view' ? '/8' : route === 'edit' ? '/8/edit' : '/new'} preview`;
+      if (route === 'new') document.querySelector('.page-head .new').hidden = true;
+      if (route === 'edit') {
+        document.querySelector('#priority').value = 'MEDIUM';
+        document.querySelector('#start').value = '2026-12-28';
+        document.querySelector('#due').value = '2026-12-29';
+      }
+      if (route === 'new') document.querySelector('.footer [data-go="view"]').dataset.go = 'list';
+      document.querySelectorAll('[data-go]').forEach(button => button.addEventListener('click', () => {
+        const next = button.dataset.go;
+        location.href = next === 'list' ? 'm5-list-route-preview.html' : `?route=${next}&theme=${params.get('theme') === 'dark' ? 'dark' : 'light'}`;
+      }));
+    </script>
+  </body>
+</html>

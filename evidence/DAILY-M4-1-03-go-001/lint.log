@@ -1,0 +1,9 @@
+code_commit=703343e3e552ed944153b86adeb163430e388c3b
+command=npm run lint
+config=eslint.config.js; package-lock.json
+scope=src tests playwright.config.js eslint.config.js
+
+> lint
+> eslint src tests playwright.config.js eslint.config.js
+
+exit=0

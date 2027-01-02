@@ -1,0 +1,37 @@
+
+> test
+> playwright test --project=chromium
+
+
+Running 20 tests using 4 workers
+
+(node:14976) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:11548) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:27076) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:7044) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chromium] › tests\health.spec.js:4:1 › Chromium sees unavailable health when MySQL is unreachable (4.5s)
+  ok  4 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (2.7s)
+  ok  3 [chromium] › tests\task-editor.spec.js:91:3 › create and edit dialog desktop (7.0s)
+  ok  5 [chromium] › tests\ui.spec.js:96:1 › source list reference at desktop and mobile widths (5.3s)
+  ok  7 [chromium] › tests\ui.spec.js:153:1 › profile and auth errors render as text (596ms)
+  ok  6 [chromium] › tests\task-editor.spec.js:91:3 › create and edit dialog mobile (2.6s)
+  ok  9 [chromium] › tests\task-editor.spec.js:177:1 › Delta formats and malicious content stay bounded (904ms)
+  ok 10 [chromium] › tests\task-editor.spec.js:226:1 › checklist and divider produce accepted Delta (1.2s)
+  ok  8 [chromium] › tests\ui.spec.js:171:5 › desktop › source and implementation auth states (3.4s)
+  ok 11 [chromium] › tests\task-editor.spec.js:245:1 › save failure preserves draft and blocked asset disables save (1.4s)
+  ok 12 [chromium] › tests\ui.spec.js:235:5 › desktop › empty shell and responsive navigation (1.6s)
+  ok 13 [chromium] › tests\ui.spec.js:171:5 › mobile › source and implementation auth states (2.3s)
+  ok 14 [chromium] › tests\ui.spec.js:235:5 › mobile › empty shell and responsive navigation (2.1s)
+  ok  2 [chromium] › tests\ui-live.spec.js:151:1 › registration, login, reload, two accounts and sign-out use MySQL (7.9s)
+  ok 15 [chromium] › tests\ui-live.spec.js:211:3 › desktop live auth and empty shell (2.8s)
+  ok 16 [chromium] › tests\ui-live.spec.js:211:3 › mobile live auth and empty shell (3.1s)
+  ok 17 [chromium] › tests\ui-live.spec.js:270:1 › task list, editor, persistence and account isolation in Chromium (15.0s)
+  ok 18 [chromium] › tests\ui-live.spec.js:418:1 › task failures preserve draft and server-backed list (2.9s)
+  ok 19 [chromium] › tests\ui-live.spec.js:493:1 › hostile task text remains text and session expiry hides task data (2.7s)
+  ok 20 [chromium] › tests\ui-live.spec.js:535:1 › duplicate, invalid and expired sessions, and database outage stay signed out (4.4s)
+
+  20 passed (1.0m)

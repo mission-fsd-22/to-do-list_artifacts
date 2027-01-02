@@ -1,0 +1,1334 @@
+{
+  "root": "C:\\Workspace\\to-do-list",
+  "method": {
+    "node": "v24.19.0",
+    "espree": "11.2.0",
+    "files": 30
+  },
+  "units": [
+    {
+      "path": "src/account-contract.js",
+      "type": "js",
+      "imports": [],
+      "exports": [
+        {
+          "name": "AccountValidationError",
+          "line": 1
+        },
+        {
+          "name": "validateProfileChange",
+          "line": 19
+        },
+        {
+          "name": "validateThemeChange",
+          "line": 27
+        }
+      ],
+      "calls": [],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/account-repository.js",
+      "type": "js",
+      "imports": [],
+      "exports": [
+        {
+          "name": "createAccount",
+          "line": 32
+        },
+        {
+          "name": "findCredentials",
+          "line": 52
+        },
+        {
+          "name": "createSession",
+          "line": 60
+        },
+        {
+          "name": "findSessionProfile",
+          "line": 67
+        },
+        {
+          "name": "changeProfile",
+          "line": 87
+        },
+        {
+          "name": "changeTheme",
+          "line": 96
+        },
+        {
+          "name": "revokeSession",
+          "line": 105
+        }
+      ],
+      "calls": [],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/app.js",
+      "type": "js",
+      "imports": [
+        {
+          "source": "express",
+          "line": 1
+        },
+        {
+          "source": "node:url",
+          "line": 2
+        },
+        {
+          "source": "./db.js",
+          "line": 3
+        },
+        {
+          "source": "./account-contract.js",
+          "line": 4
+        },
+        {
+          "source": "./task-discovery.js",
+          "line": 9
+        },
+        {
+          "source": "./task-contract.js",
+          "line": 10
+        },
+        {
+          "source": "./task-repository.js",
+          "line": 15
+        },
+        {
+          "source": "./auth.js",
+          "line": 24
+        },
+        {
+          "source": "./account-repository.js",
+          "line": 35
+        }
+      ],
+      "exports": [
+        {
+          "name": "createApp",
+          "line": 45
+        }
+      ],
+      "calls": [
+        {
+          "name": "express",
+          "line": 46
+        },
+        {
+          "name": "fileURLToPath",
+          "line": 53
+        },
+        {
+          "name": "fileURLToPath",
+          "line": 57
+        },
+        {
+          "name": "probeDb",
+          "line": 60
+        },
+        {
+          "name": "readSessionCookie",
+          "line": 78
+        },
+        {
+          "name": "findSessionProfile",
+          "line": 84
+        },
+        {
+          "name": "tokenHash",
+          "line": 84
+        },
+        {
+          "name": "validateRegistration",
+          "line": 94
+        },
+        {
+          "name": "hashPassword",
+          "line": 98
+        },
+        {
+          "name": "createAccount",
+          "line": 99
+        },
+        {
+          "name": "validateLogin",
+          "line": 109
+        },
+        {
+          "name": "findCredentials",
+          "line": 120
+        },
+        {
+          "name": "verifyPassword",
+          "line": 123
+        },
+        {
+          "name": "newSession",
+          "line": 132
+        },
+        {
+          "name": "createSession",
+          "line": 133
+        },
+        {
+          "name": "setSessionCookie",
+          "line": 135
+        },
+        {
+          "name": "changeProfile",
+          "line": 167
+        },
+        {
+          "name": "changeTheme",
+          "line": 172
+        },
+        {
+          "name": "validateTaskDraft",
+          "line": 203
+        },
+        {
+          "name": "createTask",
+          "line": 204
+        },
+        {
+          "name": "validateDiscoveryQuery",
+          "line": 209
+        },
+        {
+          "name": "listTasks",
+          "line": 210
+        },
+        {
+          "name": "deleteAllTasks",
+          "line": 216
+        },
+        {
+          "name": "getTask",
+          "line": 224
+        },
+        {
+          "name": "validateTaskDraft",
+          "line": 232
+        },
+        {
+          "name": "updateTask",
+          "line": 233
+        },
+        {
+          "name": "validateTaskStatus",
+          "line": 241
+        },
+        {
+          "name": "setTaskStatus",
+          "line": 242
+        },
+        {
+          "name": "deleteTask",
+          "line": 250
+        },
+        {
+          "name": "readSessionCookie",
+          "line": 262
+        },
+        {
+          "name": "revokeSession",
+          "line": 263
+        },
+        {
+          "name": "tokenHash",
+          "line": 263
+        },
+        {
+          "name": "clearSessionCookie",
+          "line": 266
+        }
+      ],
+      "routes": [
+        {
+          "method": "use",
+          "path": null,
+          "line": 49
+        },
+        {
+          "method": "use",
+          "path": "/vendor/quill",
+          "line": 50
+        },
+        {
+          "method": "use",
+          "path": null,
+          "line": 57
+        },
+        {
+          "method": "get",
+          "path": "/health",
+          "line": 58
+        },
+        {
+          "method": "post",
+          "path": "/api/accounts",
+          "line": 93
+        },
+        {
+          "method": "post",
+          "path": "/api/sessions",
+          "line": 108
+        },
+        {
+          "method": "get",
+          "path": "/api/profile",
+          "line": 142
+        },
+        {
+          "method": "patch",
+          "path": "/api/profile",
+          "line": 165
+        },
+        {
+          "method": "patch",
+          "path": "/api/profile/theme",
+          "line": 170
+        },
+        {
+          "method": "post",
+          "path": "/api/tasks",
+          "line": 201
+        },
+        {
+          "method": "get",
+          "path": "/api/tasks",
+          "line": 207
+        },
+        {
+          "method": "delete",
+          "path": "/api/tasks",
+          "line": 214
+        },
+        {
+          "method": "get",
+          "path": "/api/tasks/:id",
+          "line": 220
+        },
+        {
+          "method": "put",
+          "path": "/api/tasks/:id",
+          "line": 228
+        },
+        {
+          "method": "patch",
+          "path": "/api/tasks/:id/status",
+          "line": 237
+        },
+        {
+          "method": "delete",
+          "path": "/api/tasks/:id",
+          "line": 246
+        },
+        {
+          "method": "delete",
+          "path": "/api/sessions/current",
+          "line": 258
+        },
+        {
+          "method": "use",
+          "path": null,
+          "line": 272
+        },
+        {
+          "method": "use",
+          "path": null,
+          "line": 275
+        }
+      ],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/auth.js",
+      "type": "js",
+      "imports": [
+        {
+          "source": "node:crypto",
+          "line": 1
+        },
+        {
+          "source": "node:util",
+          "line": 7
+        }
+      ],
+      "exports": [
+        {
+          "name": "validateRegistration",
+          "line": 14
+        },
+        {
+          "name": "validateLogin",
+          "line": 46
+        },
+        {
+          "name": "hashPassword",
+          "line": 67
+        },
+        {
+          "name": "verifyPassword",
+          "line": 73
+        },
+        {
+          "name": "newSession",
+          "line": 91
+        },
+        {
+          "name": "tokenHash",
+          "line": 96
+        },
+        {
+          "name": "readSessionCookie",
+          "line": 100
+        },
+        {
+          "name": "setSessionCookie",
+          "line": 109
+        },
+        {
+          "name": "clearSessionCookie",
+          "line": 119
+        }
+      ],
+      "calls": [
+        {
+          "name": "promisify",
+          "line": 9
+        },
+        {
+          "name": "randomBytes",
+          "line": 68
+        },
+        {
+          "name": "timingSafeEqual",
+          "line": 88
+        },
+        {
+          "name": "randomBytes",
+          "line": 92
+        },
+        {
+          "name": "createHash",
+          "line": 97
+        }
+      ],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/config.js",
+      "type": "js",
+      "imports": [
+        {
+          "source": "node:fs",
+          "line": 1
+        }
+      ],
+      "exports": [
+        {
+          "name": "readConfig",
+          "line": 13
+        }
+      ],
+      "calls": [
+        {
+          "name": "readFileSync",
+          "line": 57
+        }
+      ],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/db.js",
+      "type": "js",
+      "imports": [
+        {
+          "source": "mysql2/promise",
+          "line": 1
+        }
+      ],
+      "exports": [
+        {
+          "name": "createDb",
+          "line": 3
+        },
+        {
+          "name": "probeDb",
+          "line": 16
+        }
+      ],
+      "calls": [],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/migrate.js",
+      "type": "js",
+      "imports": [
+        {
+          "source": "node:fs/promises",
+          "line": 1
+        },
+        {
+          "source": "./config.js",
+          "line": 2
+        },
+        {
+          "source": "./db.js",
+          "line": 3
+        }
+      ],
+      "exports": [],
+      "calls": [
+        {
+          "name": "readConfig",
+          "line": 6
+        },
+        {
+          "name": "createDb",
+          "line": 7
+        },
+        {
+          "name": "readFile",
+          "line": 19
+        }
+      ],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/migrations/001_accounts.sql",
+      "type": "sql",
+      "imports": [],
+      "exports": [],
+      "calls": [],
+      "routes": [],
+      "assets": [],
+      "tables": [
+        "accounts",
+        "sessions"
+      ],
+      "foreignKeys": [
+        {
+          "column": "account_id",
+          "table": "accounts",
+          "target": "id"
+        }
+      ]
+    },
+    {
+      "path": "src/migrations/002_tasks.sql",
+      "type": "sql",
+      "imports": [],
+      "exports": [],
+      "calls": [],
+      "routes": [],
+      "assets": [],
+      "tables": [
+        "tasks"
+      ],
+      "foreignKeys": [
+        {
+          "column": "account_id",
+          "table": "accounts",
+          "target": "id"
+        },
+        {
+          "column": "modified_by_account_id",
+          "table": "accounts",
+          "target": "id"
+        }
+      ]
+    },
+    {
+      "path": "src/migrations/003_account_theme.sql",
+      "type": "sql",
+      "imports": [],
+      "exports": [],
+      "calls": [],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/server.js",
+      "type": "js",
+      "imports": [
+        {
+          "source": "./config.js",
+          "line": 1
+        },
+        {
+          "source": "./db.js",
+          "line": 2
+        },
+        {
+          "source": "./app.js",
+          "line": 3
+        }
+      ],
+      "exports": [],
+      "calls": [
+        {
+          "name": "readConfig",
+          "line": 6
+        },
+        {
+          "name": "createDb",
+          "line": 7
+        },
+        {
+          "name": "createApp",
+          "line": 8
+        }
+      ],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/task-contract.js",
+      "type": "js",
+      "imports": [],
+      "exports": [
+        {
+          "name": "TaskValidationError",
+          "line": 20
+        },
+        {
+          "name": "validateTaskStatus",
+          "line": 28
+        },
+        {
+          "name": "validateTaskContent",
+          "line": 70
+        },
+        {
+          "name": "validateTaskDraft",
+          "line": 137
+        }
+      ],
+      "calls": [],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/task-discovery-fields.js",
+      "type": "js",
+      "imports": [],
+      "exports": [
+        {
+          "name": "discoveryField",
+          "line": 35
+        }
+      ],
+      "calls": [],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/task-discovery.js",
+      "type": "js",
+      "imports": [
+        {
+          "source": "./task-contract.js",
+          "line": 1
+        },
+        {
+          "source": "./task-discovery-fields.js",
+          "line": 2
+        }
+      ],
+      "exports": [
+        {
+          "name": "validateDiscoveryQuery",
+          "line": 51
+        }
+      ],
+      "calls": [
+        {
+          "name": "discoveryField",
+          "line": 70
+        },
+        {
+          "name": "discoveryField",
+          "line": 103
+        }
+      ],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/task-repository.js",
+      "type": "js",
+      "imports": [
+        {
+          "source": "./task-discovery-fields.js",
+          "line": 1
+        }
+      ],
+      "exports": [
+        {
+          "name": "listTasks",
+          "line": 190
+        },
+        {
+          "name": "getTask",
+          "line": 201
+        },
+        {
+          "name": "createTask",
+          "line": 205
+        },
+        {
+          "name": "updateTask",
+          "line": 227
+        },
+        {
+          "name": "setTaskStatus",
+          "line": 253
+        },
+        {
+          "name": "deleteTask",
+          "line": 267
+        },
+        {
+          "name": "deleteAllTasks",
+          "line": 277
+        }
+      ],
+      "calls": [
+        {
+          "name": "discoveryField",
+          "line": 89
+        },
+        {
+          "name": "discoveryField",
+          "line": 157
+        }
+      ],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/ui/account-client.js",
+      "type": "js",
+      "imports": [
+        {
+          "source": "./daily.js",
+          "line": 2
+        },
+        {
+          "source": "./task-client.js",
+          "line": 3
+        },
+        {
+          "source": "./json-transport.js",
+          "line": 4
+        },
+        {
+          "source": "./settings-result.js",
+          "line": 5
+        }
+      ],
+      "exports": [],
+      "calls": [
+        {
+          "name": "settingsResult",
+          "line": 28
+        },
+        {
+          "name": "requestJson",
+          "line": 46
+        },
+        {
+          "name": "settingsResult",
+          "line": 67
+        },
+        {
+          "name": "requestJson",
+          "line": 69
+        },
+        {
+          "name": "settingsResult",
+          "line": 78
+        },
+        {
+          "name": "settingsResult",
+          "line": 89
+        },
+        {
+          "name": "requestJson",
+          "line": 104
+        },
+        {
+          "name": "createDailyUI",
+          "line": 118
+        },
+        {
+          "name": "requestJson",
+          "line": 138
+        },
+        {
+          "name": "settingsResult",
+          "line": 147
+        },
+        {
+          "name": "settingsResult",
+          "line": 157
+        },
+        {
+          "name": "settingsResult",
+          "line": 173
+        },
+        {
+          "name": "settingsResult",
+          "line": 188
+        },
+        {
+          "name": "settingsResult",
+          "line": 198
+        },
+        {
+          "name": "settingsResult",
+          "line": 202
+        },
+        {
+          "name": "createTaskWorkspace",
+          "line": 209
+        }
+      ],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/ui/daily.css",
+      "type": "css",
+      "imports": [],
+      "exports": [],
+      "calls": [],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/ui/daily.js",
+      "type": "js",
+      "imports": [
+        {
+          "source": "./settings-result.js",
+          "line": 2
+        }
+      ],
+      "exports": [
+        {
+          "name": "createDailyUI",
+          "line": 63
+        }
+      ],
+      "calls": [
+        {
+          "name": "settingsResult",
+          "line": 72
+        },
+        {
+          "name": "settingsResult",
+          "line": 156
+        },
+        {
+          "name": "settingsResult",
+          "line": 234
+        },
+        {
+          "name": "settingsResult",
+          "line": 243
+        },
+        {
+          "name": "settingsResult",
+          "line": 250
+        }
+      ],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/ui/index.html",
+      "type": "html",
+      "imports": [],
+      "exports": [],
+      "calls": [],
+      "routes": [],
+      "assets": [
+        "/daily.css",
+        "/task-editor.css",
+        "/task-list.css",
+        "/task-discovery-ui.css",
+        "/account-client.js"
+      ],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/ui/json-transport.js",
+      "type": "js",
+      "imports": [],
+      "exports": [
+        {
+          "name": "requestJson",
+          "line": 3
+        }
+      ],
+      "calls": [],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/ui/local-calendar.js",
+      "type": "js",
+      "imports": [],
+      "exports": [
+        {
+          "name": "localDay",
+          "line": 2
+        },
+        {
+          "name": "localMidnight",
+          "line": 13
+        }
+      ],
+      "calls": [],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/ui/settings-result.js",
+      "type": "js",
+      "imports": [],
+      "exports": [
+        {
+          "name": "settingsResultKind",
+          "line": 1
+        },
+        {
+          "name": "settingsResult",
+          "line": 11
+        }
+      ],
+      "calls": [],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/ui/task-client.js",
+      "type": "js",
+      "imports": [
+        {
+          "source": "./task-editor.js",
+          "line": 2
+        },
+        {
+          "source": "./task-list.js",
+          "line": 3
+        },
+        {
+          "source": "./json-transport.js",
+          "line": 4
+        },
+        {
+          "source": "./task-discovery-ui.js",
+          "line": 5
+        },
+        {
+          "source": "./local-calendar.js",
+          "line": 6
+        }
+      ],
+      "exports": [
+        {
+          "name": "createTaskWorkspace",
+          "line": 33
+        }
+      ],
+      "calls": [
+        {
+          "name": "localDay",
+          "line": 12
+        },
+        {
+          "name": "localMidnight",
+          "line": 26
+        },
+        {
+          "name": "localMidnight",
+          "line": 27
+        },
+        {
+          "name": "createTaskDiscoveryUI",
+          "line": 48
+        },
+        {
+          "name": "requestJson",
+          "line": 71
+        },
+        {
+          "name": "requestJson",
+          "line": 93
+        },
+        {
+          "name": "createTaskEditor",
+          "line": 112
+        },
+        {
+          "name": "requestJson",
+          "line": 126
+        },
+        {
+          "name": "createTaskList",
+          "line": 139
+        }
+      ],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/ui/task-discovery-ui.css",
+      "type": "css",
+      "imports": [],
+      "exports": [],
+      "calls": [],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/ui/task-discovery-ui.js",
+      "type": "js",
+      "imports": [],
+      "exports": [
+        {
+          "name": "createTaskDiscoveryUI",
+          "line": 12
+        }
+      ],
+      "calls": [],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/ui/task-editor.css",
+      "type": "css",
+      "imports": [],
+      "exports": [],
+      "calls": [],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/ui/task-editor.js",
+      "type": "js",
+      "imports": [
+        {
+          "source": "./task-rich-content.js",
+          "line": 2
+        },
+        {
+          "source": "./local-calendar.js",
+          "line": 8
+        }
+      ],
+      "exports": [
+        {
+          "name": "createTaskEditor",
+          "line": 30
+        }
+      ],
+      "calls": [
+        {
+          "name": "validTaskContent",
+          "line": 126
+        },
+        {
+          "name": "validTaskContent",
+          "line": 161
+        },
+        {
+          "name": "localDay",
+          "line": 173
+        },
+        {
+          "name": "loadTaskQuill",
+          "line": 186
+        },
+        {
+          "name": "emptyTaskContent",
+          "line": 202
+        }
+      ],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/ui/task-list.css",
+      "type": "css",
+      "imports": [],
+      "exports": [],
+      "calls": [],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/ui/task-list.js",
+      "type": "js",
+      "imports": [
+        {
+          "source": "./task-rich-content.js",
+          "line": 2
+        }
+      ],
+      "exports": [
+        {
+          "name": "createTaskList",
+          "line": 70
+        }
+      ],
+      "calls": [
+        {
+          "name": "loadTaskQuill",
+          "line": 82
+        },
+        {
+          "name": "validTaskContent",
+          "line": 181
+        }
+      ],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    },
+    {
+      "path": "src/ui/task-rich-content.js",
+      "type": "js",
+      "imports": [],
+      "exports": [
+        {
+          "name": "emptyTaskContent",
+          "line": 4
+        },
+        {
+          "name": "taskQuillFormats",
+          "line": 20
+        },
+        {
+          "name": "validTaskContent",
+          "line": 22
+        },
+        {
+          "name": "loadTaskQuill",
+          "line": 136
+        }
+      ],
+      "calls": [],
+      "routes": [],
+      "assets": [],
+      "tables": [],
+      "foreignKeys": []
+    }
+  ],
+  "clones": [
+    {
+      "snippet": "await connection.commit();\nreturn result;\n} catch (error) {\ntry {",
+      "occurrences": [
+        {
+          "path": "src/account-repository.js",
+          "line": 17
+        },
+        {
+          "path": "src/task-repository.js",
+          "line": 60
+        }
+      ]
+    },
+    {
+      "snippet": "return result;\n} catch (error) {\ntry {\nawait connection.rollback();",
+      "occurrences": [
+        {
+          "path": "src/account-repository.js",
+          "line": 18
+        },
+        {
+          "path": "src/task-repository.js",
+          "line": 61
+        }
+      ]
+    },
+    {
+      "snippet": "} catch (error) {\ntry {\nawait connection.rollback();\n} catch {",
+      "occurrences": [
+        {
+          "path": "src/account-repository.js",
+          "line": 19
+        },
+        {
+          "path": "src/task-repository.js",
+          "line": 62
+        },
+        {
+          "path": "src/task-repository.js",
+          "line": 180
+        }
+      ]
+    },
+    {
+      "snippet": "try {\nawait connection.rollback();\n} catch {\nconnection.destroy();",
+      "occurrences": [
+        {
+          "path": "src/account-repository.js",
+          "line": 20
+        },
+        {
+          "path": "src/task-repository.js",
+          "line": 63
+        },
+        {
+          "path": "src/task-repository.js",
+          "line": 181
+        }
+      ]
+    },
+    {
+      "snippet": "\"bold\",\n\"italic\",\n\"underline\",\n\"blockquote\",",
+      "occurrences": [
+        {
+          "path": "src/task-contract.js",
+          "line": 5
+        },
+        {
+          "path": "src/ui/task-rich-content.js",
+          "line": 11
+        }
+      ]
+    },
+    {
+      "snippet": "\"italic\",\n\"underline\",\n\"blockquote\",\n\"code-block\",",
+      "occurrences": [
+        {
+          "path": "src/task-contract.js",
+          "line": 6
+        },
+        {
+          "path": "src/ui/task-rich-content.js",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "snippet": "background: var(--surface);\nborder: 1px solid var(--line);\nborder-radius: 6px;\npadding: 9px;",
+      "occurrences": [
+        {
+          "path": "src/ui/daily.css",
+          "line": 58
+        },
+        {
+          "path": "src/ui/task-editor.css",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "snippet": "border: 1px solid var(--line);\nborder-radius: 6px;\npadding: 9px;\nmin-width: 0;",
+      "occurrences": [
+        {
+          "path": "src/ui/daily.css",
+          "line": 59
+        },
+        {
+          "path": "src/ui/task-editor.css",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "snippet": "loadTaskQuill,\ntaskQuillFormats,\nvalidTaskContent,\n} from \"./task-rich-content.js\";",
+      "occurrences": [
+        {
+          "path": "src/ui/task-editor.js",
+          "line": 4
+        },
+        {
+          "path": "src/ui/task-list.js",
+          "line": 3
+        }
+      ]
+    }
+  ],
+  "repeatedColors": [
+    {
+      "value": "#30332e",
+      "uses": [
+        {
+          "path": "src/ui/daily.css",
+          "line": 15
+        },
+        {
+          "path": "src/ui/daily.css",
+          "line": 26
+        }
+      ]
+    }
+  ]
+}

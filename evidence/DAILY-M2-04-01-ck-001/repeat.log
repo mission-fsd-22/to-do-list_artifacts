@@ -1,0 +1,226 @@
+
+Running 10 tests using 8 workers
+
+(node:31332) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:32020) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:2200) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:20544) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:23052) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:13600) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:9128) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:11568) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  8 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (757ms)
+  x   1 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (378ms)
+  x   5 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (306ms)
+  x   3 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (403ms)
+  x   7 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (748ms)
+  x   2 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (843ms)
+  x   4 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (462ms)
+  x   6 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (742ms)
+(node:7340) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:2000) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x   9 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (213ms)
+  x  10 [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint (201ms)
+
+
+  1) [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint ────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      61 |   await expect(page.locator("#mobileMenu")).toBeVisible();
+      62 |   await expect(page.locator("#sidebar")).toBeHidden();
+    > 63 |   expect(await page.locator("#sidebar").evaluate((node) => node.inert)).toBe(
+         |                                                                         ^
+      64 |     true,
+      65 |   );
+      66 |   await capture(page, "current-700-workspace");
+        at C:\Workspace\to-do-list\tests\ui.spec.js:63:73
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium\error-context.md
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium\error-context.md
+
+  2) [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint ────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      61 |   await expect(page.locator("#mobileMenu")).toBeVisible();
+      62 |   await expect(page.locator("#sidebar")).toBeHidden();
+    > 63 |   expect(await page.locator("#sidebar").evaluate((node) => node.inert)).toBe(
+         |                                                                         ^
+      64 |     true,
+      65 |   );
+      66 |   await capture(page, "current-700-workspace");
+        at C:\Workspace\to-do-list\tests\ui.spec.js:63:73
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium-repeat1\error-context.md
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium-repeat1\error-context.md
+
+  3) [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint ────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      61 |   await expect(page.locator("#mobileMenu")).toBeVisible();
+      62 |   await expect(page.locator("#sidebar")).toBeHidden();
+    > 63 |   expect(await page.locator("#sidebar").evaluate((node) => node.inert)).toBe(
+         |                                                                         ^
+      64 |     true,
+      65 |   );
+      66 |   await capture(page, "current-700-workspace");
+        at C:\Workspace\to-do-list\tests\ui.spec.js:63:73
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium-repeat2\error-context.md
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium-repeat2\error-context.md
+
+  4) [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint ────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      61 |   await expect(page.locator("#mobileMenu")).toBeVisible();
+      62 |   await expect(page.locator("#sidebar")).toBeHidden();
+    > 63 |   expect(await page.locator("#sidebar").evaluate((node) => node.inert)).toBe(
+         |                                                                         ^
+      64 |     true,
+      65 |   );
+      66 |   await capture(page, "current-700-workspace");
+        at C:\Workspace\to-do-list\tests\ui.spec.js:63:73
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium-repeat3\error-context.md
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium-repeat3\error-context.md
+
+  5) [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint ────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      61 |   await expect(page.locator("#mobileMenu")).toBeVisible();
+      62 |   await expect(page.locator("#sidebar")).toBeHidden();
+    > 63 |   expect(await page.locator("#sidebar").evaluate((node) => node.inert)).toBe(
+         |                                                                         ^
+      64 |     true,
+      65 |   );
+      66 |   await capture(page, "current-700-workspace");
+        at C:\Workspace\to-do-list\tests\ui.spec.js:63:73
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium-repeat4\error-context.md
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium-repeat4\error-context.md
+
+  6) [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint ────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      61 |   await expect(page.locator("#mobileMenu")).toBeVisible();
+      62 |   await expect(page.locator("#sidebar")).toBeHidden();
+    > 63 |   expect(await page.locator("#sidebar").evaluate((node) => node.inert)).toBe(
+         |                                                                         ^
+      64 |     true,
+      65 |   );
+      66 |   await capture(page, "current-700-workspace");
+        at C:\Workspace\to-do-list\tests\ui.spec.js:63:73
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium-repeat5\error-context.md
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium-repeat5\error-context.md
+
+  7) [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint ────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      61 |   await expect(page.locator("#mobileMenu")).toBeVisible();
+      62 |   await expect(page.locator("#sidebar")).toBeHidden();
+    > 63 |   expect(await page.locator("#sidebar").evaluate((node) => node.inert)).toBe(
+         |                                                                         ^
+      64 |     true,
+      65 |   );
+      66 |   await capture(page, "current-700-workspace");
+        at C:\Workspace\to-do-list\tests\ui.spec.js:63:73
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium-repeat6\error-context.md
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium-repeat6\error-context.md
+
+  8) [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint ────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      61 |   await expect(page.locator("#mobileMenu")).toBeVisible();
+      62 |   await expect(page.locator("#sidebar")).toBeHidden();
+    > 63 |   expect(await page.locator("#sidebar").evaluate((node) => node.inert)).toBe(
+         |                                                                         ^
+      64 |     true,
+      65 |   );
+      66 |   await capture(page, "current-700-workspace");
+        at C:\Workspace\to-do-list\tests\ui.spec.js:63:73
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium-repeat8\error-context.md
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium-repeat8\error-context.md
+
+  9) [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint ────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      61 |   await expect(page.locator("#mobileMenu")).toBeVisible();
+      62 |   await expect(page.locator("#sidebar")).toBeHidden();
+    > 63 |   expect(await page.locator("#sidebar").evaluate((node) => node.inert)).toBe(
+         |                                                                         ^
+      64 |     true,
+      65 |   );
+      66 |   await capture(page, "current-700-workspace");
+        at C:\Workspace\to-do-list\tests\ui.spec.js:63:73
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium-repeat9\error-context.md
+
+    Error Context: test-results\ui-shell-changes-at-the-700px-breakpoint-chromium-repeat9\error-context.md
+
+  9 failed
+    [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint ─────────────────────
+    [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint ─────────────────────
+    [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint ─────────────────────
+    [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint ─────────────────────
+    [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint ─────────────────────
+    [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint ─────────────────────
+    [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint ─────────────────────
+    [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint ─────────────────────
+    [chromium] › tests\ui.spec.js:51:1 › shell changes at the 700px breakpoint ─────────────────────
+  1 passed (3.7s)

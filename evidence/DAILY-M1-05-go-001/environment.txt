@@ -1,0 +1,23 @@
+Code SHA: 3808dcbed881e5029e764fca60479b4723c9b9dd
+OS: Windows; browser locale/date from Chromium captures: Tuesday, December 29, 2026
+Node: v24.19.0
+Playwright: Version 1.66.1
+Chromium: 161.0.8219.4
+daily-workspace@ C:\Workspace\to-do-list
+├── @playwright/test@1.66.1
+├── eslint@10.17.0
+├── express@5.3.0
+├── mysql2@3.27.0
+└── prettier@3.10.3
+
+Production dependency advisory counts at this observation:
+
+info     : 0
+low      : 0
+moderate : 0
+high     : 0
+critical : 0
+total    : 0
+
+
+LAN config probe: LAN binding is unavailable until the HTTPS decision is approved

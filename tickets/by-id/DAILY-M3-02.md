@@ -1,0 +1,9 @@
+# DAILY-M3-02 lookup
+
+Ticket set: [set index](../M3-task-discovery/README.md)
+Effective ticket: [ticket](../M3-task-discovery/DAILY-M3-02.md)
+
+| Latest record kind | Artifact |
+| --- | --- |
+| GO checkpoint | [record](../../checkpoints/DAILY-M3-02/go-001.md) |
+| CK review | [record](../../feedback/DAILY-M3-02-ck-001.md) |

@@ -1,0 +1,79 @@
+{
+  "responses": [
+    {
+      "route": "/",
+      "status": 200,
+      "reportOnly": "default-src 'none'; script-src 'self'; style-src-elem 'self'; style-src-attr 'none'; connect-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+    },
+    {
+      "route": "/new",
+      "status": 200,
+      "reportOnly": "default-src 'none'; script-src 'self'; style-src-elem 'self'; style-src-attr 'none'; connect-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+    },
+    {
+      "route": "/1",
+      "status": 200,
+      "reportOnly": "default-src 'none'; script-src 'self'; style-src-elem 'self'; style-src-attr 'none'; connect-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+    },
+    {
+      "route": "/1/edit",
+      "status": 200,
+      "reportOnly": "default-src 'none'; script-src 'self'; style-src-elem 'self'; style-src-attr 'none'; connect-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+    }
+  ],
+  "styles": [
+    {
+      "route": "/",
+      "width": 390,
+      "login": "24px",
+      "register": "10px",
+      "nav": "contents",
+      "inlineStyles": 0
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "nav": "contents",
+      "inlineStyles": 0
+    }
+  ],
+  "assets": [
+    {
+      "url": "http://127.0.0.1:64973/vendor/quill/quill.snow.css",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:64973/vendor/quill/quill.snow.css",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:64973/vendor/quill/quill.js",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:64973/vendor/quill/quill.snow.css",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:64973/vendor/quill/quill.js",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:64973/vendor/quill/quill.snow.css",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:64973/vendor/quill/quill.js",
+      "status": 304
+    }
+  ],
+  "assetFailures": [
+    {
+      "url": "http://127.0.0.1:64973/vendor/quill/quill.js",
+      "failure": {
+        "errorText": "net::ERR_FAILED"
+      }
+    }
+  ],
+  "violations": []
+}

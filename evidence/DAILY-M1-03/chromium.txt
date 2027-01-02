@@ -1,0 +1,20 @@
+
+> test
+> playwright test --project=chromium
+
+
+Running 7 tests using 2 workers
+
+(node:15412) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:2216) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › tests\health.spec.js:4:1 › Chromium sees unavailable health when MySQL is unreachable (635ms)
+  ok 2 [chromium] › tests\ui.spec.js:35:1 › shell changes at the 700px breakpoint (1.7s)
+  ok 3 [chromium] › tests\ui.spec.js:61:1 › profile and auth errors render as text (283ms)
+  ok 4 [chromium] › tests\ui.spec.js:83:5 › desktop › source and implementation auth states (1.3s)
+  ok 5 [chromium] › tests\ui.spec.js:147:5 › desktop › empty shell and responsive navigation (571ms)
+  ok 6 [chromium] › tests\ui.spec.js:83:5 › mobile › source and implementation auth states (995ms)
+  ok 7 [chromium] › tests\ui.spec.js:147:5 › mobile › empty shell and responsive navigation (1.2s)
+
+  7 passed (7.6s)

@@ -1,0 +1,5 @@
+
+> lint
+> eslint src tests playwright.config.js eslint.config.js
+
+code_commit=7e511fc6b3c062bcab434b1cd126508446bb634d command=npm run lint exit=0

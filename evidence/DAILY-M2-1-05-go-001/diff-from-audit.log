@@ -1,0 +1,10 @@
+src/task-repository.js
+src/ui/account-client.js
+src/ui/daily.css
+src/ui/json-transport.js
+src/ui/task-client.js
+src/ui/task-editor.css
+src/ui/task-editor.js
+src/ui/task-list.css
+src/ui/task-list.js
+src/ui/task-rich-content.js

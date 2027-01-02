@@ -1,0 +1,32 @@
+# CK-001 — DAILY-M1-05
+
+- Result: `PASS` (first consolidated review).
+- Ticket/batch: `DAILY-M1-05`, batch 4; [effective ticket](../tickets/M1-account-workspace/DAILY-M1-05.md); [GO checkpoint](../checkpoints/DAILY-M1-05/go-001.md).
+- Code repository: `https://github.com/mission-fsd-22/to-do-list`; reviewed commit: `3808dcbed881e5029e764fca60479b4723c9b9dd` (`feature1`). The code worktree was clean and `HEAD` matched before review.
+- Review target: GO checkpoint `go-001`, state `awaiting_review`, bound to the same code commit. The effective ticket is `awaiting_review`.
+- Artifact repository: `https://github.com/mission-fsd-22/to-do-list_artifacts.git`; pre-write worktree and index were clean at `3d7a9a6d6aa94044c8c9c3f21e415113e0bdec8c`. The checkpoint exists at this artifact commit, path `checkpoints/DAILY-M1-05/go-001.md`, blob `dbd9ce95493ba033e5555c522afa97e41c91cf2d`.
+
+## Review Contract and evidence
+
+| Row | Ticket authority | Independent review and validation | Status |
+| --- | --- | --- | --- |
+| RC-01 | AC-01: live register/login/reload/logout, empty account, duplicate/wrong credentials and stale session satisfy 03/04 contracts. | Inspected the committed live DB and Chromium outputs, plus `tests/db-integration.js` and `tests/ui-live.spec.js`. `npm run test:db` records an empty schema, account/session lifecycle, validation, duplicate, expiry, restart and outage; `npm test` records all 11 Chromium scenarios passing, including fresh session and sign-out flows. Evidence at artifact commit `3d7a9a6d6aa94044c8c9c3f21e415113e0bdec8c`: `evidence/DAILY-M1-05-go-001/db-integration.txt` blob `5a7e900343c55b1e701ba6f0b2ef841987737de1`; `chromium.txt` blob `7a54991080816b5206e98db8aaafde7d75005c81`. | PROVEN |
+| RC-02 | AC-02 / D-01: two accounts and no/forged-session requests stay isolated; persisted account returns in a later session; failed writes never report success. | Traced cookie-derived identity through `src/app.js`, `src/auth.js`, `src/account-repository.js` and MySQL. Inspected DB assertions for distinct owners, stored hashes, 401/403, cross-account isolation, forced account/session insert failures and restart; live UI assertions cover two browser contexts and invalid/expired cookies. The cited backend and Chromium outputs record the checks and successful outcomes. | PROVEN |
+| RC-03 | AC-03 / D-02 / AGENTS.md: scoped auth and empty shell source mapping, desktop/mobile comparison, responsive drawer and focus are documented. | Read the checkpoint comparison ledger and inspected its current workspace and mobile drawer captures. It maps source sections to owners/acceptance, states data/viewports and intentional differences, and distinguishes the immutable source baseline from fresh app captures. Current desktop/mobile captures show the scoped empty workspace and drawer. Source baseline references resolve at artifact commit `ec92907d0c09e923a9aa56bd441285e40c33284b`; e.g. `source-desktop-welcome.png` blob `00e5249886eefefbd510b3b3e33512240281477c`. Current comparison evidence: `evidence/DAILY-M1-05-go-001/comparison.md` blob `3cc46dfebe9c2321995e70a190f679bc6b89bbb4`; the live desktop workspace and current mobile drawer are in the checkpoint evidence directory. Chromium output records breakpoint, drawer, focus and Escape checks. Future task/editor/Settings areas are excluded as ticket requires. | PROVEN |
+| RC-04 | AC-04 / D-03: approved scoped lint, format-check and Chromium commands pass; versions/advisories are recorded. | Inspected distinct committed output logs and package scripts. `npm run lint` and `npm run format:check` both report success over `src tests playwright.config.js eslint.config.js`; Chromium reports 11 passed. Environment evidence records Node, Playwright/Chromium, installed tools and zero production dependency advisories. The logs bind to reviewed code SHA `3808dcbed881e5029e764fca60479b4723c9b9dd`. Lint blob `ff30aee3b0b57931cd523bde93564a4617351e65`; format blob `2970f5a99278ba8ffbf7f71b4b9943a5ffea2ead`; environment blob `73c8ae1850d559a36c7efb1d1ac51c03ce17c2fd`. | PROVEN |
+| RC-05 | AC-05 / D-04: without trusted HTTPS, secure cookie and a real second device, record the cross-device gap as BLOCKED and full M1 as `needs-review`. | Independently checked `src/config.js` rejects non-loopback binding pending the HTTPS decision and reviewed the gate ledger. It marks localhost rows PASS, D-04 cross-device BLOCKED, names missing TLS/device prerequisites and owner, and explicitly does not claim full M1 completion. This matches the ticket's specified alternative evidence; no mock device or localhost substitute is claimed. Gate blob `ce12d48e4b793a2123215c48b4acde37f57dc099`; environment probe blob as cited above. | PROVEN (cross-device gate BLOCKED) |
+| UP-01–UP-04 | Ticket outcome / Entrypoint, endpoint and handoff: inspect the committed integrated entrypoint-to-endpoint paths. | Traced package `start` (`src/migrate.js` then `src/server.js`) through config, DB pool and `/health`; the recorded integration harness executes migration/server as separate steps, and the checkpoint accurately discloses that distinction. Traced browser `/` through UI modules and account/session/profile routes through Express/auth/repository/MySQL, with live HTTP, DB and Chromium consumers. No discrepancy with the ticket's inspect-path obligation was found. | PROVEN |
+
+The gate ledger is at `evidence/DAILY-M1-05-go-001/gate.md` (blob `ce12d48e4b793a2123215c48b4acde37f57dc099`); the source/UI comparison is at `comparison.md` (blob `3cc46dfebe9c2321995e70a190f679bc6b89bbb4`). These references are bound to artifact commit `3d7a9a6d6aa94044c8c9c3f21e415113e0bdec8c`. The recorded validations were inspected; this CK review did not rerun commands.
+
+## Frozen Finding Closure Matrix
+
+No findings or closure clauses. Every applicable ticket row is proven, including the explicitly permitted blocked D-04 gate outcome. No ticket-bound correction is pending.
+
+## Scope-change observations
+
+None. The checkpoint does not claim that the unresolved cross-device environment gate is complete and does not authorize later milestone work.
+
+## Decision
+
+`PASS` for the committed DAILY-M1-05 checkpoint. The integrated localhost evidence, source-mapped scoped UI evidence, quality records and explicit D-04 `BLOCKED` / M1 `needs-review` handoff satisfy the frozen ticket. This is the first CK review and is not approval to begin the later task milestone.

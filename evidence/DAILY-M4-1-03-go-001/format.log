@@ -1,0 +1,11 @@
+code_commit=703343e3e552ed944153b86adeb163430e388c3b
+command=npm run format:check
+config=.prettierrc (if present); package-lock.json
+scope=src tests playwright.config.js eslint.config.js
+
+> format:check
+> prettier --check src tests playwright.config.js eslint.config.js
+
+Checking formatting...
+All matched files use Prettier code style!
+exit=0

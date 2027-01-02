@@ -1,0 +1,119 @@
+{
+  "responses": [
+    {
+      "route": "/",
+      "status": 200,
+      "enforced": "default-src 'none'; script-src 'self'; style-src-elem 'self'; style-src-attr 'none'; connect-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+    },
+    {
+      "route": "/new",
+      "status": 200,
+      "enforced": "default-src 'none'; script-src 'self'; style-src-elem 'self'; style-src-attr 'none'; connect-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+    },
+    {
+      "route": "/d26bb656-5087-4acb-96a1-5e8346f2bbc9",
+      "status": 200,
+      "enforced": "default-src 'none'; script-src 'self'; style-src-elem 'self'; style-src-attr 'none'; connect-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+    },
+    {
+      "route": "/d26bb656-5087-4acb-96a1-5e8346f2bbc9/edit",
+      "status": 200,
+      "enforced": "default-src 'none'; script-src 'self'; style-src-elem 'self'; style-src-attr 'none'; connect-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+    }
+  ],
+  "styles": [
+    {
+      "route": "/",
+      "width": 390,
+      "login": "24px",
+      "register": "10px",
+      "nav": "contents",
+      "inlineStyles": 0
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "nav": "contents",
+      "inlineStyles": 0
+    }
+  ],
+  "assets": [
+    {
+      "url": "http://127.0.0.1:54643/vendor/quill/quill.snow.css",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:54643/vendor/quill/quill.snow.css",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:54643/vendor/quill/quill.js",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:54643/vendor/quill/quill.snow.css",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:54643/vendor/quill/quill.js",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:54643/vendor/quill/quill.snow.css",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:54643/vendor/quill/quill.js",
+      "status": 304
+    }
+  ],
+  "assetFailures": [
+    {
+      "url": "http://127.0.0.1:54643/vendor/quill/quill.js",
+      "failure": {
+        "errorText": "net::ERR_FAILED"
+      }
+    }
+  ],
+  "badgeColors": [
+    {
+      "theme": "dark",
+      "consumer": "detail",
+      "background": "rgb(239, 153, 153)",
+      "color": "rgb(44, 29, 29)"
+    },
+    {
+      "theme": "dark",
+      "consumer": "card",
+      "background": "rgb(239, 153, 153)",
+      "color": "rgb(44, 29, 29)"
+    },
+    {
+      "theme": "light",
+      "consumer": "card",
+      "background": "rgb(159, 53, 53)",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "theme": "light",
+      "consumer": "detail",
+      "background": "rgb(159, 53, 53)",
+      "color": "rgb(255, 255, 255)"
+    }
+  ],
+  "legitimateViolations": [],
+  "blockedProbes": [
+    {
+      "directive": "script-src-elem",
+      "blockedURI": "inline",
+      "route": "/d26bb656-5087-4acb-96a1-5e8346f2bbc9",
+      "disposition": "enforce"
+    },
+    {
+      "directive": "script-src-elem",
+      "blockedURI": "https://example.invalid/forbidden.js",
+      "route": "/d26bb656-5087-4acb-96a1-5e8346f2bbc9",
+      "disposition": "enforce"
+    }
+  ]
+}

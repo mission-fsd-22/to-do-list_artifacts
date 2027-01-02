@@ -1,0 +1,8 @@
+codeCommit=9dce8dcf1726275c0c3c783d69e0d4ea7d2a2d6f
+check=Post-suite disposable MySQL directory prefixes in TEMP
+expected=daily-m1-mysql-*, daily-m2-mysql-*, daily-m2-api-*, daily-m1-04-mysql-* absent
+fixtureTeardown=tests/db-integration.js, tests/task-contract-db.js, tests/task-api-db.js and tests/ui-live.spec.js remove dataDir in finally
+daily-m1-mysql-*: count=0
+daily-m2-mysql-*: count=0
+daily-m2-api-*: count=0
+daily-m1-04-mysql-*: count=0
